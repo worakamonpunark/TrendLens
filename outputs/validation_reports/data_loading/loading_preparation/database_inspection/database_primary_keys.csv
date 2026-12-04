@@ -1,0 +1,10 @@
+Target Table,Primary Key
+categories,category_id
+channel_snapshots,"channel_id, extraction_date, source"
+channels,channel_id
+comment_states,"video_id, extraction_date"
+comments,"comment_id, source, extraction_date"
+control_matches,"listed_video_id, control_video_id"
+control_snapshots,"video_id, extraction_date"
+trending_snapshots,"video_id, extraction_date, region"
+videos,video_id

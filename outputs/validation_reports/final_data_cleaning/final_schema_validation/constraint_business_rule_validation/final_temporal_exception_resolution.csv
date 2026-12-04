@@ -1,0 +1,3 @@
+Exception ID,Target Table,Expected Exceptions,Actual Exceptions,Pattern Reconciled,Identity Reconciliation,Proposed Treatment,Root Cause Confirmed,Policy Status,Blocks Database Loading,Validation Status
+TEMP-VID-01,trending_snapshots,1,1,True,PASS,Retain original timestamps and diagnostic warning,False,DOCUMENTED WARNING,False,WARNING
+TEMP-COM-01,comments,159,159,True,PASS,"Preserve records and replace strict temporal CHECK with diagnostic validation, subject to approval",False,PENDING POLICY APPROVAL,True,WARNING

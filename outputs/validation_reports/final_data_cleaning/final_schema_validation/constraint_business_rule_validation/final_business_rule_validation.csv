@@ -1,0 +1,9 @@
+Rule ID,Rule Category,Rule Description,Evaluation Unit,Records Evaluated,Valid Records,Violations,Validation Status
+BR-01,BUSINESS,Each listed video has at most five control videos,Listed video groups,2636,2636,0,PASS
+BR-02,BUSINESS,Matched control videos use distinct control channels,Listed video groups,2636,2636,0,PASS
+BR-03,BUSINESS,Listed videos exist in trending snapshots,Match records,12636,12636,0,PASS
+BR-04,BUSINESS,Matched control videos exist in control snapshots,Match records,12636,12636,0,PASS
+BR-05,BUSINESS,Trending comments reference trending videos,Trending comment observations,4261190,4261190,0,PASS
+BR-06,BUSINESS,Control comments reference control videos,Control comment observations,511428,511428,0,PASS
+BR-07,BUSINESS,Comment states reference trending videos,Comment state records,35538,35538,0,PASS
+BR-08,BUSINESS,Trending ranks do not exceed 200,Trending snapshot records,63187,63187,0,PASS

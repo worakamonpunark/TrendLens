@@ -1,0 +1,16 @@
+Verification Area,Expected,Actual,Status
+Database Tables,9,9,PASS
+Empty Database Tables,9,9,PASS
+Existing Database Records,0,0,PASS
+Required Validated CSV Files,9,9,PASS
+Historical Dataset Records,4923476,4923476,PASS
+CSV Columns,99,99,PASS
+Compatible CSV Headers,9,9,PASS
+Verified CSV Content,9,9,PASS
+Invalid Width Records,0,0,PASS
+NUL Character Records,0,0,PASS
+UTF-8 Valid Files,9,9,PASS
+CSV Format Valid Files,9,9,PASS
+Satisfied Foreign Key Dependencies,14,14,PASS
+Loading Manifest Entries,9,9,PASS
+Source File Fingerprints,9,9,PASS

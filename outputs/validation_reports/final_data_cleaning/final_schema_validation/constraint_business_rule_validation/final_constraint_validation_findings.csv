@@ -1,0 +1,13 @@
+Finding ID,Severity,Finding,Status
+CV-01,INFO,All 36 domain rules passed.,COMPLETE
+CV-02,INFO,All eight business rules passed.,COMPLETE
+CV-03,INFO,No mandatory rule violations were detected.,COMPLETE
+CV-04,WARNING,One trending video temporal exception was retained.,DOCUMENTED
+CV-05,WARNING,159 comment temporal exceptions were retained.,PENDING POLICY APPROVAL
+CV-06,LIMITATION,Actual comment retrieval timestamps are unavailable.,SOURCE SEMANTICS UNCONFIRMED
+CV-07,LIMITATION,Historical control matching eligibility was not independently reconstructed.,DOCUMENTED
+CV-08,LIMITATION,Business rule checks do not independently recompute every derived metric.,DOCUMENTED
+CV-09,LIMITATION,Validation was performed outside PostgreSQL.,PENDING STEP 8.6.8
+CV-10,WARNING,The revised PostgreSQL schema has not been deployed.,PENDING STEP 8.6.7
+CV-11,LIMITATION,Control channel data timestamp timezone remains unconfirmed.,DOCUMENTED
+CV-12,LIMITATION,Comment temporal identity reconciliation: PASS,DOCUMENTED

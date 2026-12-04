@@ -1,0 +1,4 @@
+Rule Category,Expected Rules,Validated Rules,Passed Rules,Warning Rules,Failed Rules,Rule Evaluations,NULL Rule Results,Violations,Validation Status
+DOMAIN,36,36,36,0,0,24668408,2047325,0,PASS
+CROSS-FIELD,11,11,9,2,0,19220021,0,160,WARNING
+BUSINESS,8,8,8,0,0,4901887,0,0,PASS

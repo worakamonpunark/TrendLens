@@ -1,0 +1,15 @@
+Verification,Passed,Status
+Backup Environment Prepared,True,PASS
+pg_dump Execution Successful,True,PASS
+Backup Archive Exists,True,PASS
+Backup Archive Non-empty,True,PASS
+Valid Custom Archive Header,True,PASS
+Archive Table of Contents Readable,True,PASS
+Expected Table Definitions,True,PASS
+Expected Table Data Entries,True,PASS
+Expected Foreign Key Entries,True,PASS
+Expected Standalone Index Entries,True,PASS
+SHA-256 Checksum Generated,True,PASS
+Checksum File Exported,True,PASS
+Post-backup Table Record Counts,True,PASS
+Temporary Archive Finalized,True,PASS

@@ -1,0 +1,10 @@
+Table,Expected Columns,Actual Columns,Missing Columns,Unexpected Columns,Duplicate Columns,Count Match,Order Match,Status
+categories,2,2,[],[],[],True,True,PASS
+channels,6,6,[],[],[],True,True,PASS
+videos,15,15,[],[],[],True,True,PASS
+channel_snapshots,7,7,[],[],[],True,True,PASS
+trending_snapshots,17,17,[],[],[],True,True,PASS
+control_snapshots,13,13,[],[],[],True,True,PASS
+comments,14,14,[],[],[],True,True,PASS
+comment_states,5,5,[],[],[],True,True,PASS
+control_matches,20,20,[],[],[],True,True,PASS

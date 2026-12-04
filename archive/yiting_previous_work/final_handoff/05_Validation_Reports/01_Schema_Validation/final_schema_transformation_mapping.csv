@@ -1,0 +1,144 @@
+Dataset Key,Source Column,Target Table,Target Column,PostgreSQL Type,Nullable,Mapping Type,Generated Value,Strategy Status
+categories,category_id,categories,category_id,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+categories,category_name,categories,category_name,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_id,channels,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_url,channels,channel_url,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_title,channels,channel_title,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,custom_url,channels,custom_url,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_created_at_utc,channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,country,channels,country,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_id,channel_snapshots,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,extraction_date,channel_snapshots,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,,channel_snapshots,source,TEXT,NO,GENERATED,trending,DEFINED - PENDING IMPLEMENTATION
+trending_channels,subscriber_count,channel_snapshots,subscriber_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_view_count,channel_snapshots,channel_view_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,channel_video_count,channel_snapshots,channel_video_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_channels,subscribers_hidden,channel_snapshots,subscribers_hidden,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_id,channels,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_url,channels,channel_url,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_title,channels,channel_title,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,custom_url,channels,custom_url,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_created_at_utc,channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,country,channels,country,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_id,channel_snapshots,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,extraction_date,channel_snapshots,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,,channel_snapshots,source,TEXT,NO,GENERATED,control,DEFINED - PENDING IMPLEMENTATION
+control_channels,subscriber_count,channel_snapshots,subscriber_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_view_count,channel_snapshots,channel_view_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,channel_video_count,channel_snapshots,channel_video_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_channels,subscribers_hidden,channel_snapshots,subscribers_hidden,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,video_id,videos,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,title,videos,title,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,description,videos,description,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,tags,videos,tags,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,video_url,videos,video_url,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,channel_id,videos,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,category_id,videos,category_id,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,published_at_utc,videos,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,language,videos,language,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,duration_sec,videos,duration_sec,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,definition,videos,definition,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,has_caption,videos,has_caption,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,live_broadcast,videos,live_broadcast,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,made_for_kids,videos,made_for_kids,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,paid_placement,videos,paid_placement,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,video_id,trending_snapshots,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,extraction_date,trending_snapshots,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,region,trending_snapshots,region,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,extraction_ts_utc,trending_snapshots,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,channel_id,trending_snapshots,observed_channel_id,TEXT,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,published_at_utc,trending_snapshots,observed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,rank,trending_snapshots,rank,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,view_count,trending_snapshots,view_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,like_count,trending_snapshots,like_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,comment_count,trending_snapshots,comment_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,age_days,trending_snapshots,age_days,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,views_per_day,trending_snapshots,views_per_day,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,engagement_rate,trending_snapshots,engagement_rate,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,like_ratio,trending_snapshots,like_ratio,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,daily_view_gain,trending_snapshots,daily_view_gain,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,rank_change,trending_snapshots,rank_change,INTEGER,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,is_new_entrant,trending_snapshots,is_new_entrant,BOOLEAN,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,video_id,videos,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,title,videos,title,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,description,videos,description,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,tags,videos,tags,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,video_url,videos,video_url,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,channel_id,videos,channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,category_id,videos,category_id,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,published_at_utc,videos,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,language,videos,language,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,duration_sec,videos,duration_sec,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,definition,videos,definition,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,has_caption,videos,has_caption,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,live_broadcast,videos,live_broadcast,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,made_for_kids,videos,made_for_kids,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,paid_placement,videos,paid_placement,BOOLEAN,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,video_id,control_snapshots,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,extraction_date,control_snapshots,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,extraction_ts_utc,control_snapshots,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,channel_id,control_snapshots,observed_channel_id,TEXT,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION
+control_videos,published_at_utc,control_snapshots,observed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION
+control_videos,view_count,control_snapshots,view_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,like_count,control_snapshots,like_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,comment_count,control_snapshots,comment_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,age_days,control_snapshots,age_days,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,views_per_day,control_snapshots,views_per_day,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,engagement_rate,control_snapshots,engagement_rate,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,like_ratio,control_snapshots,like_ratio,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_videos,daily_view_gain,control_snapshots,daily_view_gain,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,comment_id,comments,comment_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,video_id,comments,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,extraction_date,comments,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,region,comments,region,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,,comments,source,TEXT,NO,GENERATED,trending,DEFINED - PENDING IMPLEMENTATION
+trending_comments,comment_rank,comments,comment_rank,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,text,comments,text,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,like_count,comments,like_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,reply_count,comments,reply_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,published_at_utc,comments,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,comment_language,comments,comment_language,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,is_english,comments,is_english,BOOLEAN,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,sentiment_compound,comments,sentiment_compound,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_comments,sentiment_label,comments,sentiment_label,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,comment_id,comments,comment_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,video_id,comments,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,extraction_date,comments,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,region,comments,region,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,,comments,source,TEXT,NO,GENERATED,control,DEFINED - PENDING IMPLEMENTATION
+control_comments,comment_rank,comments,comment_rank,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,text,comments,text,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,like_count,comments,like_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,reply_count,comments,reply_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,published_at_utc,comments,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,comment_language,comments,comment_language,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,is_english,comments,is_english,BOOLEAN,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,sentiment_compound,comments,sentiment_compound,DOUBLE PRECISION,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_comments,sentiment_label,comments,sentiment_label,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+comment_states,video_id,comment_states,video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+comment_states,extraction_date,comment_states,extraction_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+comment_states,last_pull_utc,comment_states,last_pull_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+comment_states,last_comment_count,comment_states,last_comment_count,BIGINT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+comment_states,status,comment_states,status,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,listed_video_id,control_matches,listed_video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,control_video_id,control_matches,control_video_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,matched_date,control_matches,matched_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,matched_at_utc,control_matches,matched_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,source_data_date,control_matches,source_data_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,source_channel_data_date,control_matches,source_channel_data_date,DATE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,listed_category_id,control_matches,listed_category_id,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,listed_published_at_utc,control_matches,listed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,listed_channel_id,control_matches,listed_channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,listed_subscriber_count,control_matches,listed_subscriber_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,control_published_at_utc,control_matches,control_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,control_channel_id,control_matches,control_channel_id,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,control_subscriber_count,control_matches,control_subscriber_count,BIGINT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,control_channel_data_date,control_matches,control_channel_data_ts,TIMESTAMP WITHOUT TIME ZONE,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION
+control_matches,publication_gap_days,control_matches,publication_gap_days,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,subscriber_ratio,control_matches,subscriber_ratio,DOUBLE PRECISION,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,window_days,control_matches,window_days,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,search_region,control_matches,search_region,TEXT,YES,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,search_order,control_matches,search_order,TEXT,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+control_matches,candidate_pool_size,control_matches,candidate_pool_size,INTEGER,NO,DIRECT,,DEFINED - PENDING IMPLEMENTATION
+trending_videos,category_id,trending_snapshots,observed_category_id,INTEGER,NO,RENAMED,,
+control_videos,category_id,control_snapshots,observed_category_id,INTEGER,NO,RENAMED,,

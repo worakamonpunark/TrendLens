@@ -1,0 +1,11 @@
+Check ID,Verification Check,Verification Status
+MPV-01,Pre-migration inspection completed,PASS
+MPV-02,All three revisions registered,PASS
+MPV-03,All three revisions approved,PASS
+MPV-04,SR-02 explicitly approved,PASS
+MPV-05,All 160 temporal exceptions preserved,PASS
+MPV-06,Unconfirmed root causes remain documented,PASS
+MPV-07,No unresolved temporal policy blocker,PASS
+MPV-08,All source limitations documented,PASS
+MPV-09,Expected revised schema contains 101 columns,PASS
+MPV-10,Expected revised constraint count reconciles,PASS

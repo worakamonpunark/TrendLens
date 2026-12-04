@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, scope %}
+{% block title %}{{ info.title }}{% endblock %}
+{% block content %}
+<h1>{{ info.title }}</h1>
+<p class="lead">{{ info.lead }}</p>
+{% for b, t in blocks %}
+  {% if b[0] == 'h2' %}<h2>{{ b[1] }}</h2>
+  {% elif b[0] == 'scope' %}{{ scope(b[1]) }}
+  {% elif b[0] == 'note' %}<p class="note">{{ b[1] }}</p>
+  {% elif b[0] == 'select' %}<div class="controls">{{ select(b[1], b[2], b[3], b[4], b[5]) }}</div>
+  {% elif b[0] == 'charts' %}
+    <div class="{{ 'grid g2' if b[1]|length > 1 else '' }}">{% for id, name, params, height in b[1] %}<div class="card flush">{{ chart(id, name, params, height) }}</div>{% endfor %}</div>
+  {% elif b[0] == 'table' %}
+    {% if t.missing %}<p class="note">The table {{ t.name }}.csv is not in outputs/analysis yet.</p>
+    {% else %}<div class="card" style="overflow-x:auto"><table class="t"><thead><tr>{% for c in t.cols %}<th>{{ c }}</th>{% endfor %}</tr></thead><tbody>
+      {% for r in t.rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table>
+      {% if t.total > t.rows|length %}<p class="muted small">Showing {{ t.rows|length }} of {{ t.total }} rows. Full table: {{ t.name }}.csv in outputs/analysis.</p>{% endif %}</div>{% endif %}
+  {% endif %}
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,12 @@
+Test ID,Test Description,Target Table,Expected Result,Actual Result,Expected SQLSTATE,Actual SQLSTATE,Expected Constraint,Actual Constraint,Expected Column,Actual Column,Error Message,Verification Status
+PK-R01,Accept valid baseline comment,comments,ACCEPT,ACCEPT,,,,,,,,PASS
+PK-R02,Accept same comment ID across sources,comments,ACCEPT,ACCEPT,,,,,,,,PASS
+PK-R03,Accept same comment ID across dates,comments,ACCEPT,ACCEPT,,,,,,,,PASS
+PK-R04,Reject identical composite primary key,comments,REJECT,REJECT,23505,23505,pk_comments,pk_comments,,,"duplicate key value violates unique constraint ""pk_comments""
+DETAIL:  Key (comment_id, source, extraction_date)=(__revision_test_comment__, trending, 2026-11-12) already exists.",PASS
+PK-R05,Reject NULL primary key field: comment_id,comments,REJECT,REJECT,23502,23502,,,comment_id,comment_id,"null value in column ""comment_id"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (null, hX9S94XsySk, 2026-11-12, US, trending, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS
+PK-R06,Reject NULL primary key field: source,comments,REJECT,REJECT,23502,23502,,,source,source,"null value in column ""source"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (__revision_test_comment__, hX9S94XsySk, 2026-11-12, US, null, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS
+PK-R07,Reject NULL primary key field: extraction_date,comments,REJECT,REJECT,23502,23502,,,extraction_date,extraction_date,"null value in column ""extraction_date"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (__revision_test_comment__, hX9S94XsySk, null, US, trending, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS

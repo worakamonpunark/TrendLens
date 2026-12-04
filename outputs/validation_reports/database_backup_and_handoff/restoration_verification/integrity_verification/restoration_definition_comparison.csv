@@ -1,0 +1,4 @@
+Object Type,Expected Definitions,Original Definitions,Restored Definitions,Matched Definitions,Unmatched Definitions,Status
+columns,101,101,101,101,0,PASS
+constraints,147,147,147,147,0,PASS
+indexes,27,27,27,27,0,PASS

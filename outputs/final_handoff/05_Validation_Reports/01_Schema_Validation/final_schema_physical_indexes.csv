@@ -1,0 +1,28 @@
+Table,Index Name,Index Definition,Valid,Ready,Live,Primary
+categories,pk_categories,CREATE UNIQUE INDEX pk_categories ON youtube.categories USING btree (category_id),True,True,True,True
+channel_snapshots,idx_channel_snapshots_date,CREATE INDEX idx_channel_snapshots_date ON youtube.channel_snapshots USING btree (extraction_date),True,True,True,False
+channel_snapshots,pk_channel_snapshots,"CREATE UNIQUE INDEX pk_channel_snapshots ON youtube.channel_snapshots USING btree (channel_id, extraction_date, source)",True,True,True,True
+channels,pk_channels,CREATE UNIQUE INDEX pk_channels ON youtube.channels USING btree (channel_id),True,True,True,True
+comment_states,idx_comment_states_date,CREATE INDEX idx_comment_states_date ON youtube.comment_states USING btree (extraction_date),True,True,True,False
+comment_states,pk_comment_states,"CREATE UNIQUE INDEX pk_comment_states ON youtube.comment_states USING btree (video_id, extraction_date)",True,True,True,True
+comments,idx_comments_date_source,"CREATE INDEX idx_comments_date_source ON youtube.comments USING btree (extraction_date, source)",True,True,True,False
+comments,idx_comments_video_date,"CREATE INDEX idx_comments_video_date ON youtube.comments USING btree (video_id, extraction_date)",True,True,True,False
+comments,pk_comments,"CREATE UNIQUE INDEX pk_comments ON youtube.comments USING btree (comment_id, source, extraction_date)",True,True,True,True
+control_matches,idx_matches_control_channel,CREATE INDEX idx_matches_control_channel ON youtube.control_matches USING btree (control_channel_id),True,True,True,False
+control_matches,idx_matches_control_video,CREATE INDEX idx_matches_control_video ON youtube.control_matches USING btree (control_video_id),True,True,True,False
+control_matches,idx_matches_date,CREATE INDEX idx_matches_date ON youtube.control_matches USING btree (matched_date),True,True,True,False
+control_matches,idx_matches_listed_category,CREATE INDEX idx_matches_listed_category ON youtube.control_matches USING btree (listed_category_id),True,True,True,False
+control_matches,idx_matches_listed_channel,CREATE INDEX idx_matches_listed_channel ON youtube.control_matches USING btree (listed_channel_id),True,True,True,False
+control_matches,pk_control_matches,"CREATE UNIQUE INDEX pk_control_matches ON youtube.control_matches USING btree (listed_video_id, control_video_id)",True,True,True,True
+control_snapshots,idx_control_date,CREATE INDEX idx_control_date ON youtube.control_snapshots USING btree (extraction_date),True,True,True,False
+control_snapshots,idx_control_observed_channel,CREATE INDEX idx_control_observed_channel ON youtube.control_snapshots USING btree (observed_channel_id),True,True,True,False
+control_snapshots,idx_control_snapshots_observed_category_id,CREATE INDEX idx_control_snapshots_observed_category_id ON youtube.control_snapshots USING btree (observed_category_id),True,True,True,False
+control_snapshots,pk_control_snapshots,"CREATE UNIQUE INDEX pk_control_snapshots ON youtube.control_snapshots USING btree (video_id, extraction_date)",True,True,True,True
+trending_snapshots,idx_trending_date_region,"CREATE INDEX idx_trending_date_region ON youtube.trending_snapshots USING btree (extraction_date, region)",True,True,True,False
+trending_snapshots,idx_trending_observed_channel,CREATE INDEX idx_trending_observed_channel ON youtube.trending_snapshots USING btree (observed_channel_id),True,True,True,False
+trending_snapshots,idx_trending_region_date,"CREATE INDEX idx_trending_region_date ON youtube.trending_snapshots USING btree (region, extraction_date)",True,True,True,False
+trending_snapshots,idx_trending_snapshots_observed_category_id,CREATE INDEX idx_trending_snapshots_observed_category_id ON youtube.trending_snapshots USING btree (observed_category_id),True,True,True,False
+trending_snapshots,pk_trending_snapshots,"CREATE UNIQUE INDEX pk_trending_snapshots ON youtube.trending_snapshots USING btree (video_id, extraction_date, region)",True,True,True,True
+videos,idx_videos_category_id,CREATE INDEX idx_videos_category_id ON youtube.videos USING btree (category_id),True,True,True,False
+videos,idx_videos_channel_id,CREATE INDEX idx_videos_channel_id ON youtube.videos USING btree (channel_id),True,True,True,False
+videos,pk_videos,CREATE UNIQUE INDEX pk_videos ON youtube.videos USING btree (video_id),True,True,True,True

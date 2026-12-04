@@ -1,0 +1,10 @@
+Database Component,Expected Count
+Tables,9
+Columns,101
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Total Constraints,147
+Indexes,27
+Database Records,0

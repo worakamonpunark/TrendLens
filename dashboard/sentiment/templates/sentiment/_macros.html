@@ -1,0 +1,63 @@
+{% macro chart(id, name, params=None, height=None) -%}
+<div class="chart" id="{{ id }}" data-chart="{{ name }}" {% if params %}data-params='{{ params | tojson | forceescape }}'{% endif %}{% if height %} style="min-height:{{ height }}px"{% endif %}></div>
+{%- endmacro %}
+
+{% macro select(label, charts, param, options, selected=None, panels=None) -%}
+<label>{{ label }}
+  <select data-charts="{{ charts }}" data-param="{{ param }}"{% if panels %} data-panels="{{ panels }}"{% endif %}>
+    {% for value, text in options %}<option value="{{ value }}" {{ 'selected' if value == selected else '' }}>{{ text }}</option>{% endfor %}
+  </select>
+</label>
+{%- endmacro %}
+
+{% macro ai(text="Written by Gemini from a sample of comments") -%}
+<span class="ai" title="{{ text }}. Saved result of a Gemini API call made in insight.ipynb.">✦ Gemini API result</span>
+{%- endmacro %}
+
+{% macro scope(text) -%}
+<p class="scope"><b>Scope</b> {{ text }}</p>
+{%- endmacro %}
+
+{% macro tone(t) -%}{% if t %}<span class="tone {{ t }}">{{ t }}</span>{% endif %}{%- endmacro %}
+
+{% macro bullets(items) -%}
+{% if items %}<ul class="clean">{% for i in items %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+{%- endmacro %}
+
+{% macro video_card(v, attr=None) -%}
+<div class="vid" {% if attr %}data-{{ attr[0] }}="{{ attr[1] }}"{% endif %}>
+  <h4>{{ v.title }}</h4>
+  <div class="meta">{{ v.channel }}{% if v.views %} · {{ v.views | thousands }} views{% endif %}{% if v.score is defined %} · XLM-R score {{ v.score | signed }}{% endif %} · {{ tone(v.tone) }}
+    {% if v.banter is defined and v.banter %}<span class="flag" title="Gemini flagged the comments as friendly banter or hype, which sentiment models read as negative">banter</span>{% endif %}</div>
+  {% if v.feeling %}<div class="small">{{ v.feeling }}</div>{% endif %}
+  <div class="cols">
+    {% if v.themes %}<div><b>Themes</b>{{ pills(v.themes) }}</div>{% endif %}
+    {% if v.likes %}<div><b>What viewers like</b>{{ ticks(v.likes, "love") }}</div>{% endif %}
+    {% if v.dislikes %}<div><b>What viewers dislike</b>{{ ticks(v.dislikes, "no") }}</div>{% endif %}
+  </div>
+  {% if v.quote %}<div class="quote">“{{ v.quote }}” <span class="muted">(a real comment, checked against the data)</span></div>{% endif %}
+</div>
+{%- endmacro %}
+
+{% macro table(rows, cols) -%}
+<div style="overflow-x:auto"><table class="t"><thead><tr>{% for key, label, kind in cols %}<th>{{ label }}</th>{% endfor %}</tr></thead><tbody>
+{% for r in rows %}<tr>{% for key, label, kind in cols %}<td>{% if kind == 'int' %}{{ r[key] | thousands }}{% elif kind == 'signed' %}{{ r[key] | signed }}{% elif kind == 'pct' %}{{ '%.0f' % (r[key] * 100) }}%{% elif kind == 'pct1' %}{{ '%.1f' % r[key] }}%{% else %}{{ r[key] }}{% endif %}</td>{% endfor %}</tr>{% endfor %}
+</tbody></table></div>
+{%- endmacro %}
+
+{% macro top_card(v, group) -%}
+<div class="vid" data-group="{{ group }}">
+  <h4>{{ v.title }}</h4>
+  <div class="meta">{{ v.channel }} · {{ v.views | thousands }} views{% if v.likes %} · {{ v.likes | thousands }} likes{% endif %} · {{ v.days }} day{{ '' if v.days == 1 else 's' }} on the list{% if v.category %} · {{ v.category }}{% endif %} · {{ tone(v.tone) }}</div>
+  {% if v.summary %}<div class="small">{{ v.summary }}</div>{% endif %}
+  {% if v.themes %}<div class="cols"><div><b>Themes in the comments</b>{{ pills(v.themes) }}</div></div>{% endif %}
+</div>
+{%- endmacro %}
+
+{% macro pills(items) -%}
+{% if items %}<div class="pills">{% for i in items %}<span class="pill-tag">{{ i }}</span>{% endfor %}</div>{% endif %}
+{%- endmacro %}
+
+{% macro ticks(items, kind) -%}
+{% if items %}<ul class="ticks {{ kind }}">{% for i in items %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+{%- endmacro %}

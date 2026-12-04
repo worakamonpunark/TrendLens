@@ -1,0 +1,10 @@
+Target Table,Primary Key,Key Type,Key Columns,Expected Records
+categories,category_id,SINGLE,1,32
+channels,channel_id,SINGLE,1,11071
+videos,video_id,SINGLE,1,22829
+channel_snapshots,"channel_id, extraction_date, source",COMPOSITE,3,11144
+trending_snapshots,"video_id, extraction_date, region",COMPOSITE,3,63187
+control_snapshots,"video_id, extraction_date",COMPOSITE,2,3182
+comments,"comment_id, source, extraction_date",COMPOSITE,3,4772618
+comment_states,"video_id, extraction_date",COMPOSITE,2,35538
+control_matches,"listed_video_id, control_video_id",COMPOSITE,2,12636

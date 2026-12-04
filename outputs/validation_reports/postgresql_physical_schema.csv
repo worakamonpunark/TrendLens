@@ -1,0 +1,100 @@
+Table,Column,Column Position,Actual Data Type,Actual Nullable
+categories,category_id,1,INTEGER,False
+categories,category_name,2,TEXT,False
+channel_snapshots,channel_id,1,TEXT,False
+channel_snapshots,extraction_date,2,DATE,False
+channel_snapshots,source,3,TEXT,False
+channel_snapshots,subscriber_count,4,BIGINT,True
+channel_snapshots,channel_view_count,5,BIGINT,False
+channel_snapshots,channel_video_count,6,BIGINT,False
+channel_snapshots,subscribers_hidden,7,BOOLEAN,False
+channels,channel_id,1,TEXT,False
+channels,channel_url,2,TEXT,False
+channels,channel_title,3,TEXT,False
+channels,custom_url,4,TEXT,True
+channels,channel_created_at_utc,5,TIMESTAMPTZ,False
+channels,country,6,TEXT,True
+comment_states,video_id,1,TEXT,False
+comment_states,extraction_date,2,DATE,False
+comment_states,last_pull_utc,3,TIMESTAMPTZ,False
+comment_states,last_comment_count,4,BIGINT,True
+comment_states,status,5,TEXT,False
+comments,comment_id,1,TEXT,False
+comments,video_id,2,TEXT,False
+comments,extraction_date,3,DATE,False
+comments,region,4,TEXT,True
+comments,source,5,TEXT,False
+comments,comment_rank,6,INTEGER,False
+comments,text,7,TEXT,False
+comments,like_count,8,BIGINT,False
+comments,reply_count,9,BIGINT,False
+comments,published_at_utc,10,TIMESTAMPTZ,False
+comments,comment_language,11,TEXT,True
+comments,is_english,12,BOOLEAN,True
+comments,sentiment_compound,13,DOUBLE PRECISION,True
+comments,sentiment_label,14,TEXT,True
+control_matches,listed_video_id,1,TEXT,False
+control_matches,control_video_id,2,TEXT,False
+control_matches,matched_date,3,DATE,False
+control_matches,matched_at_utc,4,TIMESTAMPTZ,False
+control_matches,source_data_date,5,DATE,False
+control_matches,source_channel_data_date,6,DATE,False
+control_matches,listed_category_id,7,INTEGER,False
+control_matches,listed_published_at_utc,8,TIMESTAMPTZ,False
+control_matches,listed_channel_id,9,TEXT,False
+control_matches,listed_subscriber_count,10,BIGINT,False
+control_matches,control_published_at_utc,11,TIMESTAMPTZ,False
+control_matches,control_channel_id,12,TEXT,False
+control_matches,control_subscriber_count,13,BIGINT,False
+control_matches,control_channel_data_ts,14,TIMESTAMP,False
+control_matches,publication_gap_days,15,DOUBLE PRECISION,False
+control_matches,subscriber_ratio,16,DOUBLE PRECISION,False
+control_matches,window_days,17,INTEGER,False
+control_matches,search_region,18,TEXT,True
+control_matches,search_order,19,TEXT,False
+control_matches,candidate_pool_size,20,INTEGER,False
+control_snapshots,video_id,1,TEXT,False
+control_snapshots,extraction_date,2,DATE,False
+control_snapshots,extraction_ts_utc,3,TIMESTAMPTZ,False
+control_snapshots,observed_channel_id,4,TEXT,False
+control_snapshots,observed_published_at_utc,5,TIMESTAMPTZ,False
+control_snapshots,view_count,6,BIGINT,False
+control_snapshots,like_count,7,BIGINT,True
+control_snapshots,comment_count,8,BIGINT,True
+control_snapshots,age_days,9,DOUBLE PRECISION,False
+control_snapshots,views_per_day,10,DOUBLE PRECISION,False
+control_snapshots,engagement_rate,11,DOUBLE PRECISION,True
+control_snapshots,like_ratio,12,DOUBLE PRECISION,True
+control_snapshots,daily_view_gain,13,BIGINT,True
+trending_snapshots,video_id,1,TEXT,False
+trending_snapshots,extraction_date,2,DATE,False
+trending_snapshots,region,3,TEXT,False
+trending_snapshots,extraction_ts_utc,4,TIMESTAMPTZ,False
+trending_snapshots,observed_channel_id,5,TEXT,False
+trending_snapshots,observed_published_at_utc,6,TIMESTAMPTZ,False
+trending_snapshots,rank,7,INTEGER,False
+trending_snapshots,view_count,8,BIGINT,False
+trending_snapshots,like_count,9,BIGINT,True
+trending_snapshots,comment_count,10,BIGINT,True
+trending_snapshots,age_days,11,DOUBLE PRECISION,False
+trending_snapshots,views_per_day,12,DOUBLE PRECISION,False
+trending_snapshots,engagement_rate,13,DOUBLE PRECISION,True
+trending_snapshots,like_ratio,14,DOUBLE PRECISION,True
+trending_snapshots,daily_view_gain,15,BIGINT,True
+trending_snapshots,rank_change,16,INTEGER,True
+trending_snapshots,is_new_entrant,17,BOOLEAN,True
+videos,video_id,1,TEXT,False
+videos,title,2,TEXT,False
+videos,description,3,TEXT,True
+videos,tags,4,TEXT,True
+videos,video_url,5,TEXT,False
+videos,channel_id,6,TEXT,False
+videos,category_id,7,INTEGER,False
+videos,published_at_utc,8,TIMESTAMPTZ,False
+videos,language,9,TEXT,False
+videos,duration_sec,10,INTEGER,False
+videos,definition,11,TEXT,False
+videos,has_caption,12,BOOLEAN,False
+videos,live_broadcast,13,TEXT,False
+videos,made_for_kids,14,BOOLEAN,False
+videos,paid_placement,15,BOOLEAN,False

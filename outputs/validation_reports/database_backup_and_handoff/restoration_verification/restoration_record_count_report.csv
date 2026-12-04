@@ -1,0 +1,10 @@
+Target Table,Expected Records,Original Records,Restored Records,Record Difference,Status
+categories,32,32,32,0,PASS
+channels,11071,11071,11071,0,PASS
+videos,22829,22829,22829,0,PASS
+channel_snapshots,11144,11144,11144,0,PASS
+trending_snapshots,63187,63187,63187,0,PASS
+control_snapshots,3182,3182,3182,0,PASS
+comments,4772618,4772618,4772618,0,PASS
+comment_states,35538,35538,35538,0,PASS
+control_matches,12636,12636,12636,0,PASS

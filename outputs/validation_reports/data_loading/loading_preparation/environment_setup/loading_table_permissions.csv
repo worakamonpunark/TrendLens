@@ -1,0 +1,10 @@
+Target Table,SELECT Permission,INSERT Permission,Status
+categories,True,True,PASS
+channels,True,True,PASS
+videos,True,True,PASS
+channel_snapshots,True,True,PASS
+trending_snapshots,True,True,PASS
+control_snapshots,True,True,PASS
+comments,True,True,PASS
+comment_states,True,True,PASS
+control_matches,True,True,PASS

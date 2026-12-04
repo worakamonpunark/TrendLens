@@ -1,0 +1,41 @@
+Metric,Result
+Relational Tables,9
+Functional Layers,4
+Field Definitions,101
+Required Fields,77
+Nullable Fields,24
+Primary Key Constraints,9
+Single-column Primary Keys,3
+Composite Primary Keys,6
+Primary Key Field Memberships,18
+Foreign Key Constraints,16
+Identifying Relationships,6
+Non-identifying Relationships,10
+Physical One-to-Many Relationships,16
+Logical Many-to-Many Relationships,1
+Junction Tables,1
+Source-to-Target Field Mappings,143
+Documented Business Definitions,101
+Fields with Specific Analytical Notes,56
+ERD Versions,2
+Overview ERD Attributes,28
+Detailed ERD Attributes,101
+Dependency Levels,3
+Independent Tables,2
+Dependent Tables,7
+Unique Table Dependencies,14
+Circular Dependencies,0
+Expected Target Records,4376893
+Expected Comment Observations,4237654
+Expected Non-comment Records,139239
+Comment Record Share (%),96.8188
+New Historical Category Fields,2
+New Historical Category Foreign Keys,2
+Modified Primary Key Constraints,1
+Loading Execution Policies,14
+Design Verification Checks,106
+Passed Design Verification Checks,106
+Failed Design Verification Checks,0
+Physical Database Modified,NO
+Database Loading Performed,NO
+Full Database Loading Readiness,PENDING

@@ -1,0 +1,13 @@
+Policy ID,Policy Component,Validation Policy
+NV-01,NULL Marker,Interpret the exact \N marker as SQL NULL.
+NV-02,Required Fields,Reject NULL values in non-nullable fields.
+NV-03,Nullable Fields,Allow documented SQL NULL values.
+NV-04,Primary Key Fields,Reject NULL values in all primary key components.
+NV-05,Foreign Key Fields,Apply the documented foreign key nullability rules.
+NV-06,Empty Strings,Preserve and report empty strings separately from SQL NULL.
+NV-07,Whitespace-only Values,Report whitespace-only values without automatic replacement.
+NV-08,Literal Placeholder Values,Preserve literal text unless prohibited by a validation rule.
+NV-09,Numeric Zero,Treat zero as a valid numeric value rather than missing data.
+NV-10,Boolean False,Treat False as a valid Boolean value rather than missing data.
+NV-11,Missing Value Imputation,Do not impute missing values during validation.
+NV-12,Validation Failure,Report invalid values without silently modifying source files.

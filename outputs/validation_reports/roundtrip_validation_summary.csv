@@ -1,0 +1,10 @@
+Table,Expected Records,Exported Records,File Exists,Row Match,Column Count Match,Column Order Match,Missing Value Match,Data Type Match,Content Match,Status,Error Message
+categories,32,32,True,True,True,True,True,True,True,PASS,
+channels,11071,11071,True,True,True,True,True,True,True,PASS,
+videos,22829,22829,True,True,True,True,True,True,True,PASS,
+channel_snapshots,11144,11144,True,True,True,True,True,True,True,PASS,
+trending_snapshots,63187,63187,True,True,True,True,True,True,True,PASS,
+control_snapshots,3182,3182,True,True,True,True,True,True,True,PASS,
+comments,4763857,4763857,True,True,True,True,True,True,True,PASS,
+comment_states,35538,35538,True,True,True,True,True,True,True,PASS,
+control_matches,12636,12636,True,True,True,True,True,True,True,PASS,

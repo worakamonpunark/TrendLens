@@ -1,0 +1,10 @@
+Table,File Name,Records,Columns,Missing Values,File Size (MB),File Exists,Status
+categories,categories.csv,32,2,0,0.0005,True,SUCCESS
+channels,channels.csv,11071,6,4051,1.4644,True,SUCCESS
+videos,videos.csv,22829,15,6100,29.5497,True,SUCCESS
+channel_snapshots,channel_snapshots.csv,11144,7,0,0.7527,True,SUCCESS
+trending_snapshots,trending_snapshots.csv,63187,17,69690,10.2529,True,SUCCESS
+control_snapshots,control_snapshots.csv,3182,13,2316,0.4752,True,SUCCESS
+comments,comments.csv,4763857,14,6961467,861.9118,True,SUCCESS
+comment_states,comment_states.csv,35538,5,95,1.8899,True,SUCCESS
+control_matches,control_matches.csv,12636,20,12636,3.1194,True,SUCCESS

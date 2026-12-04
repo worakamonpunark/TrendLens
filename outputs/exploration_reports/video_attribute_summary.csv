@@ -1,0 +1,15 @@
+Attribute,Videos Checked,Consistent Videos,Inconsistent Videos,Consistency (%)
+title,8,8,0,100.0
+description,8,8,0,100.0
+tags,8,8,0,100.0
+video_url,8,8,0,100.0
+channel_id,8,8,0,100.0
+category_id,8,8,0,100.0
+published_at_utc,8,8,0,100.0
+language,8,8,0,100.0
+duration_sec,8,8,0,100.0
+definition,8,8,0,100.0
+has_caption,8,8,0,100.0
+live_broadcast,8,8,0,100.0
+made_for_kids,8,8,0,100.0
+paid_placement,8,8,0,100.0

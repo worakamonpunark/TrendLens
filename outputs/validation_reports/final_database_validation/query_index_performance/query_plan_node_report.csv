@@ -1,0 +1,139 @@
+Query ID,Repetition,Node Type,Relation Name,Index Name,Actual Rows,Actual Loops
+Q01,1,Index Scan,videos,pk_videos,1.0,1
+Q01,2,Index Scan,videos,pk_videos,1.0,1
+Q01,3,Index Scan,videos,pk_videos,1.0,1
+Q02,1,Index Scan,channels,pk_channels,1.0,1
+Q02,2,Index Scan,channels,pk_channels,1.0,1
+Q02,3,Index Scan,channels,pk_channels,1.0,1
+Q03,1,Index Scan,trending_snapshots,pk_trending_snapshots,117.0,1
+Q03,2,Index Scan,trending_snapshots,pk_trending_snapshots,117.0,1
+Q03,3,Index Scan,trending_snapshots,pk_trending_snapshots,117.0,1
+Q04,1,Sort,,,192.0,1
+Q04,1,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q04,1,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q04,2,Sort,,,192.0,1
+Q04,2,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q04,2,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q04,3,Sort,,,192.0,1
+Q04,3,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q04,3,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q05,1,Sort,,,192.0,1
+Q05,1,Nested Loop,,,192.0,1
+Q05,1,Nested Loop,,,192.0,1
+Q05,1,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q05,1,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q05,1,Memoize,,,1.0,192
+Q05,1,Index Scan,videos,pk_videos,1.0,192
+Q05,1,Memoize,,,1.0,192
+Q05,1,Index Scan,categories,pk_categories,1.0,7
+Q05,2,Sort,,,192.0,1
+Q05,2,Nested Loop,,,192.0,1
+Q05,2,Nested Loop,,,192.0,1
+Q05,2,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q05,2,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q05,2,Memoize,,,1.0,192
+Q05,2,Index Scan,videos,pk_videos,1.0,192
+Q05,2,Memoize,,,1.0,192
+Q05,2,Index Scan,categories,pk_categories,1.0,7
+Q05,3,Sort,,,192.0,1
+Q05,3,Nested Loop,,,192.0,1
+Q05,3,Nested Loop,,,192.0,1
+Q05,3,Bitmap Heap Scan,trending_snapshots,,192.0,1
+Q05,3,Bitmap Index Scan,,idx_trending_region_date,192.0,1
+Q05,3,Memoize,,,1.0,192
+Q05,3,Index Scan,videos,pk_videos,1.0,192
+Q05,3,Memoize,,,1.0,192
+Q05,3,Index Scan,categories,pk_categories,1.0,7
+Q06,1,Sort,,,11259.0,1
+Q06,1,Bitmap Heap Scan,comments,,11259.0,1
+Q06,1,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q06,2,Sort,,,11259.0,1
+Q06,2,Bitmap Heap Scan,comments,,11259.0,1
+Q06,2,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q06,3,Sort,,,11259.0,1
+Q06,3,Bitmap Heap Scan,comments,,11259.0,1
+Q06,3,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q07,1,Aggregate,,,1.0,1
+Q07,1,Bitmap Heap Scan,comments,,11259.0,1
+Q07,1,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q07,2,Aggregate,,,1.0,1
+Q07,2,Bitmap Heap Scan,comments,,11259.0,1
+Q07,2,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q07,3,Aggregate,,,1.0,1
+Q07,3,Bitmap Heap Scan,comments,,11259.0,1
+Q07,3,Bitmap Index Scan,,idx_comments_video_date,11259.0,1
+Q08,1,Aggregate,,,2.0,1
+Q08,1,Gather Merge,,,6.0,1
+Q08,1,Sort,,,2.0,3
+Q08,1,Aggregate,,,2.0,3
+Q08,1,Seq Scan,comments,,1590872.67,3
+Q08,2,Aggregate,,,2.0,1
+Q08,2,Gather Merge,,,6.0,1
+Q08,2,Sort,,,2.0,3
+Q08,2,Aggregate,,,2.0,3
+Q08,2,Seq Scan,comments,,1590872.67,3
+Q08,3,Aggregate,,,2.0,1
+Q08,3,Gather Merge,,,6.0,1
+Q08,3,Sort,,,2.0,3
+Q08,3,Aggregate,,,2.0,3
+Q08,3,Seq Scan,comments,,1590872.67,3
+Q09,1,Index Scan,control_matches,pk_control_matches,5.0,1
+Q09,2,Index Scan,control_matches,pk_control_matches,5.0,1
+Q09,3,Index Scan,control_matches,pk_control_matches,5.0,1
+Q10,1,Nested Loop,,,5.0,1
+Q10,1,Index Scan,control_matches,pk_control_matches,5.0,1
+Q10,1,Index Scan,videos,pk_videos,1.0,5
+Q10,2,Nested Loop,,,5.0,1
+Q10,2,Index Scan,control_matches,pk_control_matches,5.0,1
+Q10,2,Index Scan,videos,pk_videos,1.0,5
+Q10,3,Nested Loop,,,5.0,1
+Q10,3,Index Scan,control_matches,pk_control_matches,5.0,1
+Q10,3,Index Scan,videos,pk_videos,1.0,5
+Q11,1,Sort,,,320.0,1
+Q11,1,Aggregate,,,320.0,1
+Q11,1,Seq Scan,trending_snapshots,,63187.0,1
+Q11,2,Sort,,,320.0,1
+Q11,2,Aggregate,,,320.0,1
+Q11,2,Seq Scan,trending_snapshots,,63187.0,1
+Q11,3,Sort,,,320.0,1
+Q11,3,Aggregate,,,320.0,1
+Q11,3,Seq Scan,trending_snapshots,,63187.0,1
+Q12,1,Sort,,,14.0,1
+Q12,1,Aggregate,,,14.0,1
+Q12,1,Sort,,,63187.0,1
+Q12,1,Hash Join,,,63187.0,1
+Q12,1,Seq Scan,trending_snapshots,,63187.0,1
+Q12,1,Hash,,,32.0,1
+Q12,1,Seq Scan,categories,,32.0,1
+Q12,2,Sort,,,14.0,1
+Q12,2,Aggregate,,,14.0,1
+Q12,2,Sort,,,63187.0,1
+Q12,2,Hash Join,,,63187.0,1
+Q12,2,Seq Scan,trending_snapshots,,63187.0,1
+Q12,2,Hash,,,32.0,1
+Q12,2,Seq Scan,categories,,32.0,1
+Q12,3,Sort,,,14.0,1
+Q12,3,Aggregate,,,14.0,1
+Q12,3,Sort,,,63187.0,1
+Q12,3,Hash Join,,,63187.0,1
+Q12,3,Seq Scan,trending_snapshots,,63187.0,1
+Q12,3,Hash,,,32.0,1
+Q12,3,Seq Scan,categories,,32.0,1
+Q13,1,Index Scan,channel_snapshots,pk_channel_snapshots,1.0,1
+Q13,2,Index Scan,channel_snapshots,pk_channel_snapshots,1.0,1
+Q13,3,Index Scan,channel_snapshots,pk_channel_snapshots,1.0,1
+Q14,1,Append,,,2.0,1
+Q14,1,Aggregate,,,1.0,1
+Q14,1,Index Only Scan,trending_snapshots,pk_trending_snapshots,63187.0,1
+Q14,1,Aggregate,,,1.0,1
+Q14,1,Index Only Scan,control_snapshots,pk_control_snapshots,3182.0,1
+Q14,2,Append,,,2.0,1
+Q14,2,Aggregate,,,1.0,1
+Q14,2,Index Only Scan,trending_snapshots,pk_trending_snapshots,63187.0,1
+Q14,2,Aggregate,,,1.0,1
+Q14,2,Index Only Scan,control_snapshots,pk_control_snapshots,3182.0,1
+Q14,3,Append,,,2.0,1
+Q14,3,Aggregate,,,1.0,1
+Q14,3,Index Only Scan,trending_snapshots,pk_trending_snapshots,63187.0,1
+Q14,3,Aggregate,,,1.0,1
+Q14,3,Index Only Scan,control_snapshots,pk_control_snapshots,3182.0,1

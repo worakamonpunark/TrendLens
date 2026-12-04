@@ -1,0 +1,5 @@
+Constraint Code,Total Constraints,Validated and Enforced,Constraint Type
+c,45,45,CHECK
+f,16,16,FOREIGN KEY
+n,77,77,NOT NULL
+p,9,9,PRIMARY KEY

@@ -1,0 +1,21 @@
+Dataset Key,Dataset,Extraction Date,Comment Records,Unique Videos,Observed Regions,Comments per Observed Video
+control_comments,Control Comments,2026-11-15,153337,325,0,471.81
+control_comments,Control Comments,2026-11-16,108441,500,0,216.88
+control_comments,Control Comments,2026-11-18,47143,547,0,86.18
+control_comments,Control Comments,2026-11-19,71663,669,0,107.12
+control_comments,Control Comments,2026-11-23,130844,931,0,140.54
+trending_comments,Trending Comments,2026-11-12,224102,924,8,242.53
+trending_comments,Trending Comments,2026-11-13,93988,731,8,128.57
+trending_comments,Trending Comments,2026-11-14,99493,693,8,143.57
+trending_comments,Trending Comments,2026-11-15,134910,741,8,182.06
+trending_comments,Trending Comments,2026-11-16,507946,2961,24,171.55
+trending_comments,Trending Comments,2026-11-17,286040,2580,24,110.87
+trending_comments,Trending Comments,2026-11-18,295116,2455,24,120.21
+trending_comments,Trending Comments,2026-11-19,332180,2499,24,132.93
+trending_comments,Trending Comments,2026-11-20,362196,2555,24,141.76
+trending_comments,Trending Comments,2026-11-21,291654,2535,24,115.05
+trending_comments,Trending Comments,2026-11-22,279726,2531,24,110.52
+trending_comments,Trending Comments,2026-11-24,308002,2596,24,118.64
+trending_comments,Trending Comments,2026-11-25,510873,3786,24,134.94
+trending_comments,Trending Comments,2026-11-26,255411,2510,24,101.76
+trending_comments,Trending Comments,2026-11-27,279553,2572,24,108.69

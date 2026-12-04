@@ -1,0 +1,7 @@
+Rule ID,Field Scope,Source Value,Treatment,Rationale
+PH-01,live_broadcast,none,PRESERVE,Valid broadcast status.
+PH-02,text,Potential missing tokens,PRESERVE,Literal comment content may contain these tokens.
+PH-03,Text fields,Potential missing tokens,FIELD-SPECIFIC REVIEW,Do not assume literal tokens represent missingness.
+PH-04,"Numeric, boolean and temporal fields",Potential missing tokens,FIELD-SPECIFIC REVIEW,Convert only confirmed missing representations.
+PH-05,Nullable fields,Confirmed missing values,CONVERT TO NULL,Preserve legitimate missingness.
+PH-06,Required fields,Confirmed missing values,FLAG AND INVESTIGATE,Required fields must satisfy NOT NULL constraints.

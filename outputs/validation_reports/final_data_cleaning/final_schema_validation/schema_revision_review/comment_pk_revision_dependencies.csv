@@ -1,0 +1,9 @@
+Affected Deliverable,Required Update
+Relational Database Design,Update comment observational grain
+Entity Relationship Diagram,Mark all three primary key columns
+Data Dictionary,Document composite primary key
+Schema Validation,Validate composite key uniqueness
+PostgreSQL Constraints,Replace original primary key
+PostgreSQL Indexes,Review revised primary key index and analytical index requirements
+Analytical SQL Queries,Distinguish comment observations from unique comments
+Deployment Documentation,Update final database implementation guide

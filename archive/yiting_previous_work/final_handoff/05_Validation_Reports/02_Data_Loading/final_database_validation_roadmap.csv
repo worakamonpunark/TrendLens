@@ -1,0 +1,8 @@
+Step,Validation Stage,Objective,Status
+9.1,Record Count Validation,Verify database state against the final manifest.,PENDING
+9.2,Primary and Foreign Key Validation,Independently verify key uniqueness and referential integrity.,PENDING
+9.3,Data Consistency Validation,"Verify required fields, domains, constraints and cross-field consistency.",PENDING
+9.4,Business Rule Validation,Verify research-specific database rules.,PENDING
+9.5,Source-to-Database Reconciliation,Compare stored database values with the final validated datasets.,PENDING
+9.6,Query and Index Performance,Evaluate representative queries and execution plans.,PENDING
+9.7,Final Database Validation Report,Consolidate validation evidence and prepare the final database handoff.,PENDING

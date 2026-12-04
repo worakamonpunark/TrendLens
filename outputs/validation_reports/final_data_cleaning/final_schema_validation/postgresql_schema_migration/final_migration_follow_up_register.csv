@@ -1,0 +1,9 @@
+Follow-up ID,Task,Stage,Status,Required Before Loading
+MF-01,Revised constraint enforcement testing,8.6.8,PENDING,True
+MF-02,Revised index and foreign key coverage verification,8.6.8,PENDING,True
+MF-03,Final schema validation report,8.6.9,PENDING,True
+MF-04,Final data loading preparation,8.7,PENDING,True
+MF-05,Post-load temporal exception reconciliation,8.9 / 9,PENDING,False
+MF-06,Control channel timestamp timezone confirmation,Source Documentation,UNCONFIRMED,False
+MF-07,Temporal exception root cause confirmation,Source Documentation,UNCONFIRMED,False
+MF-08,Independent fresh database deployment testing,Reproducibility Verification,PENDING,False

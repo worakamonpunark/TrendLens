@@ -1,0 +1,10 @@
+Target Table,Expected Records,Source Records,Restored Records,Columns,Matched Records,Matched Field Values,Source-only Records,Restored-only Records,Streamed Source SHA-256 Verified,Elapsed Seconds,Status
+categories,32,32,32,2,32,64,0,0,True,0.01,PASS
+channels,10086,10086,10086,6,10086,60516,0,0,True,0.025,PASS
+videos,19720,19720,19720,15,19720,295800,0,0,True,0.43,PASS
+channel_snapshots,10153,10153,10153,7,10153,71071,0,0,True,0.016,PASS
+trending_snapshots,53739,53739,53739,18,53739,967302,0,0,True,0.147,PASS
+control_snapshots,3182,3182,3182,14,3182,44548,0,0,True,0.01,PASS
+comments,4237654,4237654,4237654,14,4237654,59327156,0,0,True,36.153,PASS
+comment_states,29691,29691,29691,5,29691,148455,0,0,True,0.046,PASS
+control_matches,12636,12636,12636,20,12636,252720,0,0,True,0.041,PASS

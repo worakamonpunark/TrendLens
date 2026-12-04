@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, ai %}
+{% block title %}Sentiment overview{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>How do viewers feel about trending YouTube videos?</h1>
+  <p>Comment sentiment on YouTube's most-popular lists in the US, Canada, the UK and Australia, compared with similar videos that were not trending (control videos). Built for brands and marketing teams first, with notes for creators.{% if window %} Collected {{ window }}.{% endif %}</p>
+</section>
+
+{% for g in kpi_groups %}
+<div class="kpi-title">{{ g.title }}</div>
+<div class="kpis">{% for label, value, note in g.cards %}<div class="kpi"><b>{{ value }}</b><span>{{ label }}</span>{% if note %}<small>{{ note }}</small>{% endif %}</div>{% endfor %}</div>
+{% endfor %}
+<p class="scope"><b>Scope</b> The charts and findings on every page use the trending videos of the US, Canada, the UK and Australia{% if window %} ({{ window }}){% endif %} and the control videos matched to them, unless a chart says otherwise. The other countries are only counted in the collection numbers above.</p>
+
+<h2>Headline findings</h2>
+<p class="lead">Numbers are read from the latest notebook run. Click a card for the charts behind it.</p>
+{% if findings %}
+<div class="grid g3">
+  {% for f in findings %}
+  <div class="card finding">
+    <div class="num">{{ f.number }}</div>
+    <h3>{{ f.head }} {% if f.ai %}{{ ai("Includes Gemini's reading of comments") }}{% endif %}</h3>
+    <p>{{ f.text }}</p>
+    <a href="{{ url_for('sentiment.' ~ f.page) }}">See the charts →</a>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="note warn">No result tables found yet. Run section 7 of <code>analysis/insight.ipynb</code> and cell 7.7, then refresh. <a href="{{ url_for('sentiment.status') }}">Check which tables are missing</a>.</div>
+{% endif %}
+
+<h2>Trending against control at a glance</h2>
+<div class="grid g2">
+  <div class="card flush">{{ chart("ov-diff", "difference_overview") }}</div>
+  <div class="card flush">{{ chart("ov-gemini", "gemini_shares") }}</div>
+</div>
+
+<h2>Which categories feel best?</h2>
+<div class="controls">
+  {{ select("Videos", "ov-cat", "group", [("both", "Trending and control together"), ("trending", "Trending only"), ("control", "Control only")], "both") }}
+</div>
+<div class="card flush">{{ chart("ov-cat", "category_shares") }}</div>
+
+<h2>How Gemini read the comments {{ ai("Gemini summarised the comments of these videos") }}</h2>
+<p class="lead">Besides the numbers, Gemini read the comments of selected videos and gave each a tone. This chart counts those videos, so the written summaries on the other pages can be compared at a glance. They are samples of popular videos, not all videos.</p>
+<div class="controls">
+  {{ select("Videos", "ov-ai", "source", [("category", "Most-viewed videos of each category"), ("top", "Top videos (most views, longest on the list, #1 YouTuber)"), ("popular", "Popular videos: most negative vs most positive"), ("gaming", "Gaming: least vs most positive")], "category") }}
+</div>
+<div class="card flush">{{ chart("ov-ai", "ai_tone") }}</div>
+{% endblock %}

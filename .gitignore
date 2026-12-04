@@ -1,0 +1,47 @@
+# secrets (inf.env.example is NOT ignored: it is the template)
+inf.env
+.env
+*.env
+*.pem
+
+# raw data folder: too large for GitHub, shared through the Drive (see README)
+/data/*
+!/data/README.md
+control_collection/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# database backups and audit files (too large; rebuilt by the notebooks or shared on the Drive)
+*.dump
+*.backup
+*audit*.sqlite
+
+# comment text: too large and should not be public
+comments*.csv
+*_comments*.csv
+# ...except the two documentation files that only describe the columns
+!**/table_schemas/comments_schema.csv
+!**/data_dictionaries/comments_dictionary.csv
+
+# other file above GitHub's 100 MiB limit
+/outputs/cleaned_data_final/trending_videos_cleaned.csv
+
+# executed copies of the notebooks (recreated by run_all_notebooks.py)
+outputs/executed_notebooks/
+
+# generated website zip (the folder outputs/dashboard_site/ is what GitHub Pages uses)
+outputs/TrendLens_dashboard.zip
+
+# temporary check files
+add_preview.txt

@@ -1,0 +1,8 @@
+Category,Files,Total Size (Bytes),Verified Files,Total Size (MiB),Status
+Database Backup,4,317127038,4,302.44,PASS
+Database Design,54,192530,54,0.18,PASS
+SQL Scripts,5,22834,5,0.02,PASS
+Validated Datasets,9,960343742,9,915.86,PASS
+Validation Reports,81,351457,81,0.34,PASS
+Implementation Notebooks,8,7652755,8,7.3,PASS
+User Guide,6,23576,6,0.02,PASS

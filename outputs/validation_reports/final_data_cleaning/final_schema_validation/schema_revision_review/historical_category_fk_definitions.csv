@@ -1,0 +1,3 @@
+Child Table,Foreign Key,Parent Table,Referenced Key
+trending_snapshots,observed_category_id,categories,category_id
+control_snapshots,observed_category_id,categories,category_id

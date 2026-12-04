@@ -1,0 +1,10 @@
+Target Table,Before Testing,After Successful COPY Rollback,After Failed Transaction Rollback,Status
+categories,0,0,0,PASS
+channels,0,0,0,PASS
+videos,0,0,0,PASS
+channel_snapshots,0,0,0,PASS
+trending_snapshots,0,0,0,PASS
+control_snapshots,0,0,0,PASS
+comments,0,0,0,PASS
+comment_states,0,0,0,PASS
+control_matches,0,0,0,PASS

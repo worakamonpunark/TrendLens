@@ -1,0 +1,37 @@
+# Publishes the saved dashboard (outputs/dashboard_site/) as a website with GitHub Pages.
+# Run export_static() first (Task 4 of dashboard/run_dashboard.ipynb), then commit and push outputs/dashboard_site/.
+name: Publish dashboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "outputs/dashboard_site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check that the saved site exists
+        run: test -f outputs/dashboard_site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: outputs/dashboard_site
+      - id: deployment
+        uses: actions/deploy-pages@v4

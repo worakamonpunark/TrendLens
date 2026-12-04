@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, ai, scope %}
+{% block title %}What is trending{% endblock %}
+{% block content %}
+<h1>What kind of content is trending?</h1>
+<p class="lead">Gemini labelled every trending video from its title, channel and category: where the content comes from, what kind of video it is, and whether it is about GTA 6. {{ ai("Labels come from the title, channel and category only, so they are a good guess, not a fact") }} The origin is the origin of the content, not of the viewers.</p>
+{{ scope("Trending videos of the US, Canada, the UK and Australia that Gemini labelled; the share and the sentiment per label are shown for the chosen category.") }}
+
+<h2>Content mix</h2>
+<div class="controls">
+  {{ select("Scope", "c-mix", "scope", scope_options, "All categories") }}
+  {{ select("Label", "c-mix", "field", [("origin", "Where it comes from"), ("kind", "What kind of video"), ("gta6", "About GTA 6?")], "origin") }}
+</div>
+<div class="card flush">{{ chart("c-mix", "content_mix") }}</div>
+
+<h2>How viewers feel about each kind of content</h2>
+<div class="controls">
+  {{ select("Label", "c-sent", "field", [("kind", "What kind of video"), ("origin", "Where it comes from"), ("gta6", "About GTA 6? (all trending)"), ("gta6 (Gaming only)", "About GTA 6? (Gaming only)")], "kind") }}
+</div>
+<div class="card flush">{{ chart("c-sent", "content_sentiment") }}</div>
+<p class="note" style="margin-top:12px">GTA 6 videos score more negative with XLM-R, but a large part of it is hype and slang ("insane", "crazy"), so do not read it as unhappy viewers. Labels with fewer than 30 videos are striped and only a hint.</p>
+
+<h2>What the trending videos are about, by category</h2>
+<div class="controls">
+  {{ select("Category", "c-topics", "category", topic_options, first_topic) }}
+</div>
+<div class="card flush">{{ chart("c-topics", "topics") }}</div>
+{% endblock %}

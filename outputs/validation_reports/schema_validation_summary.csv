@@ -1,0 +1,10 @@
+Table,Records,Columns,Column Validation,Data Type Transformation,Data Type Validation,Nullability Validation,Overall Status
+categories,32,2,PASS,PASS,PASS,PASS,PASS
+channels,11071,6,PASS,PASS,PASS,PASS,PASS
+videos,22829,15,PASS,PASS,PASS,PASS,PASS
+channel_snapshots,11144,7,PASS,PASS,PASS,PASS,PASS
+trending_snapshots,63187,17,PASS,PASS,PASS,PASS,PASS
+control_snapshots,3182,13,PASS,PASS,PASS,PASS,PASS
+comments,4763857,14,PASS,PASS,PASS,PASS,PASS
+comment_states,35538,5,PASS,PASS,PASS,PASS,PASS
+control_matches,12636,20,PASS,PASS,PASS,PASS,PASS

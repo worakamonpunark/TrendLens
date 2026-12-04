@@ -1,0 +1,6 @@
+Report Group,Expected Reports,Exported Reports,Failed Reports,Export Status
+250 - Validation Setup,5,5,0,PASS
+251 - Column Structure Validation,5,5,0,PASS
+252 - Structured Table Validation,7,7,0,PASS
+253 - Comments Validation,11,11,0,PASS
+254 - Consolidated Validation,24,24,0,PASS

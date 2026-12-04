@@ -1,0 +1,11 @@
+Requirement,Status,Notes
+Database engineering,COMPLETE,"Database design, loading and validation completed."
+Database restoration,COMPLETE,Full archive restoration and field reconciliation passed.
+Package integrity verification,COMPLETE,All currently registered deliverables verified.
+Starter analytical SQL testing,COMPLETE,All ten queries executed in read-only mode.
+Notebook 08 final refresh,PENDING,Save the completed notebook and refresh its package copy.
+Manual privacy review,PENDING,Review notebook source and outputs before external sharing.
+Documented temporal exceptions,DOCUMENTED LIMITATION,160 known temporal exceptions retained.
+Cross-platform restoration,DOCUMENTED LIMITATION,Restoration tested locally using PostgreSQL 18.6.
+Fresh standalone SQL deployment,DOCUMENTED LIMITATION,Independent fresh deployment has not been tested.
+Downstream analytical development,READY,"Analytical features, research findings and visualizations remain downstream tasks."

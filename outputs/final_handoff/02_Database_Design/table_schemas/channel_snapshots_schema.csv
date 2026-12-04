@@ -1,0 +1,8 @@
+Load Order,Table,Column Position,Column,PostgreSQL Type,Nullable,Key Role,Primary Key,Primary Key Position,Foreign Key,Referenced Table,Referenced Column,Foreign Key Reference,Revision ID,Revision Status,Revision Notes
+4,channel_snapshots,1,channel_id,TEXT,NO,"PK, FK",True,1,True,channels,channel_id,channels(channel_id),,UNCHANGED,
+4,channel_snapshots,2,extraction_date,DATE,NO,PK,True,2,False,,,,,UNCHANGED,
+4,channel_snapshots,3,source,TEXT,NO,PK,True,3,False,,,,,UNCHANGED,
+4,channel_snapshots,4,subscriber_count,BIGINT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+4,channel_snapshots,5,channel_view_count,BIGINT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+4,channel_snapshots,6,channel_video_count,BIGINT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+4,channel_snapshots,7,subscribers_hidden,BOOLEAN,NO,NON-KEY,False,,False,,,,,UNCHANGED,

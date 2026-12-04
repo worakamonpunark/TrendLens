@@ -1,0 +1,12 @@
+Report Name,Expected Rows,Actual Rows,Rows Match,Columns Match,Status
+postgresql_constraint_enforcement_results,270,270,True,True,PASS
+postgresql_constraint_enforcement_summary,6,6,True,True,PASS
+postgresql_constraint_coverage_report,144,144,True,True,PASS
+postgresql_constraint_coverage_summary,5,5,True,True,PASS
+postgresql_final_physical_schema,99,99,True,True,PASS
+postgresql_final_schema_preservation,99,99,True,True,PASS
+postgresql_final_constraint_inventory,144,144,True,True,PASS
+postgresql_final_database_counts,9,9,True,True,PASS
+postgresql_final_database_integrity_summary,7,7,True,True,PASS
+postgresql_constraint_testing_methodology,11,11,True,True,PASS
+postgresql_constraint_enforcement_executive_summary,18,18,True,True,PASS

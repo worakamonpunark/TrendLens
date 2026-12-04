@@ -1,0 +1,10 @@
+Target Table,Total Indexes,Primary Indexes,Index Size (Bytes),Secondary Indexes,Index Size (MiB)
+categories,1,1,16384,0,0.0156
+channel_snapshots,2,1,1122304,1,1.0703
+channels,1,1,688128,0,0.6562
+comment_states,2,1,1638400,1,1.5625
+comments,3,1,448036864,2,427.2812
+control_matches,6,1,1490944,5,1.4219
+control_snapshots,4,1,376832,3,0.3594
+trending_snapshots,5,1,6316032,4,6.0234
+videos,3,1,2072576,2,1.9766

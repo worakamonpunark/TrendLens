@@ -1,0 +1,21 @@
+Verification Area,Expected,Actual,Status
+Total Database Constraints,144,144,PASS
+Preserved Constraints,144,144,PASS
+Constraint Attribute Checks,1008,1008,PASS
+Constraint Categories,5,5,PASS
+Validated Constraints,144,144,PASS
+Enforced Constraints,144,144,PASS
+Constraint Operational Status,144,144,PASS
+Total Database Indexes,25,25,PASS
+Primary Key Indexes,9,9,PASS
+Additional Indexes,16,16,PASS
+Preserved Indexes,25,25,PASS
+Index Attribute Checks,225,225,PASS
+Valid Indexes,25,25,PASS
+Ready Indexes,25,25,PASS
+Live Indexes,25,25,PASS
+Index Operational Status,25,25,PASS
+Foreign Key Index Coverage,14,14,PASS
+Expected Query Pattern Coverage,17,17,PASS
+Failed Constraint Verifications,0,0,PASS
+Failed Index Verifications,0,0,PASS

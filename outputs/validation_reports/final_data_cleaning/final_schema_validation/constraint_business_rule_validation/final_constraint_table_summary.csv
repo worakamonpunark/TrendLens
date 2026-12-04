@@ -1,0 +1,10 @@
+Target Table,Expected Records,Domain Rules,Cross-field Rules,Total Rules,Passed Rules,Warning Rules,Failed Rules,Rule Evaluations,Violations,Validation Status
+categories,32,2,0,2,2,0,0,64,0,PASS
+channels,11071,0,0,0,0,0,0,0,0,NOT APPLICABLE
+videos,22829,1,0,1,1,0,0,22829,0,PASS
+channel_snapshots,11144,4,0,4,4,0,0,44576,0,PASS
+trending_snapshots,63187,9,1,10,9,1,0,631870,1,WARNING
+control_snapshots,3182,7,1,8,8,0,0,25456,0,PASS
+comments,4772618,5,4,9,8,1,0,42953562,159,WARNING
+comment_states,35538,2,0,2,2,0,0,71076,0,PASS
+control_matches,12636,6,5,11,11,0,0,138996,0,PASS

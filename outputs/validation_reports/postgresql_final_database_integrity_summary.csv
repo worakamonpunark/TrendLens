@@ -1,0 +1,8 @@
+Verification Area,Expected,Actual,Status
+Database Tables,9,9,PASS
+Database Columns,99,99,PASS
+Physical Schema Preservation,99,99,PASS
+Database Constraints,144,144,PASS
+Validated Constraints,144,144,PASS
+Enforced Constraints,144,144,PASS
+Remaining Synthetic Records,0,0,PASS

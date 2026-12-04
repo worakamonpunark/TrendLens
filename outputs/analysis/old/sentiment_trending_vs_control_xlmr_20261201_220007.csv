@@ -1,0 +1,3 @@
+source,xlmr_mean,xlmr_positive,xlmr_negative,vader_mean,vader_positive,vader_negative,videos
+control,-0.065,0.315,0.398,0.17,0.473,0.239,563
+trending,-0.013,0.347,0.352,0.174,0.491,0.231,1112

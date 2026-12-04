@@ -1,0 +1,8 @@
+Storage Metric,Bytes,MiB
+Source CSV Data,853091646,813.57
+Database Before Loading,9017023,8.6
+Database After Loading,1379284671,1315.39
+Database Storage Growth,1370267648,1306.79
+Target Table Storage,960389120,915.9
+Target Index Storage,410099712,391.1
+Total Target Relation Storage,1370488832,1307.0

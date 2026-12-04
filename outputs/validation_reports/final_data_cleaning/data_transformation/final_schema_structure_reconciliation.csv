@@ -1,0 +1,9 @@
+Schema Component,Previous Design,Revised Design,Change
+Target Tables,9,9,0
+Field Definitions,99,101,2
+Required Fields,75,77,2
+Nullable Fields,24,24,0
+Primary Keys,9,9,0
+Foreign Keys,14,16,2
+Single-Column Primary Keys,4,3,-1
+Composite Primary Keys,5,6,1

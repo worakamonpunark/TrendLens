@@ -1,0 +1,10 @@
+Table,Constraint Name,Primary Key
+categories,pk_categories,category_id
+channel_snapshots,pk_channel_snapshots,"channel_id, extraction_date, source"
+channels,pk_channels,channel_id
+comment_states,pk_comment_states,"video_id, extraction_date"
+comments,pk_comments,comment_id
+control_matches,pk_control_matches,"listed_video_id, control_video_id"
+control_snapshots,pk_control_snapshots,"video_id, extraction_date"
+trending_snapshots,pk_trending_snapshots,"video_id, extraction_date, region"
+videos,pk_videos,video_id

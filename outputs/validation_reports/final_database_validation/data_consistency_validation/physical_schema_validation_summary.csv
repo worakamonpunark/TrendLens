@@ -1,0 +1,10 @@
+Verification,Expected,Actual,Status
+Physical Columns,101,101,PASS
+Matching Physical Columns,101,101,PASS
+Matching PostgreSQL Data Types,101,101,PASS
+Matching Nullability Definitions,101,101,PASS
+Matching Column Positions,101,101,PASS
+Active NOT NULL Constraints,77,77,PASS
+Required Fields Validated,77,77,PASS
+Required Fields Passing Validation,77,77,PASS
+Required Field NULL Violations,0,0,PASS

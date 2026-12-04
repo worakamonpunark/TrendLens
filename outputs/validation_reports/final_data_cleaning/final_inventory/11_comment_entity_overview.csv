@@ -1,0 +1,9 @@
+Dataset,Entity Field,Total Records,Unique Non-blank Values,Status
+trending_comments,video_id,4261190,20390,PROFILED
+trending_comments,extraction_date,4261190,15,PROFILED
+trending_comments,region,4261190,24,PROFILED
+trending_comments,comment_language,4261190,56,PROFILED
+control_comments,video_id,511428,975,PROFILED
+control_comments,extraction_date,511428,5,PROFILED
+control_comments,region,511428,0,PROFILED
+control_comments,comment_language,511428,56,PROFILED

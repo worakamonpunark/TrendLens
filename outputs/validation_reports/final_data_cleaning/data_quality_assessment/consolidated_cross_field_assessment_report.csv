@@ -1,0 +1,14 @@
+Rule ID,Dataset Key,Target Table,Constraint Name,Rule Description,Rule Type,Total Records,Passed Records,Violation Records,Violation Rate (%),Assessment Status
+CF-STRUCT-01,trending_videos,trending_snapshots,diagnostic_trending_publication_before_extraction,Video publication time does not exceed batch extraction time,DIAGNOSTIC,63187,63186,1,0.001583,REVIEW REQUIRED
+CF-STRUCT-02,control_videos,control_snapshots,ck_control_snapshots_publication_before_extraction,Video publication time does not exceed extraction time,POSTGRESQL CHECK,3182,3182,0,0.0,PASS
+CF-STRUCT-03,control_matches,control_matches,ck_control_matches_different_videos,Listed and control video IDs differ,POSTGRESQL CHECK,12636,12636,0,0.0,PASS
+CF-STRUCT-04,control_matches,control_matches,ck_control_matches_different_channels,Listed and control channel IDs differ,POSTGRESQL CHECK,12636,12636,0,0.0,PASS
+CF-STRUCT-05,control_matches,control_matches,ck_control_matches_publication_gap_within_window,Publication gap does not exceed matching window,POSTGRESQL CHECK,12636,12636,0,0.0,PASS
+CF-STRUCT-06,control_matches,control_matches,ck_control_matches_listed_publication_before_match,Listed video publication precedes matching time,POSTGRESQL CHECK,12636,12636,0,0.0,PASS
+CF-STRUCT-07,control_matches,control_matches,ck_control_matches_control_publication_before_match,Control video publication precedes matching time,POSTGRESQL CHECK,12636,12636,0,0.0,PASS
+CF-01,trending_comments,comments,ck_comments_publication_before_collection,Comment publication date does not exceed collection date,POSTGRESQL CHECK,4261190,4261031,159,0.003731,REVIEW REQUIRED
+CF-02,trending_comments,comments,ck_comments_sentiment_missingness_consistent,Sentiment score and label missingness are consistent,POSTGRESQL CHECK,4261190,4261190,0,0.0,PASS
+CF-03,trending_comments,comments,ck_comments_trending_region_required,Trending comments must have a non-empty region,POSTGRESQL CHECK,4261190,4261190,0,0.0,PASS
+CF-01,control_comments,comments,ck_comments_publication_before_collection,Comment publication date does not exceed collection date,POSTGRESQL CHECK,511428,511428,0,0.0,PASS
+CF-02,control_comments,comments,ck_comments_sentiment_missingness_consistent,Sentiment score and label missingness are consistent,POSTGRESQL CHECK,511428,511428,0,0.0,PASS
+CF-03,control_comments,comments,ck_comments_control_region_null,Control comments must have a NULL region,POSTGRESQL CHECK,511428,511428,0,0.0,PASS

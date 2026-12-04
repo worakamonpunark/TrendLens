@@ -1,0 +1,3 @@
+Diagnostic ID,Target Table,Expected Exceptions,Actual Exceptions,Expected Identity,Detected Identity,Verification Status
+TD-R01,comments,1,1,__temporal_exception_comment__,__temporal_exception_comment__,PASS
+TD-R02,trending_snapshots,1,1,--df56vDfD8,--df56vDfD8,PASS

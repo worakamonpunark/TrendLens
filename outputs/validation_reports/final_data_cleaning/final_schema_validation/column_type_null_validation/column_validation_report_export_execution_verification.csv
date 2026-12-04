@@ -1,0 +1,15 @@
+Check ID,Verification Check,Verification Status
+REV-01,Report registry verification passed,PASS
+REV-02,Expected export report count matches,PASS
+REV-03,All registered reports exported,PASS
+REV-04,All export operations completed successfully,PASS
+REV-05,No duplicate exported filenames,PASS
+REV-06,All exported files exist,PASS
+REV-07,All exported files have positive file sizes,PASS
+REV-08,All exported files use UTF-8 encoding,PASS
+REV-09,All exported files have valid SHA-256 hashes,PASS
+REV-10,All empty reports retained,PASS
+REV-11,No export error messages,PASS
+REV-12,All report inventory statuses updated,PASS
+REV-13,All five report groups exported,PASS
+REV-14,No temporary report files remain,PASS

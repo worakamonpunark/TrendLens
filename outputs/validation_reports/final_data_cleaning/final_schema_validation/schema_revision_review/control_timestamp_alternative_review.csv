@@ -1,0 +1,6 @@
+Option,Proposed Treatment,Preserves Source Semantics,Limitation,Recommendation
+A,Convert to TIMESTAMPTZ assuming UTC,False,Source timezone has not been confirmed,REJECT
+B,Convert to TIMESTAMPTZ assuming Eastern Time,False,May introduce incorrect temporal offsets,REJECT
+C,Retain TIMESTAMP WITHOUT TIME ZONE,True,Absolute timestamp interpretation remains unknown,RECOMMENDED
+D,Convert to DATE,False,Original time-of-day information would be lost,REJECT
+E,Convert to TIMESTAMPTZ after source confirmation,True,Requires verified source timezone,FUTURE IMPROVEMENT

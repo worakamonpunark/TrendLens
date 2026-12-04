@@ -1,0 +1,13 @@
+Verification,Expected,Actual,Status
+Matching Physical Columns,101,101,PASS
+Active NOT NULL Constraints,77,77,PASS
+Required Field NULL Violations,0,0,PASS
+Implemented CHECK Constraints,45,45,PASS
+Matching CHECK Constraint Names,45,45,PASS
+Validated CHECK Constraints,45,45,PASS
+Enforced CHECK Constraints,45,45,PASS
+CHECK Rules Passing Data Validation,45,45,PASS
+CHECK Constraint Violations,0,0,PASS
+Expected Trending Temporal Exceptions,1,1,PASS
+Expected Comment Temporal Exceptions,159,159,PASS
+Temporal Diagnostic Count Reconciliation,2,2,PASS

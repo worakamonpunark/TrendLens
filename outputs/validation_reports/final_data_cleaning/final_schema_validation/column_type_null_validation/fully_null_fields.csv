@@ -1,0 +1,2 @@
+Target Table,Column,PostgreSQL Type,Allows NULL,Total Records,NULL Count,Non-NULL Count,Valid Type Count,Invalid Type Count,Required NULL Violations,Empty String Count,Whitespace-only Count,Type Validation Status,NULL Validation Status,Validation Status
+control_matches,search_region,TEXT,True,12636,12636,0,0,0,0,0,0,PASS,PASS,PASS

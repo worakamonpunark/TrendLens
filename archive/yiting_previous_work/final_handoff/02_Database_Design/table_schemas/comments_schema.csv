@@ -1,0 +1,15 @@
+Load Order,Table,Column Position,Column,PostgreSQL Type,Nullable,Key Role,Primary Key,Primary Key Position,Foreign Key,Referenced Table,Referenced Column,Foreign Key Reference,Revision ID,Revision Status,Revision Notes
+7,comments,1,comment_id,TEXT,NO,PK,True,1,False,,,,SR-01,PRIMARY KEY MEMBERSHIP REVISED,Retained as the first component of the revised composite primary key.
+7,comments,2,video_id,TEXT,NO,FK,False,,True,videos,video_id,videos(video_id),,UNCHANGED,
+7,comments,3,extraction_date,DATE,NO,PK,True,3,False,,,,SR-01; SR-02,PRIMARY KEY AND CONSTRAINT REVIEW,Added to the composite primary key. Collection date semantics remain subject to SR-02 resolution.
+7,comments,4,region,TEXT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,5,source,TEXT,NO,PK,True,2,False,,,,SR-01,ADDED TO PRIMARY KEY,Added to distinguish comment observations collected from different sources.
+7,comments,6,comment_rank,INTEGER,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,7,text,TEXT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,8,like_count,BIGINT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,9,reply_count,BIGINT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,10,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,NON-KEY,False,,False,,,,SR-02,CONSTRAINT REVIEW,Original publication timestamp retained. Associated temporal CHECK constraint remains under review.
+7,comments,11,comment_language,TEXT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,12,is_english,BOOLEAN,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,13,sentiment_compound,DOUBLE PRECISION,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+7,comments,14,sentiment_label,TEXT,YES,NON-KEY,False,,False,,,,,UNCHANGED,

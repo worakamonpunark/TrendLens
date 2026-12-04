@@ -1,0 +1,14 @@
+Verification,Expected,Actual,Status
+Reconciled Tables,9,9,PASS
+Tables Passing Full Reconciliation,9,9,PASS
+Physical Columns Compared,101,101,PASS
+Source Records,4376893,4932237,PASS
+Database Records,4376893,4932237,PASS
+Fully Matched Records,4376893,4932237,PASS
+Field Values Covered,68915909,68915909,PASS
+Source-only Records,0,0,PASS
+Database-only Records,0,0,PASS
+Source Bytes Processed,853091646,960343742,PASS
+Verified Source Hashes,9,9,PASS
+Post-reconciliation Table Counts,9,9,PASS
+Validation Transaction Rolled Back,True,True,PASS

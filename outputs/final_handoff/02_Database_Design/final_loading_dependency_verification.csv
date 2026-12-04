@@ -1,0 +1,17 @@
+Relationship ID,Parent Table,Referenced Key,Child Table,Foreign Key,Parent Load Order,Child Load Order,Parent Dependency Level,Child Dependency Level,Parent Loaded First,Dependency Level Valid,Status
+REL-01,channels,channel_id,channel_snapshots,channel_id,2,4,1,2,True,True,PASS
+REL-02,videos,video_id,comment_states,video_id,3,8,2,3,True,True,PASS
+REL-03,videos,video_id,comments,video_id,3,7,2,3,True,True,PASS
+REL-04,channels,channel_id,control_matches,control_channel_id,2,9,1,3,True,True,PASS
+REL-05,videos,video_id,control_matches,control_video_id,3,9,2,3,True,True,PASS
+REL-06,categories,category_id,control_matches,listed_category_id,1,9,1,3,True,True,PASS
+REL-07,channels,channel_id,control_matches,listed_channel_id,2,9,1,3,True,True,PASS
+REL-08,videos,video_id,control_matches,listed_video_id,3,9,2,3,True,True,PASS
+REL-09,channels,channel_id,control_snapshots,observed_channel_id,2,6,1,3,True,True,PASS
+REL-10,videos,video_id,control_snapshots,video_id,3,6,2,3,True,True,PASS
+REL-11,channels,channel_id,trending_snapshots,observed_channel_id,2,5,1,3,True,True,PASS
+REL-12,videos,video_id,trending_snapshots,video_id,3,5,2,3,True,True,PASS
+REL-13,categories,category_id,videos,category_id,1,3,1,2,True,True,PASS
+REL-14,channels,channel_id,videos,channel_id,2,3,1,2,True,True,PASS
+REL-15,categories,category_id,trending_snapshots,observed_category_id,1,5,1,3,True,True,PASS
+REL-16,categories,category_id,control_snapshots,observed_category_id,1,6,1,3,True,True,PASS

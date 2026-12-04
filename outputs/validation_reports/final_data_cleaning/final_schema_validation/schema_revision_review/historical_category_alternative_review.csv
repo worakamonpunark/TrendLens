@@ -1,0 +1,4 @@
+Option,Proposed Design,Preserves Historical Categories,Requires Additional Table,Design Implication,Recommendation
+A,Store canonical category only,False,False,Historical category assignments are lost,REJECT
+B,Store observed category in snapshot tables,True,False,Two additional fields and foreign keys,RECOMMENDED
+C,Create a separate category history table,True,True,Additional table and integration complexity,NOT REQUIRED

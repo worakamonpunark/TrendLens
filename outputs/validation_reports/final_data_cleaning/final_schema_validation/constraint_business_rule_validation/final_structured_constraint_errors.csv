@@ -1,0 +1,2 @@
+Rule ID,Target Table,Record Number,Primary Key Values,Severity,Rule Description
+CF-01,trending_snapshots,23810,"{'video_id': 'MK3nzMv_q70', 'extraction_date': Timestamp('2026-11-23 00:00:00'), 'region': 'JP'}",DIAGNOSTIC,observed_published_at_utc <= extraction_ts_utc

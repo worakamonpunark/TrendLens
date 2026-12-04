@@ -1,0 +1,10 @@
+Metric,Value
+Original Database Size (Bytes),1551226559
+Original Database Size (MiB),1479.36
+Backup Archive Size (Bytes),317123255
+Backup Archive Size (MiB),302.43
+Archive-to-Database Size Ratio (%),20.44
+Storage Reduction (%),79.56
+Backup Execution Time (Seconds),29.06
+Checksum Calculation Time (Seconds),0.36
+SHA-256,1fc54941e0d801f904dd71e3e6580cabc689c3d10cb09c563603bbb24296c434

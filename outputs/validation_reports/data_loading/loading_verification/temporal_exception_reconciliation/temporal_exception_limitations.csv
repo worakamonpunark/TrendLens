@@ -1,0 +1,3 @@
+Exception ID,Affected Table,Affected Records,Observed Issue,Possible Explanation,Root Cause Status,Treatment,Severity
+TEMP-VID-01,trending_snapshots,1,Publication timestamp exceeds recorded batch extraction timestamp,Batch-level extraction timestamp may precede individual video retrieval,UNCONFIRMED,Preserve original timestamps,WARNING
+TEMP-COM-01,comments,159,Comment publication date exceeds recorded extraction date in Eastern Time,Collection may have continued after midnight while retaining the original batch date,UNCONFIRMED,Preserve original timestamps,WARNING

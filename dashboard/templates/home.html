@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}TrendLens{% endblock %}
+{% block content %}
+<section class="hero"><h1>TrendLens: what works on YouTube's trending lists</h1>
+<p>Four areas, one dashboard. Pick an area to open it; each has its own sub-pages in the left menu.</p></section>
+<div class="grid g2 area-cards">
+{% for a in areas %}
+  <a class="card area-card" href="{{ url_for(a.pages[0][0]) }}">
+    <div class="area-top"><span class="area-ico">{{ a.icon }}</span>
+      <span class="pill-tag {{ 'ok' if a.status == 'ready' else '' }}">{{ 'Ready' if a.status == 'ready' else 'Waiting for ' ~ a.owner }}</span></div>
+    <h3>{{ a.label }}</h3><p>{{ a.blurb }}</p>
+    <ul class="subs">{% for ep, label in a.pages %}<li>{{ label }}</li>{% endfor %}</ul>
+    <div class="muted">Owner: {{ a.owner }}</div>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

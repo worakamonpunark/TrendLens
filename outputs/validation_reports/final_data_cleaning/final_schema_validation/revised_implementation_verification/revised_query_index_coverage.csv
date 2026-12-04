@@ -1,0 +1,15 @@
+Query ID,Query Pattern,Target Table,Leading Key Columns,Supporting Indexes,Verification Status
+QP-R01,Video lookup,videos,video_id,pk_videos,PASS
+QP-R02,Videos by channel,videos,channel_id,idx_videos_channel_id,PASS
+QP-R03,Videos by canonical category,videos,category_id,idx_videos_category_id,PASS
+QP-R04,Channel history,channel_snapshots,channel_id,pk_channel_snapshots,PASS
+QP-R05,Trending video history,trending_snapshots,video_id,pk_trending_snapshots,PASS
+QP-R06,Control video history,control_snapshots,video_id,pk_control_snapshots,PASS
+QP-R07,Trending historical category,trending_snapshots,observed_category_id,idx_trending_snapshots_observed_category_id,PASS
+QP-R08,Control historical category,control_snapshots,observed_category_id,idx_control_snapshots_observed_category_id,PASS
+QP-R09,Comment identity lookup,comments,comment_id,pk_comments,PASS
+QP-R10,Comment observation lookup,comments,"comment_id, source, extraction_date",pk_comments,PASS
+QP-R11,Comments by video,comments,video_id,idx_comments_video_date,PASS
+QP-R12,Comment collection history,comment_states,video_id,pk_comment_states,PASS
+QP-R13,Controls by listed video,control_matches,listed_video_id,pk_control_matches,PASS
+QP-R14,Matches by control video,control_matches,control_video_id,idx_matches_control_video,PASS

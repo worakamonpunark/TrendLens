@@ -1,0 +1,13 @@
+Policy ID,Field Category,Applicable Condition,Treatment Rule,Preservation Policy
+MV-01,Nullable Target Fields,Confirmed missing values,Convert to SQL NULL.,Do not impute missing observations.
+MV-02,Required Target Fields,Missing values in NOT NULL fields,Flag and investigate before loading.,Do not fabricate replacement values.
+MV-03,Primary and Foreign Keys,Missing or blank identifiers,Block affected records from final loading until resolved.,Preserve original identifiers.
+MV-04,Numeric Fields,"Missing counts, ratios or derived metrics",Preserve as NULL when nullable.,Do not replace missing values with zero.
+MV-05,Boolean Fields,Unknown or unavailable boolean values,Preserve as NULL when nullable.,Do not automatically replace with False.
+MV-06,Text Fields,Confirmed empty or whitespace-only values,Apply field-specific missingness rules.,Preserve meaningful text and original formatting.
+MV-07,Potential Placeholder Tokens,"Literal tokens such as none, null, nan or NA",Interpret according to field semantics.,Do not apply global token replacement.
+MV-08,Structural Missingness,Fields not applicable to a research source,Preserve as NULL or exclude according to the target schema.,Do not fabricate non-applicable values.
+MV-09,Sentiment and Language Fields,Unavailable analysis results,Preserve missing values and validate related field consistency.,Do not assign artificial sentiment or language.
+MV-10,Historical Derived Metrics,Unavailable previous observations,Preserve missing source metrics.,Do not assume zero change.
+MV-11,Excluded Source Fields,Fields not mapped to target database storage,Exclude from target transformation.,Retain original values in raw source files.
+MV-12,Generated Source Fields,Research source labels,Generate deterministic trending or control labels.,Do not treat generated labels as imputed values.

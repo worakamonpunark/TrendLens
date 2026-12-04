@@ -1,0 +1,4 @@
+Revision ID,Affected Tables,Revision Type,Previous Design,Final Design,Policy Status,Implementation Status,Verification Status,Blocks Loading Preparation,Final Treatment
+SR-01,comments,Primary Key Revision,comment_id,"comment_id, source, extraction_date",APPROVED,IMPLEMENTED,VERIFIED,False,Preserve repeated comment observations
+SR-02,comments,Temporal Constraint Revision,Strict publication-before-collection CHECK,Diagnostic temporal validation,APPROVED,IMPLEMENTED,VERIFIED,False,Preserve original dates and timestamps
+SR-03,trending_snapshots; control_snapshots,Historical Category Preservation,Canonical video category only,observed_category_id INTEGER NOT NULL with FK,APPROVED,IMPLEMENTED,VERIFIED,False,Preserve observed historical video categories

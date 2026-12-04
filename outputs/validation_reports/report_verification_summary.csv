@@ -1,0 +1,17 @@
+Report Name,Expected Rows,Exported Rows,Row Match,Column Match,Column Name Match,Status
+final_validation_report,10,10,True,True,True,PASS
+integrity_validation_summary,5,5,True,True,True,PASS
+schema_validation_summary,9,9,True,True,True,PASS
+schema_definition,99,99,True,True,True,PASS
+target_table_transformation,9,9,True,True,True,PASS
+column_validation,9,9,True,True,True,PASS
+data_type_transformation,99,99,True,True,True,PASS
+data_type_validation,99,99,True,True,True,PASS
+nullability_validation,99,99,True,True,True,PASS
+primary_key_validation,9,9,True,True,True,PASS
+foreign_key_validation,14,14,True,True,True,PASS
+domain_constraint_validation,36,36,True,True,True,PASS
+cross_field_validation,11,11,True,True,True,PASS
+business_rule_validation,8,8,True,True,True,PASS
+cross_field_warning_details,1,1,True,True,True,PASS
+control_matching_distribution,5,5,True,True,True,PASS

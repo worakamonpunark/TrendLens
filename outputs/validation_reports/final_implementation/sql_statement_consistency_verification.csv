@@ -1,0 +1,4 @@
+Script Name,Expected Statements,Actual Statements,Matched Statements,Missing Statements,Unexpected Statements,Statement Order Match,Missing SQL,Unexpected SQL,Status
+01_create_tables.sql,9,9,9,0,0,True,[],[],PASS
+02_create_constraints.sql,69,69,69,0,0,True,[],[],PASS
+03_create_indexes.sql,16,16,16,0,0,True,[],[],PASS

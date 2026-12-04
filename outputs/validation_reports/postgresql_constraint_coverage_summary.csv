@@ -1,0 +1,6 @@
+Constraint Category,Total Constraints,Tested Constraints,Untested Constraints,Coverage Rate (%),Status
+Cross-Field CHECK,10,10,0,100.0,PASS
+Domain CHECK,36,36,0,100.0,PASS
+FOREIGN KEY,14,14,0,100.0,PASS
+NOT NULL,75,75,0,100.0,PASS
+PRIMARY KEY,9,9,0,100.0,PASS

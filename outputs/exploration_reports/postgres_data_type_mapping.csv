@@ -1,0 +1,155 @@
+Dataset,Column,Pandas Type,PostgreSQL Type,Missing Count,Missing (%),Observed Nullable
+Trending Videos,extraction_date,str,DATE,0,0.0,No
+Trending Videos,extraction_ts_et,str,TIMESTAMP,0,0.0,No
+Trending Videos,extraction_ts_utc,str,TIMESTAMPTZ,0,0.0,No
+Trending Videos,region,str,TEXT,0,0.0,No
+Trending Videos,rank,int64,INTEGER,0,0.0,No
+Trending Videos,video_id,str,TEXT,0,0.0,No
+Trending Videos,title,str,TEXT,0,0.0,No
+Trending Videos,description,str,TEXT,1125,1.78,Yes
+Trending Videos,tags,str,TEXT,13159,20.83,Yes
+Trending Videos,video_url,str,TEXT,0,0.0,No
+Trending Videos,channel_id,str,TEXT,0,0.0,No
+Trending Videos,channel_title,str,TEXT,0,0.0,No
+Trending Videos,channel_url,str,TEXT,0,0.0,No
+Trending Videos,category_id,int64,INTEGER,0,0.0,No
+Trending Videos,category_name,str,TEXT,0,0.0,No
+Trending Videos,published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Trending Videos,published_at_et,str,TIMESTAMP,0,0.0,No
+Trending Videos,et_publish_day,str,TEXT,0,0.0,No
+Trending Videos,et_publish_hour,int64,SMALLINT,0,0.0,No
+Trending Videos,local_publish_day,str,TEXT,0,0.0,No
+Trending Videos,local_publish_hour,int64,SMALLINT,0,0.0,No
+Trending Videos,language,str,TEXT,0,0.0,No
+Trending Videos,duration_sec,int64,INTEGER,0,0.0,No
+Trending Videos,definition,str,TEXT,0,0.0,No
+Trending Videos,has_caption,bool,BOOLEAN,0,0.0,No
+Trending Videos,live_broadcast,str,TEXT,0,0.0,No
+Trending Videos,made_for_kids,bool,BOOLEAN,0,0.0,No
+Trending Videos,paid_placement,bool,BOOLEAN,0,0.0,No
+Trending Videos,view_count,int64,BIGINT,0,0.0,No
+Trending Videos,like_count,float64,BIGINT,455,0.72,Yes
+Trending Videos,comment_count,float64,BIGINT,167,0.26,Yes
+Trending Videos,age_days,float64,DOUBLE PRECISION,0,0.0,No
+Trending Videos,views_per_day,float64,DOUBLE PRECISION,0,0.0,No
+Trending Videos,engagement_rate,float64,DOUBLE PRECISION,611,0.97,Yes
+Trending Videos,like_ratio,float64,DOUBLE PRECISION,455,0.72,Yes
+Trending Videos,duration_min,float64,DOUBLE PRECISION,0,0.0,No
+Trending Videos,duration_bucket,str,TEXT,0,0.0,No
+Trending Videos,daily_view_gain,float64,BIGINT,30645,48.5,Yes
+Trending Videos,rank_change,float64,INTEGER,32597,51.59,Yes
+Trending Videos,is_new_entrant,object,BOOLEAN,4760,7.53,Yes
+Trending Channels,channel_id,str,TEXT,0,0.0,No
+Trending Channels,channel_url,str,TEXT,0,0.0,No
+Trending Channels,extraction_date,str,DATE,0,0.0,No
+Trending Channels,channel_title,str,TEXT,0,0.0,No
+Trending Channels,custom_url,str,TEXT,1201,11.71,Yes
+Trending Channels,channel_created_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Trending Channels,country,str,TEXT,2670,26.04,Yes
+Trending Channels,subscribers_hidden,bool,BOOLEAN,0,0.0,No
+Trending Channels,subscriber_count,int64,BIGINT,0,0.0,No
+Trending Channels,channel_view_count,int64,BIGINT,0,0.0,No
+Trending Channels,channel_video_count,int64,BIGINT,0,0.0,No
+Trending Categories,category_id,int64,INTEGER,0,0.0,No
+Trending Categories,category_name,str,TEXT,0,0.0,No
+Trending Comment State,extraction_date,str,DATE,0,0.0,No
+Trending Comment State,video_id,str,TEXT,0,0.0,No
+Trending Comment State,last_pull_utc,str,TIMESTAMPTZ,0,0.0,No
+Trending Comment State,last_comment_count,float64,BIGINT,95,0.27,Yes
+Trending Comment State,status,str,TEXT,0,0.0,No
+Trending Comments,extraction_date,str,DATE,0,0.0,No
+Trending Comments,comment_id,str,TEXT,0,0.0,No
+Trending Comments,video_id,str,TEXT,0,0.0,No
+Trending Comments,region,str,TEXT,0,0.0,No
+Trending Comments,comment_rank,int64,INTEGER,0,0.0,No
+Trending Comments,text,str,TEXT,2,0.0,Yes
+Trending Comments,like_count,int64,BIGINT,0,0.0,No
+Trending Comments,reply_count,int64,BIGINT,0,0.0,No
+Trending Comments,published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Trending Comments,published_at_et,str,TIMESTAMP,0,0.0,No
+Trending Comments,comment_language,str,TEXT,1082220,25.4,Yes
+Trending Comments,is_english,object,BOOLEAN,1082220,25.4,Yes
+Trending Comments,sentiment_compound,float64,DOUBLE PRECISION,1899989,44.59,Yes
+Trending Comments,sentiment_label,str,TEXT,1899989,44.59,Yes
+Control Videos,extraction_date,str,DATE,0,0.0,No
+Control Videos,extraction_ts_et,str,TIMESTAMP,0,0.0,No
+Control Videos,extraction_ts_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Videos,region,float64,TEXT,3182,100.0,Yes
+Control Videos,video_id,str,TEXT,0,0.0,No
+Control Videos,title,str,TEXT,0,0.0,No
+Control Videos,description,str,TEXT,796,25.02,Yes
+Control Videos,tags,str,TEXT,1596,50.16,Yes
+Control Videos,video_url,str,TEXT,0,0.0,No
+Control Videos,channel_id,str,TEXT,0,0.0,No
+Control Videos,channel_title,str,TEXT,0,0.0,No
+Control Videos,channel_url,str,TEXT,0,0.0,No
+Control Videos,category_id,int64,INTEGER,0,0.0,No
+Control Videos,category_name,str,TEXT,0,0.0,No
+Control Videos,published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Videos,published_at_et,str,TIMESTAMP,0,0.0,No
+Control Videos,et_publish_day,str,TEXT,0,0.0,No
+Control Videos,et_publish_hour,int64,SMALLINT,0,0.0,No
+Control Videos,local_publish_day,float64,TEXT,3182,100.0,Yes
+Control Videos,local_publish_hour,float64,SMALLINT,3182,100.0,Yes
+Control Videos,language,str,TEXT,0,0.0,No
+Control Videos,duration_sec,int64,INTEGER,0,0.0,No
+Control Videos,definition,str,TEXT,0,0.0,No
+Control Videos,has_caption,bool,BOOLEAN,0,0.0,No
+Control Videos,live_broadcast,str,TEXT,0,0.0,No
+Control Videos,made_for_kids,bool,BOOLEAN,0,0.0,No
+Control Videos,paid_placement,bool,BOOLEAN,0,0.0,No
+Control Videos,view_count,int64,BIGINT,0,0.0,No
+Control Videos,like_count,float64,BIGINT,13,0.41,Yes
+Control Videos,comment_count,float64,BIGINT,12,0.38,Yes
+Control Videos,age_days,float64,DOUBLE PRECISION,0,0.0,No
+Control Videos,views_per_day,float64,DOUBLE PRECISION,0,0.0,No
+Control Videos,engagement_rate,float64,DOUBLE PRECISION,25,0.79,Yes
+Control Videos,like_ratio,float64,DOUBLE PRECISION,13,0.41,Yes
+Control Videos,duration_min,float64,DOUBLE PRECISION,0,0.0,No
+Control Videos,duration_bucket,str,TEXT,1,0.03,Yes
+Control Videos,daily_view_gain,float64,BIGINT,2253,70.8,Yes
+Control Channels,channel_id,str,TEXT,0,0.0,No
+Control Channels,channel_url,str,TEXT,0,0.0,No
+Control Channels,extraction_date,str,DATE,0,0.0,No
+Control Channels,channel_title,str,TEXT,0,0.0,No
+Control Channels,custom_url,str,TEXT,3,0.34,Yes
+Control Channels,channel_created_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Channels,country,str,TEXT,192,21.6,Yes
+Control Channels,subscribers_hidden,bool,BOOLEAN,0,0.0,No
+Control Channels,subscriber_count,int64,BIGINT,0,0.0,No
+Control Channels,channel_view_count,int64,BIGINT,0,0.0,No
+Control Channels,channel_video_count,int64,BIGINT,0,0.0,No
+Control Comments,extraction_date,str,DATE,0,0.0,No
+Control Comments,comment_id,str,TEXT,0,0.0,No
+Control Comments,video_id,str,TEXT,0,0.0,No
+Control Comments,region,float64,TEXT,511428,100.0,Yes
+Control Comments,comment_rank,int64,INTEGER,0,0.0,No
+Control Comments,text,str,TEXT,0,0.0,No
+Control Comments,like_count,int64,BIGINT,0,0.0,No
+Control Comments,reply_count,int64,BIGINT,0,0.0,No
+Control Comments,published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Comments,published_at_et,str,TIMESTAMP,0,0.0,No
+Control Comments,comment_language,str,TEXT,107355,20.99,Yes
+Control Comments,is_english,object,BOOLEAN,107355,20.99,Yes
+Control Comments,sentiment_compound,float64,DOUBLE PRECISION,145490,28.45,Yes
+Control Comments,sentiment_label,str,TEXT,145490,28.45,Yes
+Control Matches,listed_video_id,str,TEXT,0,0.0,No
+Control Matches,control_video_id,str,TEXT,0,0.0,No
+Control Matches,matched_date,str,DATE,0,0.0,No
+Control Matches,matched_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Matches,source_data_date,str,DATE,0,0.0,No
+Control Matches,source_channel_data_date,str,DATE,0,0.0,No
+Control Matches,listed_category_id,int64,INTEGER,0,0.0,No
+Control Matches,listed_published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Matches,listed_channel_id,str,TEXT,0,0.0,No
+Control Matches,listed_subscriber_count,int64,BIGINT,0,0.0,No
+Control Matches,control_published_at_utc,str,TIMESTAMPTZ,0,0.0,No
+Control Matches,control_channel_id,str,TEXT,0,0.0,No
+Control Matches,control_subscriber_count,int64,BIGINT,0,0.0,No
+Control Matches,control_channel_data_date,str,PENDING,0,0.0,No
+Control Matches,publication_gap_days,float64,DOUBLE PRECISION,0,0.0,No
+Control Matches,subscriber_ratio,float64,DOUBLE PRECISION,0,0.0,No
+Control Matches,window_days,int64,INTEGER,0,0.0,No
+Control Matches,search_region,float64,TEXT,12636,100.0,Yes
+Control Matches,search_order,str,TEXT,0,0.0,No
+Control Matches,candidate_pool_size,int64,INTEGER,0,0.0,No

@@ -1,0 +1,8 @@
+Verification,Passed,Status
+Initial Database Emptiness,True,PASS
+Successful COPY into Actual Target Table,True,PASS
+Explicit Rollback,True,PASS
+Primary Key Constraint Enforcement,True,PASS
+Expected SQLSTATE 23505,True,PASS
+Failed Transaction Rollback,True,PASS
+Final Database Emptiness,True,PASS

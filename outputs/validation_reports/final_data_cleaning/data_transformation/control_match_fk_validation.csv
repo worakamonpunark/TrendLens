@@ -1,0 +1,6 @@
+Foreign Key,Parent Table,References Checked,Missing References,Unmatched References,Validation Status
+listed_video_id,videos,12636,0,0,PASS
+control_video_id,videos,12636,0,0,PASS
+listed_channel_id,channels,12636,0,0,PASS
+control_channel_id,channels,12636,0,0,PASS
+listed_category_id,categories,12636,0,0,PASS

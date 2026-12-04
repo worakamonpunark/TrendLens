@@ -1,0 +1,12 @@
+Follow-up ID,Item,Status,Responsible Stage,Blocks Schema Validation Completion,Required Treatment
+FSF-01,Temporal exception root causes,UNCONFIRMED,Source Documentation,False,Preserve original observations and document uncertainty
+FSF-02,Control channel timestamp timezone,UNCONFIRMED,Source Documentation,False,Retain TIMESTAMP WITHOUT TIME ZONE
+FSF-03,Historical temporal exception reconciliation,PENDING,8.9 / 9,False,Verify all 160 expected exception identities
+FSF-04,Independent fresh database deployment,NOT TESTED,Reproducibility Verification,False,Test final deployment scripts in an independent database
+FSF-05,Actual query and index performance,PENDING,9.6,False,Run EXPLAIN ANALYZE after loading and statistics collection
+FSF-06,Full historical constraint enforcement retest,NOT REPEATED,Verification Scope,False,Retain Step 7 evidence and targeted revision tests
+FSF-07,Exact exported temporal diagnostic SQL execution,PENDING,8.9 / 9,False,Execute final diagnostic SQL and reconcile results
+FSF-08,PostgreSQL COPY configuration and compatibility,PENDING,8.7,False,"Verify CSV encoding, quoting, NULL marker and target columns"
+FSF-09,Final loading transaction preparation,PENDING,8.7,False,Prepare transactional loading and rollback procedures
+FSF-10,Full research data loading,PENDING,8.8,False,Load all nine target datasets
+FSF-11,Post-load database validation,PENDING,8.9 / 9,False,"Reconcile records, constraints and source data"

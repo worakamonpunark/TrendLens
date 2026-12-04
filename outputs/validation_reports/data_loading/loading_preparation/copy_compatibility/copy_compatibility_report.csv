@@ -1,0 +1,10 @@
+Target Table,Sample Records,Imported Records,Record Count Match,Expected NULL Values,Imported NULL Values,Column-level NULL Match,Error,Status
+categories,32,32,True,0,0,True,,PASS
+channels,1000,1000,True,364,364,True,,PASS
+videos,1000,1000,True,269,269,True,,PASS
+channel_snapshots,1000,1000,True,0,0,True,,PASS
+trending_snapshots,1000,1000,True,1228,1228,True,,PASS
+control_snapshots,1000,1000,True,724,724,True,,PASS
+comments,1000,1000,True,264,264,True,,PASS
+comment_states,1000,1000,True,0,0,True,,PASS
+control_matches,1000,1000,True,1000,1000,True,,PASS

@@ -1,0 +1,10 @@
+Load Order,Target Table,Expected Records,Actual Records,Expected Columns,Actual Columns,Column Match,Record Count Match,Missing Primary Keys,Duplicate Primary Keys,Missing Required Values,Validation Status,Storage Method,Target Available
+1,categories,32,32,2,2,True,True,0,0,0,PASS,IN-MEMORY,True
+2,channels,11071,11071,6,6,True,True,0,0,0,PASS,IN-MEMORY,True
+3,videos,22829,22829,15,15,True,True,0,0,0,PASS,IN-MEMORY,True
+4,channel_snapshots,11144,11144,7,7,True,True,0,0,0,PASS,IN-MEMORY,True
+5,trending_snapshots,63187,63187,18,18,True,True,0,0,0,PASS,IN-MEMORY,True
+6,control_snapshots,3182,3182,14,14,True,True,0,0,0,PASS,IN-MEMORY,True
+7,comments,4237654,4772618,14,14,True,True,0,0,0,PASS,FILE-BASED,True
+8,comment_states,35538,35538,5,5,True,True,0,0,0,PASS,IN-MEMORY,True
+9,control_matches,12636,12636,20,20,True,True,0,0,0,PASS,IN-MEMORY,True

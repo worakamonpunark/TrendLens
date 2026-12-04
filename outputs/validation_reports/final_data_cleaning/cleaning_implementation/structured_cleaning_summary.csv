@@ -1,0 +1,8 @@
+Dataset Key,Original Records,Cleaned Records,Original Columns,Cleaned Columns,New NULL Values,Converted Fields,Missing Source Keys,Duplicate Source Keys,Source Keys Preserved,Processing Time (Seconds),Cleaning Status
+categories,32,32,2,2,0,2,0,0,True,0.01,PASS
+trending_channels,10255,10255,11,11,3871,11,0,0,True,0.18,PASS
+trending_videos,63187,63187,40,40,83974,29,0,0,True,4.71,PASS
+comment_states,35538,35538,5,5,95,5,0,0,True,0.31,PASS
+control_channels,889,889,11,11,195,11,0,0,True,0.06,PASS
+control_videos,3182,3182,37,37,14255,25,0,0,True,0.26,PASS
+control_matches,12636,12636,20,20,12636,20,0,0,True,0.42,PASS

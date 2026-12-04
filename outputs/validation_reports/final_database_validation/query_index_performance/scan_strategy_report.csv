@@ -1,0 +1,6 @@
+Node Type,Plan Node Occurrences,Distinct Benchmark Queries
+Index Scan,27,7
+Bitmap Heap Scan,12,4
+Bitmap Index Scan,12,4
+Seq Scan,12,3
+Index Only Scan,6,1

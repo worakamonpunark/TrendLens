@@ -1,0 +1,17 @@
+Relationship ID,Parent Table,Referenced Key,Child Table,Foreign Key,Cardinality,Parent to Child,Child to Parent,Foreign Key Nullable,Child Participation,Parent Participation,Identifying Relationship,Relationship Type,Business Relationship
+REL-01,channels,channel_id,channel_snapshots,channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Associate each historical channel observation with its channel entity.
+REL-02,videos,video_id,comment_states,video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Associate each comment collection state with its corresponding video.
+REL-03,videos,video_id,comments,video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each comment observation with its corresponding video.
+REL-04,channels,channel_id,control_matches,control_channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate the matching record with the control video's matching-time channel.
+REL-05,videos,video_id,control_matches,control_video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Identify the video selected as a matched control.
+REL-06,categories,category_id,control_matches,listed_category_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate the matching record with the listed video's matching-time category.
+REL-07,channels,channel_id,control_matches,listed_channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate the matching record with the listed video's matching-time channel.
+REL-08,videos,video_id,control_matches,listed_video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Identify the listed video serving as the matching reference.
+REL-09,channels,channel_id,control_snapshots,observed_channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each control observation with its historically observed channel.
+REL-10,videos,video_id,control_snapshots,video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Associate each control observation with its video entity.
+REL-11,channels,channel_id,trending_snapshots,observed_channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each trending observation with its historically observed channel.
+REL-12,videos,video_id,trending_snapshots,video_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,True,IDENTIFYING,Associate each regional trending observation with its video entity.
+REL-13,categories,category_id,videos,category_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each video with its canonical category.
+REL-14,channels,channel_id,videos,channel_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each video with its canonical channel.
+REL-15,categories,category_id,trending_snapshots,observed_category_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each trending observation with its historically observed category.
+REL-16,categories,category_id,control_snapshots,observed_category_id,ONE-TO-MANY,0..N,1..1,False,MANDATORY,OPTIONAL,False,NON-IDENTIFYING,Associate each control observation with its historically observed category.

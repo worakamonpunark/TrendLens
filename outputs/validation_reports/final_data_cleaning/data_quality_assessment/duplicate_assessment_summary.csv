@@ -1,0 +1,21 @@
+Metric,Value
+Datasets Assessed,9
+Total Source Records Assessed,4898337
+Structured Duplicate Key Groups,0
+Within-source Comment Duplicate Groups,222
+Within-source Excess Comment Records,222
+Exact Duplicate Excess Records,0
+Cross-source Overlapping Videos,8
+Cross-source Overlapping Channels,67
+Cross-source Overlapping Comments,8212
+Globally Unique Comment IDs,4229220
+Total Comment Observations,4772618
+Original Comment Key Excess Records,8761
+Proposed Comment Primary Key,"comment_id, source, extraction_date"
+Remaining Proposed Key Conflicts,0
+Required Duplicate Record Removal,0
+Schema Revision Required,YES
+Total Findings,9
+Verification Checks Passed,13
+Verification Checks Failed,0
+Final Assessment Status,COMPLETE WITH SCHEMA REVISION REQUIRED

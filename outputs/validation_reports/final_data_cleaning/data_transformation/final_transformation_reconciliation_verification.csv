@@ -1,0 +1,17 @@
+Validation Check,Passed,Status
+Source record count reconciled,True,PASS
+Target record count reconciled,True,PASS
+Expected record increase explained,True,PASS
+All reconciliation groups passed,True,PASS
+No unexplained record differences,True,PASS
+Entity and observation counts preserved,True,PASS
+All target tables available,True,PASS
+All target table validations passed,True,PASS
+No missing primary keys,True,PASS
+No duplicate primary keys,True,PASS
+No missing required values,True,PASS
+Revised field definitions reconciled,True,PASS
+Revised comment primary key documented,True,PASS
+Historical category fields included,True,PASS
+Required schema revisions documented,True,PASS
+Data quality exceptions documented,True,PASS

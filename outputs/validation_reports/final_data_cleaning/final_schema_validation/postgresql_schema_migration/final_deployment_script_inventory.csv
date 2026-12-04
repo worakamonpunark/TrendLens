@@ -1,0 +1,5 @@
+File Name,File Path,File Size (Bytes),SHA-256,Content Match,Status
+01_create_tables.sql,C:\TrendLens\outputs\sql_scripts\final_schema\01_create_tables.sql,4488,be777ffa59f73e7a5f39cbf844d6a5ecdf8459a2fa226a621110833064287f8a,True,GENERATED
+02_create_constraints.sql,C:\TrendLens\outputs\sql_scripts\final_schema\02_create_constraints.sql,11076,8ce06360be6bcd73f51ae6b03618ef20c4010a005e8dcc9d71eb999cf1e05eb4,True,GENERATED
+03_create_indexes.sql,C:\TrendLens\outputs\sql_scripts\final_schema\03_create_indexes.sql,1955,a8ec0723dab449adb923c63fca91129575f261ac0c00c9cc2d0f4eabb77fbd4d,True,GENERATED
+04_temporal_diagnostic_validation.sql,C:\TrendLens\outputs\sql_scripts\final_schema\04_temporal_diagnostic_validation.sql,1512,eeb4072839df2afcb45e5cea62f3575494743768006dd9d3846148a645084baf,True,GENERATED

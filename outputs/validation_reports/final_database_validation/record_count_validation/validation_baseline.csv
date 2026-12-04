@@ -1,0 +1,15 @@
+Metric,Expected Value
+Database,youtube_research
+Schema,youtube
+Expected Tables,9
+Expected Columns,101
+Expected Records,4932237
+Expected NULL Values,7076426
+Expected Primary Keys,9
+Expected Foreign Keys,16
+Expected NOT NULL Constraints,77
+Expected CHECK Constraints,45
+Expected Total Constraints,147
+Expected Indexes,27
+Expected Temporal Exceptions,160
+Transaction Status,COMMITTED

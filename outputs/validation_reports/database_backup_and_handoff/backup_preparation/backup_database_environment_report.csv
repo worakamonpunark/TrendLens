@@ -1,0 +1,15 @@
+Parameter,Value
+Database,youtube_research
+Schema,youtube
+Host,localhost
+Port,5432
+Database User,postgres
+PostgreSQL Version,18.6
+Server Major Version,18
+Encoding,UTF8
+Time Zone,America/New_York
+Read-only Connection,on
+Database Size (MiB),1479.36
+PostgreSQL Data Directory,C:\Program Files\PostgreSQL\18\data
+Superuser,True
+Create Database Permission,True

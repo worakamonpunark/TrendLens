@@ -1,0 +1,68 @@
+Step,Stage,Verification,Expected,Actual,Status
+9.1,Record Count Validation,Database Identity,youtube_research,youtube_research,PASS
+9.1,Record Count Validation,Read-only Transaction,on,on,PASS
+9.1,Record Count Validation,Replication Role,origin,origin,PASS
+9.1,Record Count Validation,Physical Tables,9,9,PASS
+9.1,Record Count Validation,Physical Columns,101,101,PASS
+9.1,Record Count Validation,Total Records,4932237,4932237,PASS
+9.1,Record Count Validation,Total NULL Values,7076426,7076426,PASS
+9.1,Record Count Validation,Table-level Reconciliation,9,9,PASS
+9.1,Record Count Validation,Column-level NULL Reconciliation,101,101,PASS
+9.2,Primary and Foreign Key Validation,Primary Key Definitions,9,9,PASS
+9.2,Primary and Foreign Key Validation,Foreign Key Definitions,16,16,PASS
+9.2,Primary and Foreign Key Validation,Primary Key Records Validated,4932237,4932237,PASS
+9.2,Primary and Foreign Key Validation,NULL Primary Key Records,0,0,PASS
+9.2,Primary and Foreign Key Validation,Duplicate Primary Key Groups,0,0,PASS
+9.2,Primary and Foreign Key Validation,Foreign Key Reference Checks,4550881,5127245,PASS
+9.2,Primary and Foreign Key Validation,Orphan Foreign Key References,0,0,PASS
+9.2,Primary and Foreign Key Validation,Primary Key Validation Checks Passed,7,7,PASS
+9.2,Primary and Foreign Key Validation,Foreign Key Validation Checks Passed,8,8,PASS
+9.3,Data Consistency Validation,Matching Physical Columns,101,101,PASS
+9.3,Data Consistency Validation,Active NOT NULL Constraints,77,77,PASS
+9.3,Data Consistency Validation,Required Field NULL Violations,0,0,PASS
+9.3,Data Consistency Validation,Implemented CHECK Constraints,45,45,PASS
+9.3,Data Consistency Validation,Matching CHECK Constraint Names,45,45,PASS
+9.3,Data Consistency Validation,Validated CHECK Constraints,45,45,PASS
+9.3,Data Consistency Validation,Enforced CHECK Constraints,45,45,PASS
+9.3,Data Consistency Validation,CHECK Rules Passing Data Validation,45,45,PASS
+9.3,Data Consistency Validation,CHECK Constraint Violations,0,0,PASS
+9.3,Data Consistency Validation,Expected Trending Temporal Exceptions,1,1,PASS
+9.3,Data Consistency Validation,Expected Comment Temporal Exceptions,159,159,PASS
+9.3,Data Consistency Validation,Temporal Diagnostic Count Reconciliation,2,2,PASS
+9.4,Business Rule Validation,Business Rules Evaluated,8,8,PASS
+9.4,Business Rule Validation,Business Rules Passing,8,8,PASS
+9.4,Business Rule Validation,Business Rule Evaluations,4366923,4901887,PASS
+9.4,Business Rule Validation,Valid Business Rule Evaluations,4366923,4901887,PASS
+9.4,Business Rule Validation,Business Rule Violations,0,0,PASS
+9.4,Business Rule Validation,Control Match Records,12636,12636,PASS
+9.4,Business Rule Validation,Matched Listed Videos,2636,2636,PASS
+9.4,Business Rule Validation,Matched Control Videos,994,994,PASS
+9.4,Business Rule Validation,Match Distribution Record Reconciliation,12636,12636,PASS
+9.4,Business Rule Validation,Match Distribution Group Reconciliation,2636,2636,PASS
+9.4,Business Rule Validation,Unified Video Population,22829,22829,PASS
+9.4,Business Rule Validation,Comment Observation Population,4772618,4772618,PASS
+9.5,Source-to-Database Reconciliation,Reconciled Tables,9,9,PASS
+9.5,Source-to-Database Reconciliation,Tables Passing Full Reconciliation,9,9,PASS
+9.5,Source-to-Database Reconciliation,Physical Columns Compared,101,101,PASS
+9.5,Source-to-Database Reconciliation,Source Records,4376893,4932237,PASS
+9.5,Source-to-Database Reconciliation,Database Records,4376893,4932237,PASS
+9.5,Source-to-Database Reconciliation,Fully Matched Records,4376893,4932237,PASS
+9.5,Source-to-Database Reconciliation,Field Values Covered,68915909,68915909,PASS
+9.5,Source-to-Database Reconciliation,Source-only Records,0,0,PASS
+9.5,Source-to-Database Reconciliation,Database-only Records,0,0,PASS
+9.5,Source-to-Database Reconciliation,Source Bytes Processed,853091646,960343742,PASS
+9.5,Source-to-Database Reconciliation,Verified Source Hashes,9,9,PASS
+9.5,Source-to-Database Reconciliation,Post-reconciliation Table Counts,9,9,PASS
+9.5,Source-to-Database Reconciliation,Validation Transaction Rolled Back,True,True,PASS
+9.6,Query and Index Performance,Physical Indexes,27,27,PASS
+9.6,Query and Index Performance,Primary Indexes,9,9,PASS
+9.6,Query and Index Performance,Secondary Indexes,18,18,PASS
+9.6,Query and Index Performance,Valid Indexes,27,27,PASS
+9.6,Query and Index Performance,Ready Indexes,27,27,PASS
+9.6,Query and Index Performance,Live Indexes,27,27,PASS
+9.6,Query and Index Performance,Representative Query Patterns,14,14,PASS
+9.6,Query and Index Performance,Benchmark Executions,42,42,PASS
+9.6,Query and Index Performance,Successful Benchmark Executions,42,42,PASS
+9.6,Query and Index Performance,Query Patterns Successfully Benchmarked,14,14,PASS
+9.6,Query and Index Performance,Post-benchmark Table Counts,9,9,PASS
+9.6,Query and Index Performance,Post-benchmark Research Records,4376893,4932237,PASS

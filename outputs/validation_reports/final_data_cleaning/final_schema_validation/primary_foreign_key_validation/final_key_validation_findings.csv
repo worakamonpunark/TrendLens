@@ -1,0 +1,9 @@
+Finding ID,Severity,Finding,Status
+KEY-01,INFO,All nine primary key definitions were validated.,COMPLETE
+KEY-02,INFO,All sixteen foreign key definitions were validated.,COMPLETE
+KEY-03,INFO,The revised comments composite key preserves all observations.,COMPLETE
+KEY-04,INFO,Comment key uniqueness was checked globally across chunks.,COMPLETE
+KEY-05,LIMITATION,Key validation does not establish business rule compliance.,PENDING STEP 8.6.6
+KEY-06,LIMITATION,Key validation was performed outside PostgreSQL.,PENDING STEP 8.6.8
+KEY-07,WARNING,The revised physical database schema is not yet deployed.,PENDING STEP 8.6.7
+KEY-08,WARNING,The 159 comment temporal exceptions remain unresolved.,PENDING POLICY RESOLUTION

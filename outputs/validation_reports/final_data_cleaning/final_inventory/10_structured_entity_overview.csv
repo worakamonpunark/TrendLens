@@ -1,0 +1,20 @@
+Dataset,Entity Field,Total Records,Unique Non-blank Values,Status
+categories,category_id,32,32,PROFILED
+trending_channels,channel_id,10255,10255,PROFILED
+trending_videos,video_id,63187,21843,PROFILED
+trending_videos,channel_id,63187,10255,PROFILED
+trending_videos,category_id,63187,14,PROFILED
+trending_videos,extraction_date,63187,16,PROFILED
+trending_videos,region,63187,24,PROFILED
+comment_states,video_id,35538,19679,PROFILED
+comment_states,extraction_date,35538,15,PROFILED
+control_channels,channel_id,889,889,PROFILED
+control_videos,video_id,3182,994,PROFILED
+control_videos,channel_id,3182,889,PROFILED
+control_videos,category_id,3182,13,PROFILED
+control_videos,extraction_date,3182,5,PROFILED
+control_matches,listed_video_id,12636,2636,PROFILED
+control_matches,control_video_id,12636,994,PROFILED
+control_matches,listed_channel_id,12636,1529,PROFILED
+control_matches,control_channel_id,12636,888,PROFILED
+control_matches,matched_date,12636,5,PROFILED

@@ -1,0 +1,100 @@
+Table,Column,PostgreSQL Type,Nullable
+categories,category_id,INTEGER,False
+categories,category_name,TEXT,False
+channels,channel_id,TEXT,False
+channels,channel_url,TEXT,False
+channels,channel_title,TEXT,False
+channels,custom_url,TEXT,True
+channels,channel_created_at_utc,TIMESTAMPTZ,False
+channels,country,TEXT,True
+videos,video_id,TEXT,False
+videos,title,TEXT,False
+videos,description,TEXT,True
+videos,tags,TEXT,True
+videos,video_url,TEXT,False
+videos,channel_id,TEXT,False
+videos,category_id,INTEGER,False
+videos,published_at_utc,TIMESTAMPTZ,False
+videos,language,TEXT,False
+videos,duration_sec,INTEGER,False
+videos,definition,TEXT,False
+videos,has_caption,BOOLEAN,False
+videos,live_broadcast,TEXT,False
+videos,made_for_kids,BOOLEAN,False
+videos,paid_placement,BOOLEAN,False
+channel_snapshots,channel_id,TEXT,False
+channel_snapshots,extraction_date,DATE,False
+channel_snapshots,source,TEXT,False
+channel_snapshots,subscriber_count,BIGINT,True
+channel_snapshots,channel_view_count,BIGINT,False
+channel_snapshots,channel_video_count,BIGINT,False
+channel_snapshots,subscribers_hidden,BOOLEAN,False
+trending_snapshots,video_id,TEXT,False
+trending_snapshots,extraction_date,DATE,False
+trending_snapshots,region,TEXT,False
+trending_snapshots,extraction_ts_utc,TIMESTAMPTZ,False
+trending_snapshots,observed_channel_id,TEXT,False
+trending_snapshots,observed_published_at_utc,TIMESTAMPTZ,False
+trending_snapshots,rank,INTEGER,False
+trending_snapshots,view_count,BIGINT,False
+trending_snapshots,like_count,BIGINT,True
+trending_snapshots,comment_count,BIGINT,True
+trending_snapshots,age_days,DOUBLE PRECISION,False
+trending_snapshots,views_per_day,DOUBLE PRECISION,False
+trending_snapshots,engagement_rate,DOUBLE PRECISION,True
+trending_snapshots,like_ratio,DOUBLE PRECISION,True
+trending_snapshots,daily_view_gain,BIGINT,True
+trending_snapshots,rank_change,INTEGER,True
+trending_snapshots,is_new_entrant,BOOLEAN,True
+control_snapshots,video_id,TEXT,False
+control_snapshots,extraction_date,DATE,False
+control_snapshots,extraction_ts_utc,TIMESTAMPTZ,False
+control_snapshots,observed_channel_id,TEXT,False
+control_snapshots,observed_published_at_utc,TIMESTAMPTZ,False
+control_snapshots,view_count,BIGINT,False
+control_snapshots,like_count,BIGINT,True
+control_snapshots,comment_count,BIGINT,True
+control_snapshots,age_days,DOUBLE PRECISION,False
+control_snapshots,views_per_day,DOUBLE PRECISION,False
+control_snapshots,engagement_rate,DOUBLE PRECISION,True
+control_snapshots,like_ratio,DOUBLE PRECISION,True
+control_snapshots,daily_view_gain,BIGINT,True
+comments,comment_id,TEXT,False
+comments,video_id,TEXT,False
+comments,extraction_date,DATE,False
+comments,region,TEXT,True
+comments,source,TEXT,False
+comments,comment_rank,INTEGER,False
+comments,text,TEXT,False
+comments,like_count,BIGINT,False
+comments,reply_count,BIGINT,False
+comments,published_at_utc,TIMESTAMPTZ,False
+comments,comment_language,TEXT,True
+comments,is_english,BOOLEAN,True
+comments,sentiment_compound,DOUBLE PRECISION,True
+comments,sentiment_label,TEXT,True
+comment_states,video_id,TEXT,False
+comment_states,extraction_date,DATE,False
+comment_states,last_pull_utc,TIMESTAMPTZ,False
+comment_states,last_comment_count,BIGINT,True
+comment_states,status,TEXT,False
+control_matches,listed_video_id,TEXT,False
+control_matches,control_video_id,TEXT,False
+control_matches,matched_date,DATE,False
+control_matches,matched_at_utc,TIMESTAMPTZ,False
+control_matches,source_data_date,DATE,False
+control_matches,source_channel_data_date,DATE,False
+control_matches,listed_category_id,INTEGER,False
+control_matches,listed_published_at_utc,TIMESTAMPTZ,False
+control_matches,listed_channel_id,TEXT,False
+control_matches,listed_subscriber_count,BIGINT,False
+control_matches,control_published_at_utc,TIMESTAMPTZ,False
+control_matches,control_channel_id,TEXT,False
+control_matches,control_subscriber_count,BIGINT,False
+control_matches,control_channel_data_ts,TIMESTAMP,False
+control_matches,publication_gap_days,DOUBLE PRECISION,False
+control_matches,subscriber_ratio,DOUBLE PRECISION,False
+control_matches,window_days,INTEGER,False
+control_matches,search_region,TEXT,True
+control_matches,search_order,TEXT,False
+control_matches,candidate_pool_size,INTEGER,False

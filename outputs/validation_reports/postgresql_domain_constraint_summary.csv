@@ -1,0 +1,10 @@
+Table,Expected Constraints,Actual Constraints,Passed Constraints,Failed Constraints,Status
+categories,2,2,2,0,PASS
+channels,0,0,0,0,PASS
+videos,1,1,1,0,PASS
+channel_snapshots,4,4,4,0,PASS
+trending_snapshots,9,9,9,0,PASS
+control_snapshots,7,7,7,0,PASS
+comments,5,5,5,0,PASS
+comment_states,2,2,2,0,PASS
+control_matches,6,6,6,0,PASS

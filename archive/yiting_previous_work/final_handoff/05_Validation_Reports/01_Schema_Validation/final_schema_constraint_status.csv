@@ -1,0 +1,56 @@
+Rule ID,Rule Category,Target Table,Rule Description,Severity,Evaluation Unit,Records Evaluated,NULL Rule Results,Valid Records,Violations,Validation Status,Final Policy Interpretation
+DM-01,DOMAIN,categories,category_id > 0,ERROR,Table records,32,0,32,0,PASS,VALIDATED
+DM-02,DOMAIN,categories,category_name is not blank,ERROR,Table records,32,0,32,0,PASS,VALIDATED
+DM-03,DOMAIN,videos,duration_sec >= 0,ERROR,Table records,19720,0,19720,0,PASS,VALIDATED
+DM-04,DOMAIN,channel_snapshots,source belongs to trending or control,ERROR,Table records,10153,0,10153,0,PASS,VALIDATED
+DM-05,DOMAIN,channel_snapshots,subscriber_count >= 0,ERROR,Table records,10153,0,10153,0,PASS,VALIDATED
+DM-06,DOMAIN,channel_snapshots,channel_view_count >= 0,ERROR,Table records,10153,0,10153,0,PASS,VALIDATED
+DM-07,DOMAIN,channel_snapshots,channel_video_count >= 0,ERROR,Table records,10153,0,10153,0,PASS,VALIDATED
+DM-08,DOMAIN,trending_snapshots,region is not blank,ERROR,Table records,53739,0,53739,0,PASS,VALIDATED
+DM-09,DOMAIN,trending_snapshots,rank >= 1,ERROR,Table records,53739,0,53739,0,PASS,VALIDATED
+DM-10,DOMAIN,trending_snapshots,view_count >= 0,ERROR,Table records,53739,0,53739,0,PASS,VALIDATED
+DM-11,DOMAIN,trending_snapshots,like_count >= 0,ERROR,Table records,53739,388,53351,0,PASS,VALIDATED
+DM-12,DOMAIN,trending_snapshots,comment_count >= 0,ERROR,Table records,53739,140,53599,0,PASS,VALIDATED
+DM-13,DOMAIN,trending_snapshots,age_days is finite and >= 0,ERROR,Table records,53739,0,53739,0,PASS,VALIDATED
+DM-14,DOMAIN,trending_snapshots,views_per_day is finite and >= 0,ERROR,Table records,53739,0,53739,0,PASS,VALIDATED
+DM-15,DOMAIN,trending_snapshots,engagement_rate is finite and >= 0,ERROR,Table records,53739,519,53220,0,PASS,VALIDATED
+DM-16,DOMAIN,trending_snapshots,like_ratio is finite and >= 0,ERROR,Table records,53739,388,53351,0,PASS,VALIDATED
+DM-17,DOMAIN,control_snapshots,view_count >= 0,ERROR,Table records,3182,0,3182,0,PASS,VALIDATED
+DM-18,DOMAIN,control_snapshots,like_count >= 0,ERROR,Table records,3182,13,3169,0,PASS,VALIDATED
+DM-19,DOMAIN,control_snapshots,comment_count >= 0,ERROR,Table records,3182,12,3170,0,PASS,VALIDATED
+DM-20,DOMAIN,control_snapshots,age_days is finite and >= 0,ERROR,Table records,3182,0,3182,0,PASS,VALIDATED
+DM-21,DOMAIN,control_snapshots,views_per_day is finite and >= 0,ERROR,Table records,3182,0,3182,0,PASS,VALIDATED
+DM-22,DOMAIN,control_snapshots,engagement_rate is finite and >= 0,ERROR,Table records,3182,25,3157,0,PASS,VALIDATED
+DM-23,DOMAIN,control_snapshots,like_ratio is finite and >= 0,ERROR,Table records,3182,13,3169,0,PASS,VALIDATED
+DM-24,DOMAIN,comment_states,last_comment_count >= 0,ERROR,Table records,29691,76,29615,0,PASS,VALIDATED
+DM-25,DOMAIN,comment_states,status is not blank,ERROR,Table records,29691,0,29691,0,PASS,VALIDATED
+DM-26,DOMAIN,control_matches,listed_subscriber_count > 0,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-27,DOMAIN,control_matches,control_subscriber_count > 0,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-28,DOMAIN,control_matches,publication_gap_days is finite and >= 0,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-29,DOMAIN,control_matches,subscriber_ratio between 0.5 and 2,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-30,DOMAIN,control_matches,window_days belongs to 3 or 7,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-31,DOMAIN,control_matches,candidate_pool_size >= 1,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+CF-01,CROSS-FIELD,trending_snapshots,observed_published_at_utc <= extraction_ts_utc,DIAGNOSTIC,Table records,53739,0,53738,1,WARNING,APPROVED DIAGNOSTIC EXCEPTION
+CF-02,CROSS-FIELD,control_snapshots,observed_published_at_utc <= extraction_ts_utc,ERROR,Table records,3182,0,3182,0,PASS,VALIDATED
+CF-03,CROSS-FIELD,control_matches,listed_video_id differs from control_video_id,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+CF-04,CROSS-FIELD,control_matches,listed_channel_id differs from control_channel_id,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+CF-05,CROSS-FIELD,control_matches,publication_gap_days <= window_days,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+CF-06,CROSS-FIELD,control_matches,listed_published_at_utc <= matched_at_utc,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+CF-07,CROSS-FIELD,control_matches,control_published_at_utc <= matched_at_utc,ERROR,Table records,12636,0,12636,0,PASS,VALIDATED
+DM-32,DOMAIN,comments,source belongs to trending or control,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+DM-33,DOMAIN,comments,comment_rank >= 1,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+DM-34,DOMAIN,comments,like_count >= 0,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+DM-35,DOMAIN,comments,reply_count >= 0,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+DM-36,DOMAIN,comments,sentiment_compound between -1 and 1,ERROR,Table records,4237654,1776658,2460996,0,PASS,VALIDATED
+CF-08,CROSS-FIELD,comments,Publication date in Eastern Time <= extraction_date,DIAGNOSTIC,Table records,4237654,0,4237495,159,WARNING,APPROVED DIAGNOSTIC EXCEPTION
+CF-09,CROSS-FIELD,comments,Sentiment score and label have consistent NULL status,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+CF-10,CROSS-FIELD,comments,Trending comments require a nonblank region,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+CF-11,CROSS-FIELD,comments,Control comments require NULL region,ERROR,Table records,4237654,0,4237654,0,PASS,VALIDATED
+BR-01,BUSINESS,CROSS-TABLE,Each listed video has at most five control videos,ERROR,Listed video groups,2636,0,2636,0,PASS,VALIDATED
+BR-02,BUSINESS,CROSS-TABLE,Matched control videos use distinct control channels,ERROR,Listed video groups,2636,0,2636,0,PASS,VALIDATED
+BR-03,BUSINESS,CROSS-TABLE,Listed videos exist in trending snapshots,ERROR,Match records,12636,0,12636,0,PASS,VALIDATED
+BR-04,BUSINESS,CROSS-TABLE,Matched control videos exist in control snapshots,ERROR,Match records,12636,0,12636,0,PASS,VALIDATED
+BR-05,BUSINESS,CROSS-TABLE,Trending comments reference trending videos,ERROR,Trending comment observations,3726226,0,3726226,0,PASS,VALIDATED
+BR-06,BUSINESS,CROSS-TABLE,Control comments reference control videos,ERROR,Control comment observations,511428,0,511428,0,PASS,VALIDATED
+BR-07,BUSINESS,CROSS-TABLE,Comment states reference trending videos,ERROR,Comment state records,29691,0,29691,0,PASS,VALIDATED
+BR-08,BUSINESS,CROSS-TABLE,Trending ranks do not exceed 200,ERROR,Trending snapshot records,53739,0,53739,0,PASS,VALIDATED

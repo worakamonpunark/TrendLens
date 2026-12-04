@@ -1,0 +1,3 @@
+Dataset Key,Output File,Expected Records,Exported Records,Expected Columns,Exported Columns,Header Match,Record Count Match,Column NULL Counts Match,Type Restoration,Exported NULL Values,Verification Chunks,File Size (MiB),Processing Time (Seconds),Verification Status
+trending_comments,trending_comments_cleaned.csv,4261190,4261190,14,14,True,True,True,PASS,5964418,43,813.77,35.84,PASS
+control_comments,control_comments_cleaned.csv,511428,511428,14,14,True,True,True,PASS,1017118,6,100.24,4.44,PASS

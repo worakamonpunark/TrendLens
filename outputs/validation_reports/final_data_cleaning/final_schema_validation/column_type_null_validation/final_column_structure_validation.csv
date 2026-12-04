@@ -1,0 +1,10 @@
+Target Table,Expected Columns,Actual Columns,Column Count Match,Column Names Match,Column Order Match,Unique Column Names,Missing Columns,Missing Column Names,Unexpected Columns,Unexpected Column Names,Validation Status
+categories,2,2,True,True,True,True,0,,0,,PASS
+channels,6,6,True,True,True,True,0,,0,,PASS
+videos,15,15,True,True,True,True,0,,0,,PASS
+channel_snapshots,7,7,True,True,True,True,0,,0,,PASS
+trending_snapshots,18,18,True,True,True,True,0,,0,,PASS
+control_snapshots,14,14,True,True,True,True,0,,0,,PASS
+comments,14,14,True,True,True,True,0,,0,,PASS
+comment_states,5,5,True,True,True,True,0,,0,,PASS
+control_matches,20,20,True,True,True,True,0,,0,,PASS

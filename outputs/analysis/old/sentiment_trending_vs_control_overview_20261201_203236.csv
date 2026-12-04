@@ -1,0 +1,7 @@
+source,grp,days,comments,comments_per_day,vader_scored_pct,avg_sentiment_all_days,common_days,comments_per_day_common,avg_sentiment_common_days
+trending,"Trending, 4 pooled",15,1567573,104505,85.8,0.154,4,102128,0.161
+trending,US,15,971385,64759,88.9,0.141,4,64497,0.154
+trending,CA,15,261387,17426,72.3,0.185,4,16079,0.178
+trending,AU,15,201828,13455,87.7,0.166,4,12507,0.162
+trending,GB,15,132973,8865,86.2,0.18,4,9046,0.187
+control,(control),5,511428,102286,71.6,0.152,4,95146,0.154

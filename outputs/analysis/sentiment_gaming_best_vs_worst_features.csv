@@ -1,0 +1,21 @@
+winner_definition,feature,top_group,bottom_group,all_gaming
+sentiment (top = most positive),videos,200.0,200.0,797.0
+sentiment (top = most positive),mean XLM-R score,0.255,-0.353,-0.052
+sentiment (top = most positive),share about GTA 6,0.23,0.33,0.286
+sentiment (top = most positive),share gameplay or stream,0.855,0.705,0.789
+sentiment (top = most positive),share news or commentary,0.09,0.245,0.142
+sentiment (top = most positive),median length (minutes),28.1,24.5,26.9
+sentiment (top = most positive),median views,171758.0,217463.0,227624.0
+sentiment (top = most positive),median engagement rate,0.0317,0.0247,0.0247
+sentiment (top = most positive),median days on the list,1.0,1.0,1.0
+sentiment (top = most positive),median best rank,104.0,110.0,108.0
+engagement (top = highest engagement rate),videos,199.0,199.0,797.0
+engagement (top = highest engagement rate),mean XLM-R score,0.003,-0.083,-0.052
+engagement (top = highest engagement rate),share about GTA 6,0.116,0.492,0.286
+engagement (top = highest engagement rate),share gameplay or stream,0.789,0.834,0.789
+engagement (top = highest engagement rate),share news or commentary,0.116,0.101,0.142
+engagement (top = highest engagement rate),median length (minutes),28.9,21.3,26.9
+engagement (top = highest engagement rate),median views,177236.0,456158.0,227624.0
+engagement (top = highest engagement rate),median engagement rate,0.0472,0.0114,0.0247
+engagement (top = highest engagement rate),median days on the list,1.0,1.0,1.0
+engagement (top = highest engagement rate),median best rank,112.0,97.0,108.0

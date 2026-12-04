@@ -1,0 +1,3 @@
+Source,Comment Observations,Unique Comment IDs,Unique Commented Videos,Available Sentiment,Missing Sentiment,Sentiment Coverage (%)
+control,511428,511428,975,365938,145490,71.5522
+trending,4261190,4260641,20390,2361201,1899989,55.4118

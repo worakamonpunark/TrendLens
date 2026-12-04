@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, ai, tone, bullets, video_card, table, top_card, pills, scope %}
+{% block title %}Videos and channels{% endblock %}
+{% block content %}
+<h1>Videos and channels</h1>
+<p class="lead">Does a video that viewers like more also perform better? And what is behind the most popular videos with very positive or very negative comments?</p>
+{{ scope("Trending videos of the US, Canada, the UK and Australia (a video counts once). Popular videos: the top 10% by views, with sentiment from about 10 comments each. YouTubers are ranked by their number of different trending videos; the videos read closely are the #1 YouTuber's, the 10 with most days on the list and the 10 with most views.") }}
+
+<h2>Sentiment and performance</h2>
+<div class="controls">
+  {{ select("Performance measure", "v-scatter", "y", [("log_views", "Views"), ("engagement_rate", "Engagement rate"), ("views_per_day", "Views per day")], "log_views") }}
+  {{ select("Category", "v-scatter", "category", category_options, "All categories") }}
+</div>
+<div class="grid g2" style="grid-template-columns:3fr 2fr">
+  <div class="card flush">{{ chart("v-scatter", "perf_scatter") }}</div>
+  <div>
+    <div class="controls" style="margin-top:0">
+      {{ select("Compare the thirds on", "v-groups", "metric", [("median_engagement_rate", "Engagement rate"), ("median_views", "Views"), ("median_views_per_day", "Views per day")], "median_engagement_rate") }}
+    </div>
+    <div class="card flush">{{ chart("v-groups", "perf_groups") }}</div>
+  </div>
+</div>
+<p class="note" style="margin-top:12px">Each dot is one trending video. There is no clear link between sentiment and views; a small link with engagement rate is partly the Music effect (Music is positive and has high engagement).</p>
+
+<h2>Days on the list and best rank</h2>
+<div class="controls">
+  {{ select("Show", "v-days", "view", [("days", "Days on the popular list"), ("rank", "Best rank reached")], "days") }}
+</div>
+<div class="card flush">{{ chart("v-days", "days_rank") }}</div>
+{% if rank_notes %}<div class="note" style="margin-top:12px">{% for t in rank_notes %}{{ t }}{% if not loop.last %}<br>{% endif %}{% endfor %}</div>{% endif %}
+
+<h2>Popular videos: very positive and very negative {{ ai("Gemini read the comments of these videos") }}</h2>
+<p class="lead">The 10 most-viewed videos with the most negative and the most positive average comment score. A negative score does not always mean unhappy viewers: <span class="flag">banter</span> marks videos whose comments are friendly hype or jokes that sentiment models read as negative.</p>
+<div class="chips">
+  <button class="chip active" data-rows="pop-list" data-attr="group" data-value="all">All</button>
+  <button class="chip" data-rows="pop-list" data-attr="group" data-value="negative">Most negative</button>
+  <button class="chip" data-rows="pop-list" data-attr="group" data-value="positive">Most positive</button>
+</div>
+<div id="pop-list">
+  {% for v in popular %}{{ video_card(v, ("group", v.group)) }}{% endfor %}
+  {% if not popular %}<div class="note warn">popular_video_reading.csv was not found. Run cell 7.6k.</div>{% endif %}
+</div>
+<p class="note warn">The two groups differ by category (most of the negative ones are Gaming and all of the positive ones are Music), so compare them with care.</p>
+{% if most_negative %}
+<details class="card" style="margin-top:12px">
+  <summary><b>The {{ most_negative | length }} most-viewed videos with the lowest comment score: XLM-R and VADER side by side</b></summary>
+  <p class="small muted">VADER often reads the same comments as less negative, which is one reason the project uses XLM-R and Gemini for comparisons.</p>
+  {{ table(most_negative, [("title", "Video", ""), ("channel", "Channel", ""), ("views", "Views", "int"), ("xlmr_mean", "XLM-R score", "signed"), ("xlmr_negative", "XLM-R negative", "pct"), ("vader_mean", "VADER score", "signed"), ("vader_negative", "VADER negative", "pct")]) }}
+</details>
+{% endif %}
+
+<h2>The most-trending YouTubers</h2>
+<div class="grid g2" style="grid-template-columns:3fr 2fr">
+  <div class="card flush">{{ chart("v-channels", "top_channels") }}</div>
+  <div class="card">
+    {% if top %}
+    <h3>#1: {{ top.name }} {{ ai("Based on " ~ top.videos ~ " of its trending videos") }}</h3>
+    <p>Overall tone: {{ tone(top.tone) }}</p>
+    <p class="small">{{ top.summary }}</p>
+    <b class="small">What viewers talk about</b>{{ pills(top.themes) }}
+    {% else %}<p class="muted">top1_channel_summary.csv was not found. Run cell 7.5.</p>{% endif %}
+  </div>
+</div>
+
+<h2>Top videos: what viewers say {{ ai("Gemini summarised the comments of each video") }}</h2>
+<p class="lead">Summaries of the comments under three kinds of top videos: the 10 most-viewed, the 10 that stayed longest on the popular list, and every trending video of the #1 YouTuber. The groups are rebuilt from views, days on the list and channel; a few videos had too few comments to summarise.</p>
+{% if top_groups %}
+<div class="kpis">
+  {% for g in top_groups %}{% if g.direction %}
+  <div class="kpi"><b>{{ g.direction.positive }} positive · {{ g.direction.mixed }} mixed · {{ g.direction.negative }} negative</b><span>{{ g.label }}: {{ g.direction.summarised }} of {{ g.total }} summarised, average VADER score {{ g.direction.vader | signed }}</span></div>
+  {% endif %}{% endfor %}
+</div>
+<div class="chips">
+  {% for g in top_groups %}<button class="chip {{ 'active' if loop.first else '' }}" data-rows="top-list" data-attr="group" data-value="{{ g.key }}">{{ g.label }}</button>{% endfor %}
+</div>
+<div id="top-list">
+  {% for g in top_groups %}{% for v in g.videos %}{{ top_card(v, g.key) }}{% endfor %}{% endfor %}
+</div>
+{% else %}<div class="note warn">video_comment_summaries.csv or sentiment_trending_video_stats_vader.csv was not found.</div>{% endif %}
+{% endblock %}

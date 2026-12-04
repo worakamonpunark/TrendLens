@@ -1,0 +1,12 @@
+game,videos,xlmr_mean,xlmr_negative,median_engagement_rate,enough_videos
+gta 6,228,-0.091,0.398,0.0183,True
+roblox,69,0.036,0.261,0.0235,True
+minecraft,59,-0.047,0.346,0.0342,True
+gaming,54,-0.067,0.357,0.0305,True
+league of legends,20,-0.111,0.44,0.021,False
+gta 5,18,0.03,0.278,0.0371,False
+ea sports fc,13,-0.033,0.331,0.0205,False
+football manager,11,-0.016,0.327,0.0351,False
+gaming challenge,11,-0.068,0.373,0.0267,False
+world of warcraft,11,-0.135,0.445,0.0198,False
+pokemon,10,0.076,0.3,0.0443,False

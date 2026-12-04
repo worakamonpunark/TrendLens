@@ -1,0 +1,10 @@
+Dataset Key,Dataset,Expected Source Key,Total Records,Unique Source Keys,Duplicate Key Groups,Records Involved in Duplicate Keys,Excess Duplicate Key Records,Exact Duplicate Excess Records,Conflicting Key Groups,Duplicate Key Rate (%),Assessment Status,Cross-file Duplicate Keys
+categories,Categories,category_id,32,32,0,0,0,0,0,0.0,PASS,0
+trending_channels,Trending Channels,channel_id,10255,10255,0,0,0,0,0,0.0,PASS,0
+trending_videos,Trending Videos,"extraction_date, region, video_id",63187,63187,0,0,0,0,0,0.0,PASS,0
+comment_states,Comment States,"extraction_date, video_id",35538,35538,0,0,0,0,0,0.0,PASS,0
+control_channels,Control Channels,channel_id,889,889,0,0,0,0,0,0.0,PASS,0
+control_videos,Control Videos,"extraction_date, video_id",3182,3182,0,0,0,0,0,0.0,PASS,0
+control_matches,Control Matches,"listed_video_id, control_video_id",12636,12636,0,0,0,0,0,0.0,PASS,0
+control_comments,Control Comments,comment_id,511428,511428,0,0,0,0,0,0.0,PASS,0
+trending_comments,Trending Comments,comment_id,4261190,4260641,549,1098,549,0,549,0.0129,CONFLICTING DUPLICATES,549

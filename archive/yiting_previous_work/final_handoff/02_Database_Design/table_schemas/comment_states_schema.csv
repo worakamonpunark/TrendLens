@@ -1,0 +1,6 @@
+Load Order,Table,Column Position,Column,PostgreSQL Type,Nullable,Key Role,Primary Key,Primary Key Position,Foreign Key,Referenced Table,Referenced Column,Foreign Key Reference,Revision ID,Revision Status,Revision Notes
+8,comment_states,1,video_id,TEXT,NO,"PK, FK",True,1,True,videos,video_id,videos(video_id),,UNCHANGED,
+8,comment_states,2,extraction_date,DATE,NO,PK,True,2,False,,,,,UNCHANGED,
+8,comment_states,3,last_pull_utc,TIMESTAMP WITH TIME ZONE,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+8,comment_states,4,last_comment_count,BIGINT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+8,comment_states,5,status,TEXT,NO,NON-KEY,False,,False,,,,,UNCHANGED,

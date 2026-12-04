@@ -1,0 +1,11 @@
+Table,Constraint Name,Check Expression Expected,Validated Expected,Check Expression Actual,Validated Actual,Constraint Exists,Expression Match,Validated Match,Status
+comments,ck_comments_control_region_null,((source <> 'control'::text) OR (region IS NULL)),True,((source <> 'control'::text) OR (region IS NULL)),True,True,True,True,PASS
+comments,ck_comments_publication_before_collection,(((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1)),True,(((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1)),True,True,True,True,PASS
+comments,ck_comments_sentiment_missingness_consistent,((sentiment_compound IS NULL) = (sentiment_label IS NULL)),True,((sentiment_compound IS NULL) = (sentiment_label IS NULL)),True,True,True,True,PASS
+comments,ck_comments_trending_region_required,((source <> 'trending'::text) OR ((region IS NOT NULL) AND (region ~ '[^[:space:]]'::text))),True,((source <> 'trending'::text) OR ((region IS NOT NULL) AND (region ~ '[^[:space:]]'::text))),True,True,True,True,PASS
+control_matches,ck_control_matches_control_publication_before_match,(control_published_at_utc <= matched_at_utc),True,(control_published_at_utc <= matched_at_utc),True,True,True,True,PASS
+control_matches,ck_control_matches_different_channels,(listed_channel_id <> control_channel_id),True,(listed_channel_id <> control_channel_id),True,True,True,True,PASS
+control_matches,ck_control_matches_different_videos,(listed_video_id <> control_video_id),True,(listed_video_id <> control_video_id),True,True,True,True,PASS
+control_matches,ck_control_matches_listed_publication_before_match,(listed_published_at_utc <= matched_at_utc),True,(listed_published_at_utc <= matched_at_utc),True,True,True,True,PASS
+control_matches,ck_control_matches_publication_gap_within_window,(publication_gap_days <= (window_days)::double precision),True,(publication_gap_days <= (window_days)::double precision),True,True,True,True,PASS
+control_snapshots,ck_control_snapshots_publication_before_extraction,(observed_published_at_utc <= extraction_ts_utc),True,(observed_published_at_utc <= extraction_ts_utc),True,True,True,True,PASS

@@ -1,0 +1,155 @@
+Dataset Key,Dataset,Column,Source Key Column,Total Records,Actual Null Count,Empty String Count,Whitespace Only Count,Confirmed Missing Count,Potential Placeholder Count,Missing (%),Potential Placeholder (%),Non-Missing Count,Missingness Status
+categories,Categories,category_id,True,32,0,0,0,0,0,0.0,0.0,32,NO MISSING VALUES
+categories,Categories,category_name,False,32,0,0,0,0,0,0.0,0.0,32,NO MISSING VALUES
+trending_channels,Trending Channels,channel_id,True,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,channel_url,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,extraction_date,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,channel_title,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,custom_url,False,10255,0,1201,0,1201,0,11.7114,0.0,9054,PARTIALLY MISSING
+trending_channels,Trending Channels,channel_created_at_utc,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,country,False,10255,0,2670,0,2670,0,26.0361,0.0,7585,PARTIALLY MISSING
+trending_channels,Trending Channels,subscribers_hidden,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,subscriber_count,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,channel_view_count,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_channels,Trending Channels,channel_video_count,False,10255,0,0,0,0,0,0.0,0.0,10255,NO MISSING VALUES
+trending_videos,Trending Videos,extraction_date,True,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,extraction_ts_et,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,extraction_ts_utc,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,region,True,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,rank,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,video_id,True,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,title,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,description,False,63187,0,1125,0,1125,0,1.7804,0.0,62062,PARTIALLY MISSING
+trending_videos,Trending Videos,tags,False,63187,0,13159,0,13159,0,20.8255,0.0,50028,PARTIALLY MISSING
+trending_videos,Trending Videos,video_url,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,channel_id,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,channel_title,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,channel_url,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,category_id,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,category_name,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,published_at_utc,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,published_at_et,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,et_publish_day,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,et_publish_hour,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,local_publish_day,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,local_publish_hour,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,language,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,duration_sec,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,definition,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,has_caption,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,live_broadcast,False,63187,0,0,0,0,63187,0.0,100.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,made_for_kids,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,paid_placement,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,view_count,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,like_count,False,63187,0,455,0,455,0,0.7201,0.0,62732,PARTIALLY MISSING
+trending_videos,Trending Videos,comment_count,False,63187,0,167,0,167,0,0.2643,0.0,63020,PARTIALLY MISSING
+trending_videos,Trending Videos,age_days,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,views_per_day,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,engagement_rate,False,63187,0,611,0,611,0,0.967,0.0,62576,PARTIALLY MISSING
+trending_videos,Trending Videos,like_ratio,False,63187,0,455,0,455,0,0.7201,0.0,62732,PARTIALLY MISSING
+trending_videos,Trending Videos,duration_min,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,duration_bucket,False,63187,0,0,0,0,0,0.0,0.0,63187,NO MISSING VALUES
+trending_videos,Trending Videos,daily_view_gain,False,63187,0,30645,0,30645,0,48.4989,0.0,32542,PARTIALLY MISSING
+trending_videos,Trending Videos,rank_change,False,63187,0,32597,0,32597,0,51.5881,0.0,30590,PARTIALLY MISSING
+trending_videos,Trending Videos,is_new_entrant,False,63187,0,4760,0,4760,0,7.5332,0.0,58427,PARTIALLY MISSING
+comment_states,Comment States,extraction_date,True,35538,0,0,0,0,0,0.0,0.0,35538,NO MISSING VALUES
+comment_states,Comment States,video_id,True,35538,0,0,0,0,0,0.0,0.0,35538,NO MISSING VALUES
+comment_states,Comment States,last_pull_utc,False,35538,0,0,0,0,0,0.0,0.0,35538,NO MISSING VALUES
+comment_states,Comment States,last_comment_count,False,35538,0,95,0,95,0,0.2673,0.0,35443,PARTIALLY MISSING
+comment_states,Comment States,status,False,35538,0,0,0,0,0,0.0,0.0,35538,NO MISSING VALUES
+control_channels,Control Channels,channel_id,True,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,channel_url,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,extraction_date,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,channel_title,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,custom_url,False,889,0,3,0,3,0,0.3375,0.0,886,PARTIALLY MISSING
+control_channels,Control Channels,channel_created_at_utc,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,country,False,889,0,192,0,192,0,21.5973,0.0,697,PARTIALLY MISSING
+control_channels,Control Channels,subscribers_hidden,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,subscriber_count,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,channel_view_count,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_channels,Control Channels,channel_video_count,False,889,0,0,0,0,0,0.0,0.0,889,NO MISSING VALUES
+control_videos,Control Videos,extraction_date,True,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,extraction_ts_et,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,extraction_ts_utc,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,region,False,3182,0,3182,0,3182,0,100.0,0.0,0,COMPLETELY MISSING
+control_videos,Control Videos,video_id,True,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,title,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,description,False,3182,0,796,0,796,0,25.0157,0.0,2386,PARTIALLY MISSING
+control_videos,Control Videos,tags,False,3182,0,1596,0,1596,0,50.1571,0.0,1586,PARTIALLY MISSING
+control_videos,Control Videos,video_url,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,channel_id,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,channel_title,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,channel_url,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,category_id,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,category_name,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,published_at_utc,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,published_at_et,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,et_publish_day,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,et_publish_hour,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,local_publish_day,False,3182,0,3182,0,3182,0,100.0,0.0,0,COMPLETELY MISSING
+control_videos,Control Videos,local_publish_hour,False,3182,0,3182,0,3182,0,100.0,0.0,0,COMPLETELY MISSING
+control_videos,Control Videos,language,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,duration_sec,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,definition,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,has_caption,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,live_broadcast,False,3182,0,0,0,0,3181,0.0,99.9686,3182,NO MISSING VALUES
+control_videos,Control Videos,made_for_kids,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,paid_placement,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,view_count,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,like_count,False,3182,0,13,0,13,0,0.4085,0.0,3169,PARTIALLY MISSING
+control_videos,Control Videos,comment_count,False,3182,0,12,0,12,0,0.3771,0.0,3170,PARTIALLY MISSING
+control_videos,Control Videos,age_days,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,views_per_day,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,engagement_rate,False,3182,0,25,0,25,0,0.7857,0.0,3157,PARTIALLY MISSING
+control_videos,Control Videos,like_ratio,False,3182,0,13,0,13,0,0.4085,0.0,3169,PARTIALLY MISSING
+control_videos,Control Videos,duration_min,False,3182,0,0,0,0,0,0.0,0.0,3182,NO MISSING VALUES
+control_videos,Control Videos,duration_bucket,False,3182,0,1,0,1,0,0.0314,0.0,3181,PARTIALLY MISSING
+control_videos,Control Videos,daily_view_gain,False,3182,0,2253,0,2253,0,70.8045,0.0,929,PARTIALLY MISSING
+control_matches,Control Matches,listed_video_id,True,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,control_video_id,True,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,matched_date,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,matched_at_utc,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,source_data_date,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,source_channel_data_date,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,listed_category_id,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,listed_published_at_utc,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,listed_channel_id,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,listed_subscriber_count,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,control_published_at_utc,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,control_channel_id,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,control_subscriber_count,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,control_channel_data_date,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,publication_gap_days,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,subscriber_ratio,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,window_days,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,search_region,False,12636,0,12636,0,12636,0,100.0,0.0,0,COMPLETELY MISSING
+control_matches,Control Matches,search_order,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+control_matches,Control Matches,candidate_pool_size,False,12636,0,0,0,0,0,0.0,0.0,12636,NO MISSING VALUES
+trending_comments,Trending Comments,extraction_date,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,comment_id,True,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,video_id,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,region,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,comment_rank,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,text,False,4261190,0,0,0,0,28,0.0,0.0007,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,like_count,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,reply_count,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,published_at_utc,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,published_at_et,False,4261190,0,0,0,0,0,0.0,0.0,4261190,NO MISSING VALUES
+trending_comments,Trending Comments,comment_language,False,4261190,0,1082220,0,1082220,0,25.3971,0.0,3178970,PARTIALLY MISSING
+trending_comments,Trending Comments,is_english,False,4261190,0,1082220,0,1082220,0,25.3971,0.0,3178970,PARTIALLY MISSING
+trending_comments,Trending Comments,sentiment_compound,False,4261190,0,1899989,0,1899989,0,44.5882,0.0,2361201,PARTIALLY MISSING
+trending_comments,Trending Comments,sentiment_label,False,4261190,0,1899989,0,1899989,0,44.5882,0.0,2361201,PARTIALLY MISSING
+control_comments,Control Comments,extraction_date,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,comment_id,True,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,video_id,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,region,False,511428,0,511428,0,511428,0,100.0,0.0,0,COMPLETELY MISSING
+control_comments,Control Comments,comment_rank,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,text,False,511428,0,0,0,0,3,0.0,0.0006,511428,NO MISSING VALUES
+control_comments,Control Comments,like_count,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,reply_count,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,published_at_utc,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,published_at_et,False,511428,0,0,0,0,0,0.0,0.0,511428,NO MISSING VALUES
+control_comments,Control Comments,comment_language,False,511428,0,107355,0,107355,0,20.9912,0.0,404073,PARTIALLY MISSING
+control_comments,Control Comments,is_english,False,511428,0,107355,0,107355,0,20.9912,0.0,404073,PARTIALLY MISSING
+control_comments,Control Comments,sentiment_compound,False,511428,0,145490,0,145490,0,28.4478,0.0,365938,PARTIALLY MISSING
+control_comments,Control Comments,sentiment_label,False,511428,0,145490,0,145490,0,28.4478,0.0,365938,PARTIALLY MISSING

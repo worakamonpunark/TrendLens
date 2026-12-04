@@ -1,0 +1,4 @@
+rank_group,videos,xlmr_mean,xlmr_negative,vader_mean,enough_videos
+best rank 1-10,19,0.025,0.353,0.137,False
+11-50,19,-0.052,0.384,0.15,False
+51 or lower,37,-0.285,0.589,0.125,True

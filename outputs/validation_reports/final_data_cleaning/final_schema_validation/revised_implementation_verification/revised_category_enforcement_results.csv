@@ -1,0 +1,13 @@
+Test ID,Test Description,Target Table,Expected Result,Actual Result,Expected SQLSTATE,Actual SQLSTATE,Expected Constraint,Actual Constraint,Expected Column,Actual Column,Error Message,Verification Status
+CAT-1-01,Accept valid historical category,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+CAT-1-02,Reject nonexistent category reference,trending_snapshots,REJECT,REJECT,23503,23503,fk_trending_snapshots_observed_category_id,fk_trending_snapshots_observed_category_id,,,"insert or update on table ""trending_snapshots"" violates foreign key constraint ""fk_trending_snapshots_observed_category_id""
+DETAIL:  Key (observed_category_id)=(45) is not present in table ""categories"".",PASS
+CAT-1-03,Reject NULL historical category,trending_snapshots,REJECT,REJECT,23502,23502,,,observed_category_id,observed_category_id,"null value in column ""observed_category_id"" of relation ""trending_snapshots"" violates not-null constraint
+DETAIL:  Failing row contains (--df56vDfD8, 2026-11-19, ID, 2026-11-19 21:00:08-05, UCwCZKz_pPJ1bb506HZPuMdQ, 2026-11-19 05:49:38-05, 137, 35182, 655, 180, 0.6323, 55641.36, 0.023734, 0.018617, null, null, t, null).",PASS
+CAT-1-04,Accept historical category different from canonical video category,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+CAT-2-01,Accept valid historical category,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+CAT-2-02,Reject nonexistent category reference,control_snapshots,REJECT,REJECT,23503,23503,fk_control_snapshots_observed_category_id,fk_control_snapshots_observed_category_id,,,"insert or update on table ""control_snapshots"" violates foreign key constraint ""fk_control_snapshots_observed_category_id""
+DETAIL:  Key (observed_category_id)=(45) is not present in table ""categories"".",PASS
+CAT-2-03,Reject NULL historical category,control_snapshots,REJECT,REJECT,23502,23502,,,observed_category_id,observed_category_id,"null value in column ""observed_category_id"" of relation ""control_snapshots"" violates not-null constraint
+DETAIL:  Failing row contains (-022Lx7u4sw, 2026-11-19, 2026-11-19 22:37:52-05, UCXuqSBlHAE6Xw-yeJA0Tunw, 2026-11-13 14:07:18-05, 262676, 9399, 335, 6.3546, 41336.56, 0.037057, 0.035782, null, null).",PASS
+CAT-2-04,Accept historical category different from canonical video category,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS

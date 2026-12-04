@@ -1,0 +1,4 @@
+Revision ID,Affected Tables,Revision Type,Previous Design,Final Proposed Design,Reason,Transformation Status,Database Implementation Status
+SR-01,comments,PRIMARY KEY,comment_id,"comment_id, source, extraction_date",Preserve repeated comment observations across sources and extraction dates.,COMPLETE,PENDING
+SR-02,comments,CHECK CONSTRAINT,Publication ET date <= extraction_date,"Replace strict date enforcement with documented temporal diagnostic validation, subject to source semantics confirmation.",Preserve 159 cross-midnight temporal exceptions.,EXCEPTIONS PRESERVED,PENDING CONFIRMATION
+SR-03,"trending_snapshots, control_snapshots",COLUMN AND FOREIGN KEY,Category stored only in videos.,Add observed_category_id INTEGER NOT NULL to both snapshot tables with foreign keys referencing categories.category_id.,Preserve historical video category assignments.,COMPLETE,PENDING

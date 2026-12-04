@@ -1,0 +1,41 @@
+category_id,category_name,duration_bucket,duration_order,video_count,median_views_per_day,median_engagement_pct
+20,Gaming,Under 1 min,1,59,213394.27,2.191
+20,Gaming,1 to under 5 min,2,244,149388.84,2.2003
+20,Gaming,5 to under 20 min,3,4688,111419.08,1.5337
+20,Gaming,20 min or more,4,9030,143309.26,1.6676
+10,Music,Under 1 min,1,23,57961.79,3.4378
+10,Music,1 to under 5 min,2,3260,30949.64,1.5643
+10,Music,5 to under 20 min,3,776,26077.48,0.8441
+10,Music,20 min or more,4,474,45388.13,0.5212
+24,Entertainment,Under 1 min,1,38,97011.82,1.2742
+24,Entertainment,1 to under 5 min,2,295,165952.38,1.263
+24,Entertainment,5 to under 20 min,3,427,117492.47,2.652
+24,Entertainment,20 min or more,4,537,128589.43,2.189
+22,People & Blogs,Under 1 min,1,13,181844.33,1.4116
+22,People & Blogs,1 to under 5 min,2,258,24211.5,1.1388
+22,People & Blogs,5 to under 20 min,3,449,43871.02,1.5957
+22,People & Blogs,20 min or more,4,557,60858.81,1.3092
+1,Film & Animation,Under 1 min,1,31,78418.71,1.0378
+1,Film & Animation,1 to under 5 min,2,116,136380.02,0.8829
+1,Film & Animation,5 to under 20 min,3,96,102122.11,2.2842
+1,Film & Animation,20 min or more,4,53,97926.38,1.5354
+28,Science & Technology,Under 1 min,1,0,,
+28,Science & Technology,1 to under 5 min,2,3,155762.44,1.2396
+28,Science & Technology,5 to under 20 min,3,59,162897.14,2.074
+28,Science & Technology,20 min or more,4,31,150746.54,2.4246
+25,News & Politics,Under 1 min,1,1,78319.88,0.527
+25,News & Politics,1 to under 5 min,2,24,61397.76,0.9342
+25,News & Politics,5 to under 20 min,3,49,96435.75,1.0924
+25,News & Politics,20 min or more,4,16,13387.5,1.721
+23,Comedy,Under 1 min,1,1,75859.44,0.0071
+23,Comedy,1 to under 5 min,2,27,247162.53,2.8268
+23,Comedy,5 to under 20 min,3,32,196507.44,2.5262
+23,Comedy,20 min or more,4,10,149103.14,3.2194
+27,Education,Under 1 min,1,1,,4.1946
+27,Education,1 to under 5 min,2,9,93868.03,3.0756
+27,Education,5 to under 20 min,3,32,113130.04,2.0825
+27,Education,20 min or more,4,17,207577.15,2.1151
+17,Sports,Under 1 min,1,0,,
+17,Sports,1 to under 5 min,2,1,,
+17,Sports,5 to under 20 min,3,6,,5.3314
+17,Sports,20 min or more,4,47,238125.24,1.6122

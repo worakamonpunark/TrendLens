@@ -1,0 +1,3 @@
+Revision ID,Priority ID,Target Table,Object Type,Current Design,Proposed Design,Rationale,Affected Records,Revision Priority,Decision Status
+SR-01,CP-01,comments,PRIMARY KEY,PRIMARY KEY (comment_id),"PRIMARY KEY (comment_id, source, extraction_date)",Preserve temporal and source-specific comment observations.,8434,REQUIRED,PROPOSED
+SR-02,CP-02,comments,CHECK CONSTRAINT,ck_comments_publication_before_collection,Replace strict CHECK with diagnostic validation,Recorded collection dates may represent batch dates rather than individual comment retrieval dates.,159,REQUIRED,PENDING SOURCE SEMANTICS CONFIRMATION

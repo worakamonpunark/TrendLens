@@ -1,0 +1,2 @@
+Revision ID,Affected Tables,Previous Design,Revised Design,New Fields,New Foreign Keys,Additional Tables,Affected Video IDs,Historical Category Differences,Expected Historical Observations,Observations Removed,Review Recommendation,Implementation Status
+SR-03,"trending_snapshots, control_snapshots",Canonical category stored in videos only,Preserve observed_category_id in both video snapshot tables,2,2,0,2,4,66369,0,APPROVE,PENDING

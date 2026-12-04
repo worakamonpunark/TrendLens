@@ -1,0 +1,9 @@
+Verification,Expected,Actual,Status
+Foreign Key Definitions,16,16,PASS
+Matching and Active FK Definitions,16,16,PASS
+Foreign Key Relationships Validated,16,16,PASS
+Foreign Key Reference Checks,4550881,5127245,PASS
+NULL Foreign Key References,0,0,PASS
+Matched Non-NULL References,5127245,5127245,PASS
+Orphan Foreign Key References,0,0,PASS
+Relationships Passing FK Validation,16,16,PASS

@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+SNV-01,All expected schema fields represented,PASS
+SNV-02,All nine target tables represented,PASS
+SNV-03,All field identities match,PASS
+SNV-04,No duplicate schema fields,PASS
+SNV-05,All PostgreSQL data types match,PASS
+SNV-06,All nullability definitions match,PASS
+SNV-07,All record coverage counts match,PASS
+SNV-08,All fields comply with NULL policy,PASS
+SNV-09,Required field count matches,PASS
+SNV-10,Nullable field count matches,PASS
+SNV-11,Required and nullable fields reconcile,PASS
+SNV-12,Required fields contain no SQL NULL values,PASS
+SNV-13,All SQL NULL values occur in nullable fields,PASS
+SNV-14,Nullability data cell totals reconcile,PASS
+SNV-15,Primary key field membership count matches,PASS
+SNV-16,Foreign key field membership count matches,PASS
+SNV-17,All primary key fields are NOT NULL,PASS
+SNV-18,Primary key fields contain no NULL values,PASS
+SNV-19,All table schema coverage validations passed,PASS
+SNV-20,All field schema reconciliation checks passed,PASS

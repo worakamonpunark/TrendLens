@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, ai, select, table, scope %}
+{% block title %}Method and caveats{% endblock %}
+{% block content %}
+<h1>Method and caveats</h1>
+<p class="lead">How the sentiment was measured, how well each method works, and what to keep in mind when reading the results.</p>
+{{ scope("The language charts below can show every country in the data; the other results on this page use the four main countries.") }}
+
+<h2>Three methods, checked against hand labels</h2>
+<div class="grid g2">
+  <div class="card flush">{{ chart("m-acc", "method_accuracy") }}</div>
+  <div class="card flush">{{ chart("m-neg", "method_negative") }}</div>
+</div>
+<div class="grid g3" style="margin-top:14px">
+  <div class="card"><h3>VADER</h3><p class="small">A fast word-list method for English. The baseline: it misses slang and sarcasm and cannot read other languages.</p></div>
+  <div class="card"><h3>XLM-RoBERTa (XLM-R)</h3><p class="small">A multilingual language model. Used to compare groups (trending vs control, categories), with a 95% interval for each difference. It leans negative.</p></div>
+  <div class="card"><h3>Gemini {{ ai("Gemini is generative AI") }}</h3><p class="small">Reads 500 random comments one by one, and also summarises themes. Best on the hand labels, so used for real shares (positive, neutral, negative).</p></div>
+</div>
+
+<h2>How often the methods agree</h2>
+<div class="card">
+  <table class="t"><thead><tr><th>Pair</th><th>Comments</th><th>Agreement</th><th>Kappa</th></tr></thead><tbody>
+    {% for r in agree %}<tr><td>{{ r.pair }}</td><td>{{ r.comments | thousands }}</td><td>{{ '%.0f' % (r.agreement * 100) }}%</td><td>{{ '%.2f' % r.kappa }}</td></tr>{% endfor %}
+  </tbody></table>
+  <p class="small muted" style="margin-bottom:0">Kappa corrects for agreement by chance: 0 is chance, 1 is perfect.</p>
+</div>
+
+<h2>Language scope</h2>
+<p class="lead">Most non-English comments cannot be read by the English baseline (VADER), which is one reason the main comparison uses XLM-R. Pick a group and a measure; the full table is below the chart.</p>
+<div class="controls">
+  {{ select("Group", "m-lang", "group", [("trending", "Trending videos"), ("control", "Control videos")], "trending") }}
+  {{ select("Measure", "m-lang", "measure", [("english", "Written in English"), ("vader", "Scored by VADER")], "english") }}
+  {{ select("Countries", "m-lang", "show", [("top10", "10 with most comments"), ("all", "All countries")], "top10") }}
+</div>
+<div class="card flush">{{ chart("m-lang", "language_scope", {"group": "trending", "measure": "english", "show": "top10"}) }}</div>
+<details class="card" style="margin-top:12px">
+  <summary><b>Show the full table</b> ({{ lang | length }} rows)</summary>
+  <div style="overflow-x:auto;margin-top:10px"><table class="t"><thead><tr>{% for c in lang_cols %}<th>{{ c.replace('_', ' ') }}</th>{% endfor %}</tr></thead><tbody>
+    {% for r in lang %}<tr>{% for c in lang_cols %}<td>{{ r[c] }}</td>{% endfor %}</tr>{% endfor %}
+  </tbody></table></div>
+</details>
+
+<h3 style="margin-top:24px">Which other languages are in the comments?</h3>
+<div class="controls">
+  {{ select("Country", "m-langmix", "country", country_options, first_country) }}
+</div>
+<div class="card flush">{{ chart("m-langmix", "language_mix", {"country": first_country}) }}</div>
+
+<h2>VADER baseline: the full tables</h2>
+<p class="lead">VADER is the quick English-only baseline. These are its full results, kept here for completeness; the main comparison uses XLM-R.</p>
+{% if vader_overview %}
+<details class="card" style="margin-top:12px">
+  <summary><b>Comments and average VADER score per group</b> (all days and the 4 days both groups share)</summary>
+  {{ table(vader_overview, [("grp", "Group", ""), ("days", "Days", ""), ("comments", "Comments", "int"), ("comments_per_day", "Comments per day", "int"), ("vader_scored_pct", "Scored by VADER", "pct1"), ("avg_sentiment_all_days", "Average score, all days", "signed"), ("common_days", "Common days", ""), ("avg_sentiment_common_days", "Average score, common days", "signed")]) }}
+</details>
+{% endif %}
+{% if vader_country %}
+<details class="card" style="margin-top:12px">
+  <summary><b>Trending vs control by country with VADER</b></summary>
+  {{ table(vader_country, [("source", "Group", ""), ("country", "Country", ""), ("videos", "Videos", ""), ("mean_of_video_avg", "Mean of video averages", "signed"), ("median_of_video_avg", "Median", "signed"), ("mean_share_positive", "Share positive", "pct"), ("mean_share_negative", "Share negative", "pct")]) }}
+</details>
+{% endif %}
+{% if vader_pooled %}
+<details class="card" style="margin-top:12px">
+  <summary><b>Trending vs control, all countries pooled with VADER</b></summary>
+  {{ table(vader_pooled, [("source", "Group", ""), ("videos", "Videos", ""), ("mean_of_video_avg", "Mean of video averages", "signed"), ("median_of_video_avg", "Median", "signed"), ("mean_share_positive", "Share positive", "pct"), ("mean_share_negative", "Share negative", "pct")]) }}
+</details>
+{% endif %}
+
+<h2>Caveats</h2>
+<div class="card">
+  <ul class="clean">
+    <li>About 16 days of data (the control group has about 5 days) and 10 random comments per video. Findings are associations, not causes.</li>
+    <li>The collection window is the GTA 6 launch: about a quarter of all trending videos are about it.</li>
+    <li>Content labels come from titles only and are written by Gemini; the origin is the origin of the content, not of the viewers.</li>
+    <li>Groups with fewer than 30 videos are hints only (faded in the charts). The Australia and US control groups have 18 to 19 videos.</li>
+    <li>XLM-R leans negative and is weaker on slang and jokes, so friendly hype can be read as negative.</li>
+    <li>Cards marked "Gemini API result" are the saved answers of Gemini API calls made in the notebook; they show the popular opinion in a sample of comments, not every comment. Creator and brand notes are ideas from the data, not tested advice. Quotes were checked by the code to appear in the comments.</li>
+  </ul>
+</div>
+{% endblock %}

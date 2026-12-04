@@ -1,0 +1,4 @@
+Parent Table,Referenced Key,Parent Records,Distinct Parent Keys,NULL Parent Keys,Validation Status
+channels,channel_id,11071,11071,0,PASS
+videos,video_id,22829,22829,0,PASS
+categories,category_id,32,32,0,PASS

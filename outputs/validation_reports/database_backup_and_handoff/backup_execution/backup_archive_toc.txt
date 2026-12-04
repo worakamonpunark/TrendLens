@@ -1,0 +1,77 @@
+;
+; Archive created at 2026-11-29 11:15:21
+;     dbname: youtube_research
+;     TOC Entries: 66
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.6
+;     Dumped by pg_dump version: 18.6
+;
+;
+; Selected TOC Entries:
+;
+6; 2615 19141 SCHEMA - youtube postgres
+224; 1259 19142 TABLE youtube categories postgres
+227; 1259 19176 TABLE youtube channel_snapshots postgres
+225; 1259 19149 TABLE youtube channels postgres
+231; 1259 19229 TABLE youtube comment_states postgres
+230; 1259 19215 TABLE youtube comments postgres
+232; 1259 19238 TABLE youtube control_matches postgres
+229; 1259 19202 TABLE youtube control_snapshots postgres
+228; 1259 19187 TABLE youtube trending_snapshots postgres
+226; 1259 19158 TABLE youtube videos postgres
+5136; 0 19142 TABLE DATA youtube categories postgres
+5139; 0 19176 TABLE DATA youtube channel_snapshots postgres
+5137; 0 19149 TABLE DATA youtube channels postgres
+5143; 0 19229 TABLE DATA youtube comment_states postgres
+5142; 0 19215 TABLE DATA youtube comments postgres
+5144; 0 19238 TABLE DATA youtube control_matches postgres
+5141; 0 19202 TABLE DATA youtube control_snapshots postgres
+5140; 0 19187 TABLE DATA youtube trending_snapshots postgres
+5138; 0 19158 TABLE DATA youtube videos postgres
+4938; 2606 19263 CONSTRAINT youtube categories pk_categories postgres
+4947; 2606 19269 CONSTRAINT youtube channel_snapshots pk_channel_snapshots postgres
+4940; 2606 19265 CONSTRAINT youtube channels pk_channels postgres
+4965; 2606 19277 CONSTRAINT youtube comment_states pk_comment_states postgres
+4962; 2606 19627 CONSTRAINT youtube comments pk_comments postgres
+4972; 2606 19279 CONSTRAINT youtube control_matches pk_control_matches postgres
+4958; 2606 19273 CONSTRAINT youtube control_snapshots pk_control_snapshots postgres
+4953; 2606 19271 CONSTRAINT youtube trending_snapshots pk_trending_snapshots postgres
+4944; 2606 19267 CONSTRAINT youtube videos pk_videos postgres
+4945; 1259 19620 INDEX youtube idx_channel_snapshots_date postgres
+4963; 1259 19622 INDEX youtube idx_comment_states_date postgres
+4959; 1259 19621 INDEX youtube idx_comments_date_source postgres
+4960; 1259 19612 INDEX youtube idx_comments_video_date postgres
+4954; 1259 19619 INDEX youtube idx_control_date postgres
+4955; 1259 19611 INDEX youtube idx_control_observed_channel postgres
+4956; 1259 19641 INDEX youtube idx_control_snapshots_observed_category_id postgres
+4966; 1259 19615 INDEX youtube idx_matches_control_channel postgres
+4967; 1259 19613 INDEX youtube idx_matches_control_video postgres
+4968; 1259 19623 INDEX youtube idx_matches_date postgres
+4969; 1259 19616 INDEX youtube idx_matches_listed_category postgres
+4970; 1259 19614 INDEX youtube idx_matches_listed_channel postgres
+4948; 1259 19617 INDEX youtube idx_trending_date_region postgres
+4949; 1259 19610 INDEX youtube idx_trending_observed_channel postgres
+4950; 1259 19618 INDEX youtube idx_trending_region_date postgres
+4951; 1259 19634 INDEX youtube idx_trending_snapshots_observed_category_id postgres
+4941; 1259 19608 INDEX youtube idx_videos_category_id postgres
+4942; 1259 19609 INDEX youtube idx_videos_channel_id postgres
+4975; 2606 19290 FK CONSTRAINT youtube channel_snapshots fk_channel_snapshots_channel_id postgres
+4983; 2606 19320 FK CONSTRAINT youtube comment_states fk_comment_states_video_id postgres
+4982; 2606 19315 FK CONSTRAINT youtube comments fk_comments_video_id postgres
+4984; 2606 19340 FK CONSTRAINT youtube control_matches fk_control_matches_control_channel_id postgres
+4985; 2606 19330 FK CONSTRAINT youtube control_matches fk_control_matches_control_video_id postgres
+4986; 2606 19345 FK CONSTRAINT youtube control_matches fk_control_matches_listed_category_id postgres
+4987; 2606 19335 FK CONSTRAINT youtube control_matches fk_control_matches_listed_channel_id postgres
+4988; 2606 19325 FK CONSTRAINT youtube control_matches fk_control_matches_listed_video_id postgres
+4979; 2606 19636 FK CONSTRAINT youtube control_snapshots fk_control_snapshots_observed_category_id postgres
+4980; 2606 19310 FK CONSTRAINT youtube control_snapshots fk_control_snapshots_observed_channel_id postgres
+4981; 2606 19305 FK CONSTRAINT youtube control_snapshots fk_control_snapshots_video_id postgres
+4976; 2606 19629 FK CONSTRAINT youtube trending_snapshots fk_trending_snapshots_observed_category_id postgres
+4977; 2606 19300 FK CONSTRAINT youtube trending_snapshots fk_trending_snapshots_observed_channel_id postgres
+4978; 2606 19295 FK CONSTRAINT youtube trending_snapshots fk_trending_snapshots_video_id postgres
+4973; 2606 19280 FK CONSTRAINT youtube videos fk_videos_category_id postgres
+4974; 2606 19285 FK CONSTRAINT youtube videos fk_videos_channel_id postgres

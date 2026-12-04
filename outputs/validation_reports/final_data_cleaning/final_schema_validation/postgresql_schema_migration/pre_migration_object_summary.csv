@@ -1,0 +1,9 @@
+Database Component,Actual Count
+Tables,9
+Columns,99
+Primary Keys,9
+Foreign Keys,14
+NOT NULL Constraints,75
+CHECK Constraints,46
+Indexes,25
+Database Records,0

@@ -1,0 +1,82 @@
+Target Table,Validation Metric,Table-level Value,Field-level Value,Difference,Validation Status
+categories,Fields Validated,2,2,0,PASS
+categories,Data Cells Validated,64,64,0,PASS
+categories,Actual NULL Values,0,0,0,PASS
+categories,Non-NULL Values,64,64,0,PASS
+categories,Valid Type Values,64,64,0,PASS
+categories,Invalid Type Values,0,0,0,PASS
+categories,Required NULL Violations,0,0,0,PASS
+categories,Empty Strings,0,0,0,PASS
+categories,Whitespace-only Values,0,0,0,PASS
+channels,Fields Validated,6,6,0,PASS
+channels,Data Cells Validated,66426,66426,0,PASS
+channels,Actual NULL Values,4051,4051,0,PASS
+channels,Non-NULL Values,62375,62375,0,PASS
+channels,Valid Type Values,62375,62375,0,PASS
+channels,Invalid Type Values,0,0,0,PASS
+channels,Required NULL Violations,0,0,0,PASS
+channels,Empty Strings,0,0,0,PASS
+channels,Whitespace-only Values,0,0,0,PASS
+videos,Fields Validated,15,15,0,PASS
+videos,Data Cells Validated,342435,342435,0,PASS
+videos,Actual NULL Values,6102,6102,0,PASS
+videos,Non-NULL Values,336333,336333,0,PASS
+videos,Valid Type Values,336333,336333,0,PASS
+videos,Invalid Type Values,0,0,0,PASS
+videos,Required NULL Violations,0,0,0,PASS
+videos,Empty Strings,0,0,0,PASS
+videos,Whitespace-only Values,0,0,0,PASS
+channel_snapshots,Fields Validated,7,7,0,PASS
+channel_snapshots,Data Cells Validated,78008,78008,0,PASS
+channel_snapshots,Actual NULL Values,0,0,0,PASS
+channel_snapshots,Non-NULL Values,78008,78008,0,PASS
+channel_snapshots,Valid Type Values,78008,78008,0,PASS
+channel_snapshots,Invalid Type Values,0,0,0,PASS
+channel_snapshots,Required NULL Violations,0,0,0,PASS
+channel_snapshots,Empty Strings,0,0,0,PASS
+channel_snapshots,Whitespace-only Values,0,0,0,PASS
+trending_snapshots,Fields Validated,18,18,0,PASS
+trending_snapshots,Data Cells Validated,1137366,1137366,0,PASS
+trending_snapshots,Actual NULL Values,69690,69690,0,PASS
+trending_snapshots,Non-NULL Values,1067676,1067676,0,PASS
+trending_snapshots,Valid Type Values,1067676,1067676,0,PASS
+trending_snapshots,Invalid Type Values,0,0,0,PASS
+trending_snapshots,Required NULL Violations,0,0,0,PASS
+trending_snapshots,Empty Strings,0,0,0,PASS
+trending_snapshots,Whitespace-only Values,0,0,0,PASS
+control_snapshots,Fields Validated,14,14,0,PASS
+control_snapshots,Data Cells Validated,44548,44548,0,PASS
+control_snapshots,Actual NULL Values,2316,2316,0,PASS
+control_snapshots,Non-NULL Values,42232,42232,0,PASS
+control_snapshots,Valid Type Values,42232,42232,0,PASS
+control_snapshots,Invalid Type Values,0,0,0,PASS
+control_snapshots,Required NULL Violations,0,0,0,PASS
+control_snapshots,Empty Strings,0,0,0,PASS
+control_snapshots,Whitespace-only Values,0,0,0,PASS
+comments,Fields Validated,14,14,0,PASS
+comments,Data Cells Validated,66816652,66816652,0,PASS
+comments,Actual NULL Values,6981536,6981536,0,PASS
+comments,Non-NULL Values,59835116,59835116,0,PASS
+comments,Valid Type Values,59835116,59835116,0,PASS
+comments,Invalid Type Values,0,0,0,PASS
+comments,Required NULL Violations,0,0,0,PASS
+comments,Empty Strings,0,0,0,PASS
+comments,Whitespace-only Values,0,0,0,PASS
+comment_states,Fields Validated,5,5,0,PASS
+comment_states,Data Cells Validated,177690,177690,0,PASS
+comment_states,Actual NULL Values,95,95,0,PASS
+comment_states,Non-NULL Values,177595,177595,0,PASS
+comment_states,Valid Type Values,177595,177595,0,PASS
+comment_states,Invalid Type Values,0,0,0,PASS
+comment_states,Required NULL Violations,0,0,0,PASS
+comment_states,Empty Strings,0,0,0,PASS
+comment_states,Whitespace-only Values,0,0,0,PASS
+control_matches,Fields Validated,20,20,0,PASS
+control_matches,Data Cells Validated,252720,252720,0,PASS
+control_matches,Actual NULL Values,12636,12636,0,PASS
+control_matches,Non-NULL Values,240084,240084,0,PASS
+control_matches,Valid Type Values,240084,240084,0,PASS
+control_matches,Invalid Type Values,0,0,0,PASS
+control_matches,Required NULL Violations,0,0,0,PASS
+control_matches,Empty Strings,0,0,0,PASS
+control_matches,Whitespace-only Values,0,0,0,PASS

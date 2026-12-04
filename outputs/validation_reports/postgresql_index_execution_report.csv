@@ -1,0 +1,17 @@
+Index Name,Execution Status
+idx_videos_category_id,SUCCESS
+idx_videos_channel_id,SUCCESS
+idx_trending_observed_channel,SUCCESS
+idx_control_observed_channel,SUCCESS
+idx_comments_video_date,SUCCESS
+idx_matches_control_video,SUCCESS
+idx_matches_listed_channel,SUCCESS
+idx_matches_control_channel,SUCCESS
+idx_matches_listed_category,SUCCESS
+idx_trending_date_region,SUCCESS
+idx_trending_region_date,SUCCESS
+idx_control_date,SUCCESS
+idx_channel_snapshots_date,SUCCESS
+idx_comments_date_source,SUCCESS
+idx_comment_states_date,SUCCESS
+idx_matches_date,SUCCESS

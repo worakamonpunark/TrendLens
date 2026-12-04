@@ -1,0 +1,277 @@
+{
+    "database": "youtube_research",
+    "schema": "youtube",
+    "validation_stage": "8.6",
+    "validation_evidence_status": "PASS",
+    "expected_tables": 9,
+    "expected_columns": 101,
+    "expected_records": 4376893,
+    "expected_null_values": 6252720,
+    "expected_primary_keys": 9,
+    "expected_foreign_keys": 16,
+    "expected_not_null_constraints": 77,
+    "expected_check_constraints": 45,
+    "expected_total_constraints": 147,
+    "expected_indexes": 27,
+    "expected_current_database_records": 0,
+    "expected_video_temporal_exceptions": 1,
+    "expected_comment_temporal_exceptions": 159,
+    "expected_total_temporal_exceptions": 160,
+    "approved_schema_revisions": [
+        "SR-01",
+        "SR-02",
+        "SR-03"
+    ],
+    "loading_method": "COPY",
+    "encoding": "UTF8",
+    "file_format": "CSV",
+    "header": true,
+    "delimiter": ",",
+    "quote_character": "\"",
+    "null_marker": "\\N",
+    "constraints_active": true,
+    "transaction_required": true,
+    "rollback_on_failure": true,
+    "ready_for_loading_preparation": true,
+    "ready_for_loading_execution": false,
+    "research_data_loaded": false,
+    "next_stage": "8.7 Final Loading Preparation",
+    "target_datasets": [
+        {
+            "load_order": 1,
+            "target_table": "categories",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/categories.csv",
+            "expected_records": 32,
+            "expected_columns": 2,
+            "expected_null_values": 0,
+            "sha256": "6166b596209b1456d39f37e0962f9f53e040ef02a97175f72fdc2b0bdf028d76",
+            "target_columns": [
+                "category_id",
+                "category_name"
+            ],
+            "primary_key": [
+                "category_id"
+            ]
+        },
+        {
+            "load_order": 2,
+            "target_table": "channels",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/channels.csv",
+            "expected_records": 10086,
+            "expected_columns": 6,
+            "expected_null_values": 3510,
+            "sha256": "1748219775c665668146855176f493430e66f61ec0f4fbf5b52685bb7e449702",
+            "target_columns": [
+                "channel_id",
+                "channel_url",
+                "channel_title",
+                "custom_url",
+                "channel_created_at_utc",
+                "country"
+            ],
+            "primary_key": [
+                "channel_id"
+            ]
+        },
+        {
+            "load_order": 3,
+            "target_table": "videos",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/videos.csv",
+            "expected_records": 19720,
+            "expected_columns": 15,
+            "expected_null_values": 5326,
+            "sha256": "3ef399ceec0058ba813a8629cff3ade5a64aefea4ecc85dbdfc63d79b347bf38",
+            "target_columns": [
+                "video_id",
+                "title",
+                "description",
+                "tags",
+                "video_url",
+                "channel_id",
+                "category_id",
+                "published_at_utc",
+                "language",
+                "duration_sec",
+                "definition",
+                "has_caption",
+                "live_broadcast",
+                "made_for_kids",
+                "paid_placement"
+            ],
+            "primary_key": [
+                "video_id"
+            ]
+        },
+        {
+            "load_order": 4,
+            "target_table": "channel_snapshots",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/channel_snapshots.csv",
+            "expected_records": 10153,
+            "expected_columns": 7,
+            "expected_null_values": 0,
+            "sha256": "bbc6a910e0b63e4d3132c8434adf465fad3fee9b05631944ac748dc764e50620",
+            "target_columns": [
+                "channel_id",
+                "extraction_date",
+                "source",
+                "subscriber_count",
+                "channel_view_count",
+                "channel_video_count",
+                "subscribers_hidden"
+            ],
+            "primary_key": [
+                "channel_id",
+                "extraction_date",
+                "source"
+            ]
+        },
+        {
+            "load_order": 5,
+            "target_table": "trending_snapshots",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/trending_snapshots.csv",
+            "expected_records": 53739,
+            "expected_columns": 18,
+            "expected_null_values": 60874,
+            "sha256": "767177fe390cde528b7e5105af75523c43a4dde78548aca8dd4c8867315cc613",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "region",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "rank",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "rank_change",
+                "is_new_entrant",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date",
+                "region"
+            ]
+        },
+        {
+            "load_order": 6,
+            "target_table": "control_snapshots",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/control_snapshots.csv",
+            "expected_records": 3182,
+            "expected_columns": 14,
+            "expected_null_values": 2316,
+            "sha256": "ccf2c5b20d481f80b6f3b306de5bdc338f0eb2fb4cb0cb6ab51c2e6611dff1d7",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 7,
+            "target_table": "comments",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/comments.csv",
+            "expected_records": 4237654,
+            "expected_columns": 14,
+            "expected_null_values": 6167982,
+            "sha256": "1fac9cf2d39f201973edd2560290e87e2669c8c1dbba8e88139b94503f5d875a",
+            "target_columns": [
+                "comment_id",
+                "video_id",
+                "extraction_date",
+                "region",
+                "source",
+                "comment_rank",
+                "text",
+                "like_count",
+                "reply_count",
+                "published_at_utc",
+                "comment_language",
+                "is_english",
+                "sentiment_compound",
+                "sentiment_label"
+            ],
+            "primary_key": [
+                "comment_id",
+                "source",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 8,
+            "target_table": "comment_states",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/comment_states.csv",
+            "expected_records": 29691,
+            "expected_columns": 5,
+            "expected_null_values": 76,
+            "sha256": "7ef3839c43a4185355e919a7cae452978034af71c20bd852f7427e8ded0483d0",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "last_pull_utc",
+                "last_comment_count",
+                "status"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 9,
+            "target_table": "control_matches",
+            "file_path": "/Users/1t/Desktop/2/transformed_data_final/control_matches.csv",
+            "expected_records": 12636,
+            "expected_columns": 20,
+            "expected_null_values": 12636,
+            "sha256": "8513c0961febe7d2c4204865758069f3a2702c361862916478bb2d722ea38bc0",
+            "target_columns": [
+                "listed_video_id",
+                "control_video_id",
+                "matched_date",
+                "matched_at_utc",
+                "source_data_date",
+                "source_channel_data_date",
+                "listed_category_id",
+                "listed_published_at_utc",
+                "listed_channel_id",
+                "listed_subscriber_count",
+                "control_published_at_utc",
+                "control_channel_id",
+                "control_subscriber_count",
+                "control_channel_data_ts",
+                "publication_gap_days",
+                "subscriber_ratio",
+                "window_days",
+                "search_region",
+                "search_order",
+                "candidate_pool_size"
+            ],
+            "primary_key": [
+                "listed_video_id",
+                "control_video_id"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+Metric,Value
+Business Rules Assessed,8
+Structured Business Rules,6
+Reused Comment Business Rules,2
+Total Evaluations,4901887
+Passed Evaluations,4901887
+Violation Records,0
+Compliance Rate (%),100.0
+Rules with Violations,0
+Matched Listed Videos,2636
+Unique Matched Control Videos,994
+Total Control Matches,12636
+Average Controls per Listed Video,4.7936
+Maximum Controls per Listed Video,5
+Assessment Findings,7
+Documented Research Limitations,2
+Verification Checks Passed,11
+Verification Checks Failed,0
+Additional Comment File Scans,0
+Business Rule Correction Required,NO
+Raw Source Data Modified,NO
+Final Assessment Status,COMPLETE

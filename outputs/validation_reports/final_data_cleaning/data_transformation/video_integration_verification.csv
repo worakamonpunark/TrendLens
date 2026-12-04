@@ -1,0 +1,15 @@
+Validation Check,Status
+Canonical video record count,PASS
+Trending snapshot record count,PASS
+Control snapshot record count,PASS
+Unique video entities,PASS
+All source video IDs preserved,PASS
+All target schemas validated,PASS
+All video foreign keys validated,PASS
+All videos have observations,PASS
+Historical metadata preserved,PASS
+Full snapshot content preserved,PASS
+Canonical metadata provenance recorded,PASS
+Historical category differences preserved,PASS
+Shared video entities preserved,PASS
+No same-timestamp metadata differences,PASS

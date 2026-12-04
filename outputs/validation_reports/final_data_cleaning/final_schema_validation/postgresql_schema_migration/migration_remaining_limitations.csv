@@ -1,0 +1,4 @@
+Limitation ID,Affected Table,Limitation,Treatment,Status,Blocks Loading
+ML-01,comments,Actual comment retrieval timestamps unavailable,Retain temporal diagnostic validation,DOCUMENTED,False
+ML-02,trending_snapshots,Batch extraction timestamp precedes one observed publication timestamp by 22 seconds,Preserve original timestamps,DOCUMENTED,False
+ML-03,control_matches,Timezone of control_channel_data_ts unconfirmed,Retain TIMESTAMP WITHOUT TIME ZONE,DOCUMENTED,False

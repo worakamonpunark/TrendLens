@@ -1,0 +1,10 @@
+Load Order,Target Table,Dependency Level,Parent Tables,Expected Records,Expected Columns,Primary Key,Load Method,Loading Status
+1,categories,1,,32,2,category_id,PostgreSQL COPY,PENDING
+2,channels,1,,10086,6,channel_id,PostgreSQL COPY,PENDING
+3,videos,2,"categories, channels",19720,15,video_id,PostgreSQL COPY,PENDING
+4,channel_snapshots,2,channels,10153,7,"channel_id, extraction_date, source",PostgreSQL COPY,PENDING
+5,trending_snapshots,3,"categories, channels, videos",53739,18,"video_id, extraction_date, region",PostgreSQL COPY,PENDING
+6,control_snapshots,3,"categories, channels, videos",3182,14,"video_id, extraction_date",PostgreSQL COPY,PENDING
+7,comments,3,videos,4237654,14,"comment_id, source, extraction_date",PostgreSQL COPY,PENDING
+8,comment_states,3,videos,29691,5,"video_id, extraction_date",PostgreSQL COPY,PENDING
+9,control_matches,3,"categories, channels, videos",12636,20,"listed_video_id, control_video_id",PostgreSQL COPY,PENDING

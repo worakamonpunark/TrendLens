@@ -1,0 +1,2 @@
+File Name,File Path,File Size Bytes,Primary Key Constraints,Foreign Key Constraints,Domain CHECK Constraints,Cross-Field CHECK Constraints,Total Constraints,File Exists,Content Match,Status
+02_create_constraints.sql,C:\TrendLens\outputs\sql_scripts\02_create_constraints.sql,12735,9,14,36,10,69,True,True,PASS

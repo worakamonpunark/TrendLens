@@ -1,0 +1,11 @@
+Parameter,Configuration
+Utility,C:\Program Files\PostgreSQL\18\bin\pg_restore.exe
+Target Database,youtube_research_restore_test_20261129_161521_617050
+Backup Archive,C:\TrendLens\outputs\database_backup\youtube_research_20261129_161521_617050.dump
+Restore Scope,Complete archive
+Transaction Policy,Single transaction
+Error Handling,Exit on first error
+Original Ownership Restored,False
+Original ACLs Restored,False
+Original Tablespaces Restored,False
+Original Database Modification,Not permitted

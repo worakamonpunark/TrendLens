@@ -1,0 +1,12 @@
+Metric,Value
+Representative Query Patterns,14.0
+Executions per Query,3.0
+Total Benchmark Executions,42.0
+Successful Benchmark Executions,42.0
+Query Patterns Using Indexes,11.0
+Indexes Observed in Execution Plans,9.0
+Fastest Execution (ms),0.003
+Slowest Execution (ms),285.464
+Full Comment Aggregation Median (ms),172.181
+Total Temporary Read Blocks,0.0
+Total Temporary Written Blocks,0.0

@@ -1,0 +1,4 @@
+method,labelled_by_you,accuracy
+VADER,73,0.562
+XLM-RoBERTa,73,0.74
+Gemini,73,0.808

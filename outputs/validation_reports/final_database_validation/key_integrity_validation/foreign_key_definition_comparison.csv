@@ -1,0 +1,17 @@
+Child Table,Foreign Key,Parent Table,Referenced Key,Parent Schema,Constraint Name,Validated,Enforced,_merge,Status
+channel_snapshots,channel_id,channels,channel_id,youtube,fk_channel_snapshots_channel_id,True,True,both,PASS
+comment_states,video_id,videos,video_id,youtube,fk_comment_states_video_id,True,True,both,PASS
+comments,video_id,videos,video_id,youtube,fk_comments_video_id,True,True,both,PASS
+control_matches,control_channel_id,channels,channel_id,youtube,fk_control_matches_control_channel_id,True,True,both,PASS
+control_matches,control_video_id,videos,video_id,youtube,fk_control_matches_control_video_id,True,True,both,PASS
+control_matches,listed_category_id,categories,category_id,youtube,fk_control_matches_listed_category_id,True,True,both,PASS
+control_matches,listed_channel_id,channels,channel_id,youtube,fk_control_matches_listed_channel_id,True,True,both,PASS
+control_matches,listed_video_id,videos,video_id,youtube,fk_control_matches_listed_video_id,True,True,both,PASS
+control_snapshots,observed_category_id,categories,category_id,youtube,fk_control_snapshots_observed_category_id,True,True,both,PASS
+control_snapshots,observed_channel_id,channels,channel_id,youtube,fk_control_snapshots_observed_channel_id,True,True,both,PASS
+control_snapshots,video_id,videos,video_id,youtube,fk_control_snapshots_video_id,True,True,both,PASS
+trending_snapshots,observed_category_id,categories,category_id,youtube,fk_trending_snapshots_observed_category_id,True,True,both,PASS
+trending_snapshots,observed_channel_id,channels,channel_id,youtube,fk_trending_snapshots_observed_channel_id,True,True,both,PASS
+trending_snapshots,video_id,videos,video_id,youtube,fk_trending_snapshots_video_id,True,True,both,PASS
+videos,category_id,categories,category_id,youtube,fk_videos_category_id,True,True,both,PASS
+videos,channel_id,channels,channel_id,youtube,fk_videos_channel_id,True,True,both,PASS

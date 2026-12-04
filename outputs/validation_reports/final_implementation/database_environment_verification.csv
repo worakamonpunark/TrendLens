@@ -1,0 +1,12 @@
+Verification Area,Expected,Actual,Status
+Database Name,youtube_research,youtube_research,PASS
+Database Encoding,UTF8,UTF8,PASS
+Database Time Zone,America/New_York,America/New_York,PASS
+Server Port,5432,5432,PASS
+Transaction Read Only,off,off,PASS
+Project Schema,youtube,youtube,PASS
+Schema Usage Privilege,True,True,PASS
+Schema Create Privilege,True,True,PASS
+Database Connect Privilege,True,True,PASS
+Accessible Database Tables,9,9,PASS
+Required Table Privileges,36,36,PASS

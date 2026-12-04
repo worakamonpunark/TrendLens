@@ -1,0 +1,25 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+Validation Status,COMPLETE WITH DOCUMENTED WARNINGS
+Completed Validation Stages,7/7
+Physical Tables,9
+Physical Columns,101
+Research Records,4376893
+Total Constraints,147
+Physical Indexes,27
+Duplicate Primary Key Groups,0
+Orphan Foreign Key References,0
+CHECK Constraint Violations,0
+Business Rule Violations,0
+Fully Reconciled Records,4376893
+Field Values Covered,61167632
+Source-only Records,0
+Database-only Records,0
+Successful Benchmark Executions,42/42
+Documented Temporal Exceptions,160
+Total Verification Checks,97
+Passed Verification Checks,97
+Failed Verification Checks,0
+Prior Validation Evidence Files,56
+Ready for Downstream Analysis,YES — WITH LIMITATIONS

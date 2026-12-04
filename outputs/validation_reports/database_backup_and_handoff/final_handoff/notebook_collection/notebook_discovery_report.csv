@@ -1,0 +1,9 @@
+Notebook Number,Stage,File,Cells,Status
+01,Data Exploration,01_Data_Exploration.ipynb,88,FOUND
+02,Relational Database Design,02_Relational_Database_Design.ipynb,17,FOUND
+03,Schema Validation,03_Schema_Validation.ipynb,189,FOUND
+04,PostgreSQL Implementation,04_PostgreSQL_Implementation.ipynb,299,FOUND
+05,Final Data Cleaning,05_Final_Data_Cleaning.ipynb,484,FOUND
+06,Data Loading,06_Data_Loading.ipynb,49,FOUND
+07,Database Validation,07_Database_Validation.ipynb,28,FOUND
+08,Database Backup and Handoff,08_Database_Backup_and_Handoff.ipynb,21,FOUND

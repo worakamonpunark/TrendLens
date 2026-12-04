@@ -1,0 +1,37 @@
+category_id,category_name,topic_label,video_count,median_views_per_day,median_engagement_pct
+24,Entertainment,Entertainment Reactions,59,192688.81,2.8443
+24,Entertainment,Show Highlights,39,383285.38,1.1558000000000002
+24,Entertainment,Celebrity News,38,221867.65,2.35565
+24,Entertainment,Comedy,21,853239.63,3.7588999999999997
+24,Entertainment,Entertainment Challenges,15,327441.57999999996,1.8608
+24,Entertainment,Talent Performances,13,364116.72,4.7057
+24,Entertainment,Entertainment Interviews,2,,2.183
+24,Entertainment,Pranks,2,95572.72,5.6767
+1,Film & Animation,Film Trailers,56,225356.78,1.2598
+1,Film & Animation,Film Reviews,27,189903.6,2.5174
+1,Film & Animation,Animated Shorts,9,535412.14,4.836
+20,Gaming,Gameplay,1262,281503.24,2.1197
+20,Gaming,Gaming Challenges,502,251978.66999999998,2.2191
+20,Gaming,Gaming News,252,410064.9,2.4252
+20,Gaming,Gaming Funny Moments,239,308841.14,2.5233
+20,Gaming,Gaming Tutorials,209,236505.34,1.7226000000000001
+20,Gaming,Gaming Roleplay,199,292242.35,1.9674
+20,Gaming,Game Reviews,151,328088.79500000004,2.7135
+20,Gaming,Game Trailers,72,243882.48,3.7201000000000004
+20,Gaming,Esports Broadcasts,47,918550.6950000001,0.7236
+20,Gaming,Esports Highlights,43,297571.8,1.4017
+10,Music,Music Videos,295,183836.76,4.2956
+10,Music,Audio Releases,230,37199.185,2.1977
+10,Music,Lyric Videos,59,143005.975,0.56265
+10,Music,Live Music Performances,36,102648.24,2.5371
+10,Music,Music Mixes,32,110152.465,0.34835
+10,Music,Music Remixes,7,61505.495,2.1282
+10,Music,Music Covers,6,44299.59,2.4389
+10,Music,Music Commentary,1,,4.1334
+22,People & Blogs,Personal Commentary,23,297073.43,3.3172
+22,People & Blogs,Lifestyle Challenges,13,258814.785,2.7127
+22,People & Blogs,Personal Stories,5,135117.24,1.2229
+22,People & Blogs,Daily Vlogs,4,134621.6,2.64365
+22,People & Blogs,Product Reviews,3,271588.35,1.492
+22,People & Blogs,Travel Vlogs,2,,2.39175
+22,People & Blogs,Unboxing,1,,5.6159

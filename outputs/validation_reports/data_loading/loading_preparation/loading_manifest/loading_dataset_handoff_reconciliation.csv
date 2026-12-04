@@ -1,0 +1,55 @@
+Target Table,Verification,Status
+categories,Load Order,PASS
+categories,Expected Records,PASS
+categories,Expected Columns,PASS
+categories,Expected NULL Values,PASS
+categories,SHA-256,PASS
+categories,Source File,PASS
+channels,Load Order,PASS
+channels,Expected Records,PASS
+channels,Expected Columns,PASS
+channels,Expected NULL Values,PASS
+channels,SHA-256,PASS
+channels,Source File,PASS
+videos,Load Order,PASS
+videos,Expected Records,PASS
+videos,Expected Columns,PASS
+videos,Expected NULL Values,PASS
+videos,SHA-256,PASS
+videos,Source File,PASS
+channel_snapshots,Load Order,PASS
+channel_snapshots,Expected Records,PASS
+channel_snapshots,Expected Columns,PASS
+channel_snapshots,Expected NULL Values,PASS
+channel_snapshots,SHA-256,PASS
+channel_snapshots,Source File,PASS
+trending_snapshots,Load Order,PASS
+trending_snapshots,Expected Records,PASS
+trending_snapshots,Expected Columns,PASS
+trending_snapshots,Expected NULL Values,PASS
+trending_snapshots,SHA-256,PASS
+trending_snapshots,Source File,PASS
+control_snapshots,Load Order,PASS
+control_snapshots,Expected Records,PASS
+control_snapshots,Expected Columns,PASS
+control_snapshots,Expected NULL Values,PASS
+control_snapshots,SHA-256,PASS
+control_snapshots,Source File,PASS
+comments,Load Order,PASS
+comments,Expected Records,PASS
+comments,Expected Columns,PASS
+comments,Expected NULL Values,PASS
+comments,SHA-256,PASS
+comments,Source File,PASS
+comment_states,Load Order,PASS
+comment_states,Expected Records,PASS
+comment_states,Expected Columns,PASS
+comment_states,Expected NULL Values,PASS
+comment_states,SHA-256,PASS
+comment_states,Source File,PASS
+control_matches,Load Order,PASS
+control_matches,Expected Records,PASS
+control_matches,Expected Columns,PASS
+control_matches,Expected NULL Values,PASS
+control_matches,SHA-256,PASS
+control_matches,Source File,PASS

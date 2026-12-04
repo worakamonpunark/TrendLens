@@ -1,0 +1,11 @@
+Requirement,Status,Notes
+Implementation notebook collection,COMPLETE,All eight implementation notebooks collected and verified.
+Final notebook snapshot,PENDING,Refresh Notebook 08 after Cell 7 is completed and the notebook is saved.
+Database user guide,COMPLETE,Database restoration and usage guides generated.
+Analytical handoff documentation,COMPLETE,Analytical considerations and limitations documented.
+Portable paths and configuration,COMPLETE,Portable restoration commands provided. Historical notebook paths retained.
+Notebook credential and privacy review,PRELIMINARY SCREENING COMPLETE,Automated pattern screening completed. Manual review remains required before sharing.
+Final package verification,PENDING,Complete in Cell 7.
+Unregistered files,REVIEW REQUIRED,Review unexpected files before final delivery.
+Cross-platform restoration,DOCUMENTED LIMITATION,Restoration tested locally using PostgreSQL 18.
+Fresh SQL deployment,DOCUMENTED LIMITATION,Separate fresh SQL deployment not independently tested.

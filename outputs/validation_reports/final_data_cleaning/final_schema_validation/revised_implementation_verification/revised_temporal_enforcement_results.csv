@@ -1,0 +1,8 @@
+Test ID,Test Description,Target Table,Expected Result,Actual Result,Expected SQLSTATE,Actual SQLSTATE,Expected Constraint,Actual Constraint,Expected Column,Actual Column,Error Message,Verification Status
+TEMP-R01,Accept normal comment publication date,comments,ACCEPT,ACCEPT,,,,,,,,PASS
+TEMP-R02,Accept approved cross-midnight comment,comments,ACCEPT,ACCEPT,,,,,,,,PASS
+TEMP-R03,Accept normal trending temporal record,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+TEMP-R04,Accept trending batch timestamp exception,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+TEMP-R05,Accept valid control temporal record,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS
+TEMP-R06,Reject invalid control publication timestamp,control_snapshots,REJECT,REJECT,23514,23514,ck_control_snapshots_publication_before_extraction,ck_control_snapshots_publication_before_extraction,,,"new row for relation ""control_snapshots"" violates check constraint ""ck_control_snapshots_publication_before_extraction""
+DETAIL:  Failing row contains (-022Lx7u4sw, 2026-11-19, 2026-11-23 21:00:04-05, UCXuqSBlHAE6Xw-yeJA0Tunw, 2026-11-23 21:00:26-05, 262676, 9399, 335, 6.3546, 41336.56, 0.037057, 0.035782, null, 28).",PASS

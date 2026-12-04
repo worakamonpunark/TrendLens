@@ -1,0 +1,3 @@
+Dataset Key,Source,Expected Records,Integrated Records,Chunks Processed,Records Removed,Elapsed Seconds,Integration Status
+trending_comments,trending,3726226,4261190,43,0,228.55,PASS
+control_comments,control,511428,511428,6,0,17.79,PASS

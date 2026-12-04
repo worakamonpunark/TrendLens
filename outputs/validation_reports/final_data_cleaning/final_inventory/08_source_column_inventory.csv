@@ -1,0 +1,155 @@
+Dataset,Dataset Key,Column Position,Column,Initial Read Type,Loading Method
+Categories,categories,1,category_id,string,Full DataFrame
+Categories,categories,2,category_name,string,Full DataFrame
+Trending Channels,trending_channels,1,channel_id,string,Full DataFrame
+Trending Channels,trending_channels,2,channel_url,string,Full DataFrame
+Trending Channels,trending_channels,3,extraction_date,string,Full DataFrame
+Trending Channels,trending_channels,4,channel_title,string,Full DataFrame
+Trending Channels,trending_channels,5,custom_url,string,Full DataFrame
+Trending Channels,trending_channels,6,channel_created_at_utc,string,Full DataFrame
+Trending Channels,trending_channels,7,country,string,Full DataFrame
+Trending Channels,trending_channels,8,subscribers_hidden,string,Full DataFrame
+Trending Channels,trending_channels,9,subscriber_count,string,Full DataFrame
+Trending Channels,trending_channels,10,channel_view_count,string,Full DataFrame
+Trending Channels,trending_channels,11,channel_video_count,string,Full DataFrame
+Trending Videos,trending_videos,1,extraction_date,string,Full DataFrame
+Trending Videos,trending_videos,2,extraction_ts_et,string,Full DataFrame
+Trending Videos,trending_videos,3,extraction_ts_utc,string,Full DataFrame
+Trending Videos,trending_videos,4,region,string,Full DataFrame
+Trending Videos,trending_videos,5,rank,string,Full DataFrame
+Trending Videos,trending_videos,6,video_id,string,Full DataFrame
+Trending Videos,trending_videos,7,title,string,Full DataFrame
+Trending Videos,trending_videos,8,description,string,Full DataFrame
+Trending Videos,trending_videos,9,tags,string,Full DataFrame
+Trending Videos,trending_videos,10,video_url,string,Full DataFrame
+Trending Videos,trending_videos,11,channel_id,string,Full DataFrame
+Trending Videos,trending_videos,12,channel_title,string,Full DataFrame
+Trending Videos,trending_videos,13,channel_url,string,Full DataFrame
+Trending Videos,trending_videos,14,category_id,string,Full DataFrame
+Trending Videos,trending_videos,15,category_name,string,Full DataFrame
+Trending Videos,trending_videos,16,published_at_utc,string,Full DataFrame
+Trending Videos,trending_videos,17,published_at_et,string,Full DataFrame
+Trending Videos,trending_videos,18,et_publish_day,string,Full DataFrame
+Trending Videos,trending_videos,19,et_publish_hour,string,Full DataFrame
+Trending Videos,trending_videos,20,local_publish_day,string,Full DataFrame
+Trending Videos,trending_videos,21,local_publish_hour,string,Full DataFrame
+Trending Videos,trending_videos,22,language,string,Full DataFrame
+Trending Videos,trending_videos,23,duration_sec,string,Full DataFrame
+Trending Videos,trending_videos,24,definition,string,Full DataFrame
+Trending Videos,trending_videos,25,has_caption,string,Full DataFrame
+Trending Videos,trending_videos,26,live_broadcast,string,Full DataFrame
+Trending Videos,trending_videos,27,made_for_kids,string,Full DataFrame
+Trending Videos,trending_videos,28,paid_placement,string,Full DataFrame
+Trending Videos,trending_videos,29,view_count,string,Full DataFrame
+Trending Videos,trending_videos,30,like_count,string,Full DataFrame
+Trending Videos,trending_videos,31,comment_count,string,Full DataFrame
+Trending Videos,trending_videos,32,age_days,string,Full DataFrame
+Trending Videos,trending_videos,33,views_per_day,string,Full DataFrame
+Trending Videos,trending_videos,34,engagement_rate,string,Full DataFrame
+Trending Videos,trending_videos,35,like_ratio,string,Full DataFrame
+Trending Videos,trending_videos,36,duration_min,string,Full DataFrame
+Trending Videos,trending_videos,37,duration_bucket,string,Full DataFrame
+Trending Videos,trending_videos,38,daily_view_gain,string,Full DataFrame
+Trending Videos,trending_videos,39,rank_change,string,Full DataFrame
+Trending Videos,trending_videos,40,is_new_entrant,string,Full DataFrame
+Comment States,comment_states,1,extraction_date,string,Full DataFrame
+Comment States,comment_states,2,video_id,string,Full DataFrame
+Comment States,comment_states,3,last_pull_utc,string,Full DataFrame
+Comment States,comment_states,4,last_comment_count,string,Full DataFrame
+Comment States,comment_states,5,status,string,Full DataFrame
+Control Channels,control_channels,1,channel_id,string,Full DataFrame
+Control Channels,control_channels,2,channel_url,string,Full DataFrame
+Control Channels,control_channels,3,extraction_date,string,Full DataFrame
+Control Channels,control_channels,4,channel_title,string,Full DataFrame
+Control Channels,control_channels,5,custom_url,string,Full DataFrame
+Control Channels,control_channels,6,channel_created_at_utc,string,Full DataFrame
+Control Channels,control_channels,7,country,string,Full DataFrame
+Control Channels,control_channels,8,subscribers_hidden,string,Full DataFrame
+Control Channels,control_channels,9,subscriber_count,string,Full DataFrame
+Control Channels,control_channels,10,channel_view_count,string,Full DataFrame
+Control Channels,control_channels,11,channel_video_count,string,Full DataFrame
+Control Videos,control_videos,1,extraction_date,string,Full DataFrame
+Control Videos,control_videos,2,extraction_ts_et,string,Full DataFrame
+Control Videos,control_videos,3,extraction_ts_utc,string,Full DataFrame
+Control Videos,control_videos,4,region,string,Full DataFrame
+Control Videos,control_videos,5,video_id,string,Full DataFrame
+Control Videos,control_videos,6,title,string,Full DataFrame
+Control Videos,control_videos,7,description,string,Full DataFrame
+Control Videos,control_videos,8,tags,string,Full DataFrame
+Control Videos,control_videos,9,video_url,string,Full DataFrame
+Control Videos,control_videos,10,channel_id,string,Full DataFrame
+Control Videos,control_videos,11,channel_title,string,Full DataFrame
+Control Videos,control_videos,12,channel_url,string,Full DataFrame
+Control Videos,control_videos,13,category_id,string,Full DataFrame
+Control Videos,control_videos,14,category_name,string,Full DataFrame
+Control Videos,control_videos,15,published_at_utc,string,Full DataFrame
+Control Videos,control_videos,16,published_at_et,string,Full DataFrame
+Control Videos,control_videos,17,et_publish_day,string,Full DataFrame
+Control Videos,control_videos,18,et_publish_hour,string,Full DataFrame
+Control Videos,control_videos,19,local_publish_day,string,Full DataFrame
+Control Videos,control_videos,20,local_publish_hour,string,Full DataFrame
+Control Videos,control_videos,21,language,string,Full DataFrame
+Control Videos,control_videos,22,duration_sec,string,Full DataFrame
+Control Videos,control_videos,23,definition,string,Full DataFrame
+Control Videos,control_videos,24,has_caption,string,Full DataFrame
+Control Videos,control_videos,25,live_broadcast,string,Full DataFrame
+Control Videos,control_videos,26,made_for_kids,string,Full DataFrame
+Control Videos,control_videos,27,paid_placement,string,Full DataFrame
+Control Videos,control_videos,28,view_count,string,Full DataFrame
+Control Videos,control_videos,29,like_count,string,Full DataFrame
+Control Videos,control_videos,30,comment_count,string,Full DataFrame
+Control Videos,control_videos,31,age_days,string,Full DataFrame
+Control Videos,control_videos,32,views_per_day,string,Full DataFrame
+Control Videos,control_videos,33,engagement_rate,string,Full DataFrame
+Control Videos,control_videos,34,like_ratio,string,Full DataFrame
+Control Videos,control_videos,35,duration_min,string,Full DataFrame
+Control Videos,control_videos,36,duration_bucket,string,Full DataFrame
+Control Videos,control_videos,37,daily_view_gain,string,Full DataFrame
+Control Matches,control_matches,1,listed_video_id,string,Full DataFrame
+Control Matches,control_matches,2,control_video_id,string,Full DataFrame
+Control Matches,control_matches,3,matched_date,string,Full DataFrame
+Control Matches,control_matches,4,matched_at_utc,string,Full DataFrame
+Control Matches,control_matches,5,source_data_date,string,Full DataFrame
+Control Matches,control_matches,6,source_channel_data_date,string,Full DataFrame
+Control Matches,control_matches,7,listed_category_id,string,Full DataFrame
+Control Matches,control_matches,8,listed_published_at_utc,string,Full DataFrame
+Control Matches,control_matches,9,listed_channel_id,string,Full DataFrame
+Control Matches,control_matches,10,listed_subscriber_count,string,Full DataFrame
+Control Matches,control_matches,11,control_published_at_utc,string,Full DataFrame
+Control Matches,control_matches,12,control_channel_id,string,Full DataFrame
+Control Matches,control_matches,13,control_subscriber_count,string,Full DataFrame
+Control Matches,control_matches,14,control_channel_data_date,string,Full DataFrame
+Control Matches,control_matches,15,publication_gap_days,string,Full DataFrame
+Control Matches,control_matches,16,subscriber_ratio,string,Full DataFrame
+Control Matches,control_matches,17,window_days,string,Full DataFrame
+Control Matches,control_matches,18,search_region,string,Full DataFrame
+Control Matches,control_matches,19,search_order,string,Full DataFrame
+Control Matches,control_matches,20,candidate_pool_size,string,Full DataFrame
+Trending Comments,trending_comments,1,extraction_date,string,Chunk-based
+Trending Comments,trending_comments,2,comment_id,string,Chunk-based
+Trending Comments,trending_comments,3,video_id,string,Chunk-based
+Trending Comments,trending_comments,4,region,string,Chunk-based
+Trending Comments,trending_comments,5,comment_rank,string,Chunk-based
+Trending Comments,trending_comments,6,text,string,Chunk-based
+Trending Comments,trending_comments,7,like_count,string,Chunk-based
+Trending Comments,trending_comments,8,reply_count,string,Chunk-based
+Trending Comments,trending_comments,9,published_at_utc,string,Chunk-based
+Trending Comments,trending_comments,10,published_at_et,string,Chunk-based
+Trending Comments,trending_comments,11,comment_language,string,Chunk-based
+Trending Comments,trending_comments,12,is_english,string,Chunk-based
+Trending Comments,trending_comments,13,sentiment_compound,string,Chunk-based
+Trending Comments,trending_comments,14,sentiment_label,string,Chunk-based
+Control Comments,control_comments,1,extraction_date,string,Chunk-based
+Control Comments,control_comments,2,comment_id,string,Chunk-based
+Control Comments,control_comments,3,video_id,string,Chunk-based
+Control Comments,control_comments,4,region,string,Chunk-based
+Control Comments,control_comments,5,comment_rank,string,Chunk-based
+Control Comments,control_comments,6,text,string,Chunk-based
+Control Comments,control_comments,7,like_count,string,Chunk-based
+Control Comments,control_comments,8,reply_count,string,Chunk-based
+Control Comments,control_comments,9,published_at_utc,string,Chunk-based
+Control Comments,control_comments,10,published_at_et,string,Chunk-based
+Control Comments,control_comments,11,comment_language,string,Chunk-based
+Control Comments,control_comments,12,is_english,string,Chunk-based
+Control Comments,control_comments,13,sentiment_compound,string,Chunk-based
+Control Comments,control_comments,14,sentiment_label,string,Chunk-based

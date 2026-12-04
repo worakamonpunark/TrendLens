@@ -1,0 +1,24 @@
+Metric,Value
+Existing PostgreSQL Cross-field Constraints,10
+Additional Diagnostic Rules,1
+Target Assessment Rules,11
+Source-level Rules,13
+Structured Rules,7
+Comment Rules,6
+Total Rule Evaluations,14447403
+Passed Evaluations,14447243
+Violation Records,160
+Compliance Rate (%),99.998893
+Rules with Violations,2
+Trending Video Temporal Violations,1
+Comment Temporal Violations,159
+Documented Temporal Issue Categories,2
+Assessment Findings,7
+Verification Checks Passed,14
+Verification Checks Failed,0
+Additional Comment File Scans,0
+Proposed Record Deletions,0
+Proposed Timestamp Modifications,0
+Schema Constraint Review Required,YES
+Raw Source Data Modified,NO
+Final Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP

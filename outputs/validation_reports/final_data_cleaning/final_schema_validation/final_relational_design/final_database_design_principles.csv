@@ -1,0 +1,11 @@
+Principle ID,Design Principle,Description
+DP-01,Entity Integration,Maintain unified video and channel entities across trending and control datasets.
+DP-02,Observational Grain,Define an explicit observational grain for every relational table.
+DP-03,Historical Preservation,"Preserve observed channel identifiers, publication timestamps and category identifiers in video snapshot tables."
+DP-04,Comment Observation Preservation,Preserve repeated comment observations using a composite primary key.
+DP-05,Referential Integrity,"Maintain valid relationships between entities, snapshots, comments and matches."
+DP-06,Missing Value Preservation,Preserve meaningful missing values without unnecessary imputation.
+DP-07,Temporal Integrity,Preserve original temporal information and distinguish confirmed timestamp semantics from unresolved assumptions.
+DP-08,Source Traceability,Retain collection source and extraction date where required by the observational grain.
+DP-09,Analytical Readiness,"Support historical trending analysis, control comparisons and sentiment analysis."
+DP-10,Implementation Reproducibility,"Maintain consistent schema definitions, data dictionaries, ERDs and PostgreSQL scripts."

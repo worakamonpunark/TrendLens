@@ -1,0 +1,15 @@
+Deliverable Type,Deliverable,Relative Path,Exists,Status
+Validated Dataset,categories.csv,transformed_data_final/categories.csv,True,PASS
+Validated Dataset,channels.csv,transformed_data_final/channels.csv,True,PASS
+Validated Dataset,videos.csv,transformed_data_final/videos.csv,True,PASS
+Validated Dataset,channel_snapshots.csv,transformed_data_final/channel_snapshots.csv,True,PASS
+Validated Dataset,trending_snapshots.csv,transformed_data_final/trending_snapshots.csv,True,PASS
+Validated Dataset,control_snapshots.csv,transformed_data_final/control_snapshots.csv,True,PASS
+Validated Dataset,comments.csv,transformed_data_final/comments.csv,True,PASS
+Validated Dataset,comment_states.csv,transformed_data_final/comment_states.csv,True,PASS
+Validated Dataset,control_matches.csv,transformed_data_final/control_matches.csv,True,PASS
+Database Deployment,01_create_tables.sql,sql_scripts/final_schema/01_create_tables.sql,True,PASS
+Database Deployment,02_create_constraints.sql,sql_scripts/final_schema/02_create_constraints.sql,True,PASS
+Database Deployment,03_create_indexes.sql,sql_scripts/final_schema/03_create_indexes.sql,True,PASS
+Database Deployment,04_temporal_diagnostic_validation.sql,sql_scripts/final_schema/04_temporal_diagnostic_validation.sql,True,PASS
+Database Deployment,FINAL_DATABASE_DEPLOYMENT_GUIDE.md,sql_scripts/final_schema/FINAL_DATABASE_DEPLOYMENT_GUIDE.md,True,PASS

@@ -1,0 +1,4 @@
+Script Name,DDL Type,Expected Statements,Actual Statements,Statement Count Match,BEGIN Count,COMMIT Count,Starts with BEGIN,Ends with COMMIT,Transaction Valid,Status
+01_create_tables.sql,CREATE TABLE,9,9,True,1,1,True,True,True,PASS
+02_create_constraints.sql,ALTER TABLE,69,69,True,1,1,True,True,True,PASS
+03_create_indexes.sql,CREATE INDEX,16,16,True,1,1,True,True,True,PASS

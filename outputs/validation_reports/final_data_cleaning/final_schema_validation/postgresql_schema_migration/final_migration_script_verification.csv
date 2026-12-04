@@ -1,0 +1,13 @@
+Check ID,Verification Check,Verification Status
+MSG-01,Migration policy approved,PASS
+MSG-02,Nine migration operations generated,PASS
+MSG-03,Two primary key operations registered,PASS
+MSG-04,One temporal CHECK removal registered,PASS
+MSG-05,Six historical category operations registered,PASS
+MSG-06,Transaction boundaries present,PASS
+MSG-07,Empty-table safety guard present,PASS
+MSG-08,Exclusive table locks included,PASS
+MSG-09,Migration SQL file verified,PASS
+MSG-10,Diagnostic SQL file generated,PASS
+MSG-11,No table deletion statements,PASS
+MSG-12,No research data modification statements,PASS

@@ -1,0 +1,8 @@
+Verification,Expected,Actual,Status
+Source Datasets,9,9,PASS
+Source File Integrity,9,9,PASS
+SHA-256 Verification,9,9,PASS
+Source Header Verification,9,9,PASS
+Target Schema Compatibility,9,9,PASS
+Expected Records,4376893,4932237,PASS
+Expected Columns,101,101,PASS

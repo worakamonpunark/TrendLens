@@ -1,0 +1,31 @@
+Verification,Expected,Actual,Status
+Preceding Validation Stages Completed,6,6,PASS
+Physical Tables,9,9,PASS
+Physical Columns,101,101,PASS
+Research Records,4376893,4932237,PASS
+NULL Values Reconciled,6252720,7076426,PASS
+Primary Keys,9,9,PASS
+Foreign Keys,16,16,PASS
+NOT NULL Constraints,77,77,PASS
+CHECK Constraints,45,45,PASS
+Total Constraints,147,147,PASS
+Active Constraints,147,147,PASS
+Physical Indexes,27,27,PASS
+Active Indexes,27,27,PASS
+NULL Primary Keys,0,0,PASS
+Duplicate Primary Key Groups,0,0,PASS
+Orphan Foreign Keys,0,0,PASS
+Required Field NULL Violations,0,0,PASS
+CHECK Constraint Violations,0,0,PASS
+Fully Reconciled Records,4376893,4932237,PASS
+Reconciled Field Values,68915909,68915909,PASS
+Source-only Records,0,0,PASS
+Database-only Records,0,0,PASS
+Benchmark Query Patterns,14,14,PASS
+Successful Benchmark Executions,42,42,PASS
+Expected Trending Temporal Exceptions,1,1,PASS
+Expected Comment Temporal Exceptions,159,159,PASS
+Unexpected Temporal Count Differences,0,0,PASS
+Final Table Record Counts,9,9,PASS
+Verified Validation Evidence Files,56,56,PASS
+Verified Handoff Deliverables,14,14,PASS

@@ -1,0 +1,167 @@
+scope_type,scope,field,label,videos,share,scope_videos,enough_videos
+category,All categories,origin,western,3557,0.889,4000,True
+category,All categories,origin,india,138,0.035,4000,True
+category,All categories,origin,latin,125,0.031,4000,True
+category,All categories,origin,other,119,0.03,4000,True
+category,All categories,origin,korea,29,0.007,4000,True
+category,All categories,origin,japan,25,0.006,4000,True
+category,All categories,origin,arabic,7,0.002,4000,True
+category,All categories,kind,gameplay or stream,2253,0.563,4000,True
+category,All categories,kind,news or commentary,637,0.159,4000,True
+category,All categories,kind,music video,595,0.149,4000,True
+category,All categories,kind,movie or series trailer,193,0.048,4000,True
+category,All categories,kind,comedy or skit,114,0.029,4000,True
+category,All categories,kind,animation or kids,62,0.015,4000,True
+category,All categories,kind,challenge or stunt,61,0.015,4000,True
+category,All categories,kind,other,44,0.011,4000,True
+category,All categories,kind,sports,41,0.01,4000,True
+category,All categories,gta6,no,2993,0.748,4000,True
+category,All categories,gta6,yes,1007,0.252,4000,True
+category,Gaming,origin,western,2656,0.973,2730,True
+category,Gaming,origin,latin,23,0.008,2730,True
+category,Gaming,origin,other,21,0.008,2730,True
+category,Gaming,origin,japan,14,0.005,2730,True
+category,Gaming,origin,india,12,0.004,2730,True
+category,Gaming,origin,korea,3,0.001,2730,True
+category,Gaming,origin,arabic,1,0.0,2730,True
+category,Gaming,kind,gameplay or stream,2155,0.789,2730,True
+category,Gaming,kind,news or commentary,398,0.146,2730,True
+category,Gaming,kind,challenge or stunt,48,0.018,2730,True
+category,Gaming,kind,movie or series trailer,44,0.016,2730,True
+category,Gaming,kind,animation or kids,34,0.012,2730,True
+category,Gaming,kind,comedy or skit,24,0.009,2730,True
+category,Gaming,kind,sports,19,0.007,2730,True
+category,Gaming,kind,other,6,0.002,2730,True
+category,Gaming,kind,music video,2,0.001,2730,True
+category,Gaming,gta6,no,1893,0.693,2730,True
+category,Gaming,gta6,yes,837,0.307,2730,True
+category,Music,origin,western,299,0.516,580,True
+category,Music,origin,latin,87,0.15,580,True
+category,Music,origin,india,83,0.143,580,True
+category,Music,origin,other,75,0.129,580,True
+category,Music,origin,korea,22,0.038,580,True
+category,Music,origin,japan,8,0.014,580,True
+category,Music,origin,arabic,6,0.01,580,True
+category,Music,kind,music video,554,0.955,580,True
+category,Music,kind,gameplay or stream,13,0.022,580,True
+category,Music,kind,movie or series trailer,8,0.014,580,True
+category,Music,kind,news or commentary,2,0.003,580,True
+category,Music,kind,animation or kids,2,0.003,580,True
+category,Music,kind,other,1,0.002,580,True
+category,Music,gta6,no,562,0.969,580,True
+category,Music,gta6,yes,18,0.031,580,True
+category,Entertainment,origin,western,275,0.865,318,True
+category,Entertainment,origin,india,25,0.079,318,True
+category,Entertainment,origin,other,9,0.028,318,True
+category,Entertainment,origin,latin,3,0.009,318,True
+category,Entertainment,origin,japan,3,0.009,318,True
+category,Entertainment,origin,korea,3,0.009,318,True
+category,Entertainment,kind,news or commentary,123,0.387,318,True
+category,Entertainment,kind,movie or series trailer,84,0.264,318,True
+category,Entertainment,kind,comedy or skit,40,0.126,318,True
+category,Entertainment,kind,gameplay or stream,28,0.088,318,True
+category,Entertainment,kind,other,16,0.05,318,True
+category,Entertainment,kind,music video,12,0.038,318,True
+category,Entertainment,kind,animation or kids,7,0.022,318,True
+category,Entertainment,kind,challenge or stunt,5,0.016,318,True
+category,Entertainment,kind,sports,3,0.009,318,True
+category,Entertainment,gta6,no,261,0.821,318,True
+category,Entertainment,gta6,yes,57,0.179,318,True
+category,People & Blogs,origin,western,142,0.887,160,True
+category,People & Blogs,origin,latin,11,0.069,160,True
+category,People & Blogs,origin,other,4,0.025,160,True
+category,People & Blogs,origin,india,3,0.019,160,True
+category,People & Blogs,kind,gameplay or stream,43,0.269,160,True
+category,People & Blogs,kind,news or commentary,37,0.231,160,True
+category,People & Blogs,kind,music video,25,0.156,160,True
+category,People & Blogs,kind,comedy or skit,18,0.113,160,True
+category,People & Blogs,kind,other,16,0.1,160,True
+category,People & Blogs,kind,challenge or stunt,8,0.05,160,True
+category,People & Blogs,kind,animation or kids,7,0.044,160,True
+category,People & Blogs,kind,movie or series trailer,6,0.037,160,True
+category,People & Blogs,gta6,no,124,0.775,160,True
+category,People & Blogs,gta6,yes,36,0.225,160,True
+category,Film & Animation,origin,western,69,0.821,84,True
+category,Film & Animation,origin,india,8,0.095,84,True
+category,Film & Animation,origin,other,5,0.06,84,True
+category,Film & Animation,origin,korea,1,0.012,84,True
+category,Film & Animation,origin,latin,1,0.012,84,True
+category,Film & Animation,kind,movie or series trailer,48,0.571,84,True
+category,Film & Animation,kind,news or commentary,22,0.262,84,True
+category,Film & Animation,kind,animation or kids,12,0.143,84,True
+category,Film & Animation,kind,music video,1,0.012,84,True
+category,Film & Animation,kind,comedy or skit,1,0.012,84,True
+category,Film & Animation,gta6,no,82,0.976,84,True
+category,Film & Animation,gta6,yes,2,0.024,84,True
+country,US,origin,western,2033,0.91,2235,True
+country,US,origin,latin,119,0.053,2235,True
+country,US,origin,other,32,0.014,2235,True
+country,US,origin,india,19,0.009,2235,True
+country,US,origin,korea,17,0.008,2235,True
+country,US,origin,japan,14,0.006,2235,True
+country,US,origin,arabic,1,0.0,2235,True
+country,US,kind,gameplay or stream,1211,0.542,2235,True
+country,US,kind,news or commentary,399,0.179,2235,True
+country,US,kind,music video,314,0.14,2235,True
+country,US,kind,movie or series trailer,109,0.049,2235,True
+country,US,kind,comedy or skit,75,0.034,2235,True
+country,US,kind,animation or kids,39,0.017,2235,True
+country,US,kind,challenge or stunt,38,0.017,2235,True
+country,US,kind,other,29,0.013,2235,True
+country,US,kind,sports,21,0.009,2235,True
+country,US,gta6,no,1665,0.745,2235,True
+country,US,gta6,yes,570,0.255,2235,True
+country,CA,origin,western,2158,0.908,2377,True
+country,CA,origin,india,115,0.048,2377,True
+country,CA,origin,other,48,0.02,2377,True
+country,CA,origin,korea,20,0.008,2377,True
+country,CA,origin,japan,18,0.008,2377,True
+country,CA,origin,latin,13,0.005,2377,True
+country,CA,origin,arabic,5,0.002,2377,True
+country,CA,kind,gameplay or stream,1314,0.553,2377,True
+country,CA,kind,news or commentary,442,0.186,2377,True
+country,CA,kind,music video,273,0.115,2377,True
+country,CA,kind,movie or series trailer,140,0.059,2377,True
+country,CA,kind,comedy or skit,85,0.036,2377,True
+country,CA,kind,animation or kids,37,0.016,2377,True
+country,CA,kind,challenge or stunt,37,0.016,2377,True
+country,CA,kind,other,29,0.012,2377,True
+country,CA,kind,sports,20,0.008,2377,True
+country,CA,gta6,no,1774,0.746,2377,True
+country,CA,gta6,yes,603,0.254,2377,True
+country,GB,origin,western,2231,0.928,2404,True
+country,GB,origin,other,65,0.027,2404,True
+country,GB,origin,india,64,0.027,2404,True
+country,GB,origin,japan,16,0.007,2404,True
+country,GB,origin,korea,15,0.006,2404,True
+country,GB,origin,latin,8,0.003,2404,True
+country,GB,origin,arabic,5,0.002,2404,True
+country,GB,kind,gameplay or stream,1424,0.592,2404,True
+country,GB,kind,news or commentary,408,0.17,2404,True
+country,GB,kind,music video,241,0.1,2404,True
+country,GB,kind,movie or series trailer,135,0.056,2404,True
+country,GB,kind,comedy or skit,72,0.03,2404,True
+country,GB,kind,challenge or stunt,46,0.019,2404,True
+country,GB,kind,animation or kids,35,0.015,2404,True
+country,GB,kind,other,30,0.012,2404,True
+country,GB,kind,sports,13,0.005,2404,True
+country,GB,gta6,no,1705,0.709,2404,True
+country,GB,gta6,yes,699,0.291,2404,True
+country,AU,origin,western,1465,0.91,1610,True
+country,AU,origin,india,71,0.044,1610,True
+country,AU,origin,other,27,0.017,1610,True
+country,AU,origin,korea,24,0.015,1610,True
+country,AU,origin,japan,18,0.011,1610,True
+country,AU,origin,latin,3,0.002,1610,True
+country,AU,origin,arabic,2,0.001,1610,True
+country,AU,kind,gameplay or stream,898,0.558,1610,True
+country,AU,kind,news or commentary,297,0.184,1610,True
+country,AU,kind,music video,152,0.094,1610,True
+country,AU,kind,movie or series trailer,106,0.066,1610,True
+country,AU,kind,comedy or skit,64,0.04,1610,True
+country,AU,kind,challenge or stunt,32,0.02,1610,True
+country,AU,kind,animation or kids,24,0.015,1610,True
+country,AU,kind,other,23,0.014,1610,True
+country,AU,kind,sports,14,0.009,1610,True
+country,AU,gta6,no,1156,0.718,1610,True
+country,AU,gta6,yes,454,0.282,1610,True

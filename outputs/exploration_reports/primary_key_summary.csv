@@ -1,0 +1,10 @@
+Dataset,Candidate Primary Key,Key Type,Total Records,Unique Keys,Null Key Records,Duplicate Key Records,Validation
+Trending Videos,video_id + extraction_date + region,Composite,63187,63187,0,0,PASS
+Control Videos,video_id + extraction_date,Composite,3182,3182,0,0,PASS
+Trending Channels,channel_id,Single,10255,10255,0,0,PASS
+Control Channels,channel_id,Single,889,889,0,0,PASS
+Trending Categories,category_id,Single,32,32,0,0,PASS
+Trending Comments,comment_id,Single,4261190,4260641,0,549,FAIL
+Control Comments,comment_id,Single,511428,511428,0,0,PASS
+Trending Comment State,video_id + extraction_date,Composite,35538,35538,0,0,PASS
+Control Matches,listed_video_id + control_video_id,Composite,12636,12636,0,0,PASS

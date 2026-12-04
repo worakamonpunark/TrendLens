@@ -1,0 +1,14 @@
+Verification,Expected,Actual,Status
+Previous Preparation Milestones,6,6,PASS
+Verified Source Files,9,9,PASS
+Verified Physical Columns,101,101,PASS
+Active Validated Constraints,147,147,PASS
+"Valid, Ready and Live Indexes",27,27,PASS
+COPY Compatibility Tests,9,9,PASS
+Foreign Key Dependencies,16,16,PASS
+Transaction Verification,7,7,PASS
+Final Manifest Tables,9,9,PASS
+Expected Loading Records,4932237,4932237,PASS
+Expected NULL Values,7076426,7076426,PASS
+Existing Database Records,0,0,PASS
+Empty Target Tables,9,9,PASS

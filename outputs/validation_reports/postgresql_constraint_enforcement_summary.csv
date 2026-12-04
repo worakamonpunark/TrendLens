@@ -1,0 +1,7 @@
+Phase,Total Tests,Passed Tests,Failed Tests,Accepted Tests,Rejected Tests,Pass Rate (%),Status
+Primary Key Enforcement,15,15,0,6,9,100.0,PASS
+Foreign Key Enforcement,20,20,0,0,20,100.0,PASS
+Nullability Enforcement,99,99,0,24,75,100.0,PASS
+Domain CHECK Enforcement,36,36,0,0,36,100.0,PASS
+Cross-Field CHECK Enforcement,13,13,0,0,13,100.0,PASS
+Boundary Testing,87,87,0,42,45,100.0,PASS

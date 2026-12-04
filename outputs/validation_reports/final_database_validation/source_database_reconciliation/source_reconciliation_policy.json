@@ -1,0 +1,16 @@
+{
+    "comparison_method": "Bidirectional EXCEPT ALL",
+    "comparison_scope": "All records and all target columns",
+    "source_type_normalization": "PostgreSQL COPY into typed temporary tables",
+    "null_comparison": "PostgreSQL set-operation semantics",
+    "temporary_staging": true,
+    "permanent_data_modification": false,
+    "permanent_schema_modification": false,
+    "transaction_isolation": "REPEATABLE READ",
+    "transaction_rollback": true,
+    "commit_allowed": false,
+    "floating_point_comparison": "Exact stored PostgreSQL value equality",
+    "timestamp_comparison": "PostgreSQL typed timestamp equality",
+    "source_hash_verification": true,
+    "staging_strategy": "One table at a time"
+}

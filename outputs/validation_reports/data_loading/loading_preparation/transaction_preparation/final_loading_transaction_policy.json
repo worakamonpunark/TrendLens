@@ -1,0 +1,14 @@
+{
+    "autocommit": false,
+    "single_transaction": true,
+    "constraints_active": true,
+    "indexes_active": true,
+    "rollback_on_failure": true,
+    "verify_empty_tables_before_loading": true,
+    "lock_target_tables_during_loading": true,
+    "verify_file_integrity_during_loading": true,
+    "verify_record_counts_before_commit": true,
+    "commit_only_after_successful_verification": true,
+    "automatic_retry": false,
+    "copy_block_size": 1048576
+}

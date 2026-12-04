@@ -1,0 +1,11 @@
+Verification Area,Expected,Actual,Status
+Total Database Indexes,25,25,PASS
+Primary Key Indexes,9,9,PASS
+Additional Indexes,16,16,PASS
+Verified Additional Indexes,16,16,PASS
+Preserved Primary Key Indexes,9,9,PASS
+Valid Indexes,25,25,PASS
+Ready Indexes,25,25,PASS
+Live Indexes,25,25,PASS
+Foreign Key Index Coverage,14,14,PASS
+Expected Query Pattern Coverage,17,17,PASS

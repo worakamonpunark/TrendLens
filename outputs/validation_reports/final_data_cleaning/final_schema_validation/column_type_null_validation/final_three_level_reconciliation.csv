@@ -1,0 +1,10 @@
+Validation Metric,Field-level Value,Table-level Value,Type-level Value,All Values Match,Validation Status
+Field Definitions,101,101,101,True,PASS
+Data Cells,68915909,68915909,68915909,True,PASS
+SQL NULL Values,7076426,7076426,7076426,True,PASS
+Non-NULL Values,61839483,61839483,61839483,True,PASS
+Valid Type Values,61839483,61839483,61839483,True,PASS
+Invalid Type Values,0,0,0,True,PASS
+Required NULL Violations,0,0,0,True,PASS
+Empty Strings,0,0,0,True,PASS
+Whitespace-only Values,0,0,0,True,PASS

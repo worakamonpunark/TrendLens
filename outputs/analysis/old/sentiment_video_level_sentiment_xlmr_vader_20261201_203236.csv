@@ -1,0 +1,160 @@
+source,video_id,country,comments,xlmr_mean,xlmr_positive,xlmr_negative,vader_mean,vader_positive,vader_negative
+control,-SLV1RdoRp0,control (matched to several countries),10,-0.25593479480594394,0.2,0.6,0.25731000000000004,0.5,0.3
+control,0BUdGmL7O_A,GB,10,-0.0740361268632114,0.2,0.4,0.22946999999999998,0.5,0.2
+control,0J3ZhOUGquE,control (matched to several countries),10,-0.27066963016986845,0.0,0.4,0.05097,0.6,0.3
+control,0qqDlqXxzQ8,control (matched to several countries),10,-0.025877055060118438,0.4,0.4,0.43540999999999996,0.7,0.2
+control,2fYhejnKwlo,control (matched to several countries),10,-0.29032073020935056,0.2,0.6,0.4777,0.7,0.2
+control,2hARwkYRR3g,control (matched to several countries),10,0.02400912530720233,0.2,0.2,0.15118,0.3,0.0
+control,30vlk0TqCVg,control (matched to several countries),10,-0.5453239424154163,0.0,0.8,-0.12693,0.3,0.6
+control,53uxUsoc3p0,control (matched to several countries),10,-0.21868904270231723,0.2,0.4,0.11128,0.6,0.3
+control,5LB6DU3SsIc,control (matched to several countries),10,-0.30866718022152784,0.3,0.7,0.22135000000000002,0.4,0.2
+control,7DMxOeZPZlY,AU,10,0.30848243199288844,0.5,0.2,0.51388,0.9,0.1
+control,8Y-fS_55pD0,CA,10,-0.15899327155202628,0.3,0.5,0.027589999999999996,0.5,0.3
+control,8nMjzytS8Js,control (matched to several countries),10,0.06200697338208555,0.5,0.4,0.33487,0.6,0.3
+control,8yg0JDkB7BM,CA,10,-0.008193746767938114,0.2,0.4,0.32826,0.7,0.1
+control,A1Aki5WWiRA,control (matched to several countries),10,0.17596754701808096,0.3,0.2,0.31384,0.7,0.3
+control,A3K1w4cCTq0,control (matched to several countries),10,-0.40423871781677007,0.0,0.5,0.10275000000000001,0.5,0.3
+control,B_cnjUROwfA,control (matched to several countries),10,0.10099896825850012,0.6,0.4,0.12999,0.6,0.4
+control,E47nZ-61kHI,control (matched to several countries),10,-0.20344592574983836,0.3,0.5,0.06671,0.6,0.3
+control,EkcY3V3TIyw,control (matched to several countries),10,-0.10621290858834982,0.3,0.4,0.27407,0.7,0.2
+control,FFmbsjOpV20,control (matched to several countries),10,-0.39437301363795996,0.0,0.6,0.08586,0.5,0.4
+control,I4TJOP7M04U,control (matched to several countries),10,-0.40334293954074385,0.0,0.7,0.18487,0.4,0.1
+control,IPj4aiSHofY,control (matched to several countries),10,-0.41832500686869023,0.1,0.7,0.15215,0.5,0.3
+control,JBx9LOzO-Dk,control (matched to several countries),10,-0.3232472948729992,0.2,0.7,-0.11702000000000001,0.1,0.5
+control,JYsTok2x-4A,control (matched to several countries),10,-0.6116962848231197,0.0,0.7,0.016839999999999983,0.4,0.3
+control,KaaITS-iSVY,control (matched to several countries),10,0.12184349009767177,0.5,0.3,0.30038,0.5,0.1
+control,NNwSRj0z4oU,control (matched to several countries),10,-0.21290141623467207,0.1,0.4,0.05356000000000001,0.3,0.3
+control,NtWksHUyCgo,AU,10,-0.1805428098887205,0.1,0.3,0.11387,0.4,0.1
+control,OlwtHRkEJZQ,control (matched to several countries),10,-0.4622802979312837,0.0,0.6,-0.10638,0.2,0.4
+control,Q9tnKWIp4Hk,CA,10,-0.7401584615930915,0.0,0.9,-0.29594,0.1,0.6
+control,QxdDttD7hi4,GB,10,-0.07388668321073055,0.4,0.5,0.33369,0.6,0.1
+control,RBF8RYO1teY,control (matched to several countries),10,0.6361737500876188,0.8,0.1,0.7046300000000001,0.9,0.0
+control,SDav5ZbIFfI,control (matched to several countries),10,-0.27054651342332364,0.2,0.6,0.14059,0.5,0.4
+control,SlVGuZTuQU8,control (matched to several countries),10,-0.34493272062391045,0.1,0.4,-0.23998999999999998,0.1,0.5
+control,TO38CP6yUMw,control (matched to several countries),10,-0.5628363792784512,0.1,0.7,0.14491,0.6,0.3
+control,TcOHDosrlj0,control (matched to several countries),10,-0.42669302644208074,0.1,0.5,0.12213,0.3,0.1
+control,TrwPYBSIC7s,control (matched to several countries),10,-0.1745154419913888,0.2,0.4,0.14462999999999998,0.3,0.1
+control,Tt2N9Nu-fN0,control (matched to several countries),10,0.41435248479247094,0.7,0.2,0.60537,0.9,0.1
+control,VNA6ax_vr7k,control (matched to several countries),10,-0.048803390748798844,0.3,0.5,0.30928999999999995,0.7,0.3
+control,Vzxj-l0fp_Y,GB,10,-0.05873514274135232,0.2,0.2,0.403,0.8,0.1
+control,X9psUF7I0RM,control (matched to several countries),10,-0.4824013188481331,0.0,0.5,0.040049999999999995,0.3,0.3
+control,XtfgwJani0E,control (matched to several countries),10,0.3239068785682321,0.7,0.3,0.36884,0.8,0.1
+control,YYU_geUwQoA,control (matched to several countries),10,-0.17758933398872612,0.4,0.5,0.29114999999999996,0.7,0.3
+control,ZIPOnTFQT7g,control (matched to several countries),10,-0.17344228625297547,0.1,0.4,0.026070000000000003,0.3,0.2
+control,ZnCazYHFRHY,control (matched to several countries),10,-0.3946248044259846,0.1,0.6,0.11126,0.4,0.3
+control,_4MK_6q98d8,control (matched to several countries),10,-0.30598007924854753,0.3,0.6,0.18906,0.5,0.3
+control,a03aBrwGqx8,control (matched to several countries),10,-0.52730882326141,0.0,0.8,-0.07314999999999999,0.3,0.5
+control,ak50_m_pW1Y,control (matched to several countries),10,-0.11423752075061203,0.3,0.5,0.15134999999999998,0.5,0.3
+control,al2hIRPLCMI,control (matched to several countries),10,-0.5504110971465707,0.1,0.8,-0.34218000000000004,0.0,0.5
+control,b0OOZJotZsI,AU,10,-0.2610573410987854,0.4,0.6,0.12471999999999998,0.4,0.4
+control,b5L1xuckVd8,control (matched to several countries),10,-0.572996930219233,0.1,0.9,-0.09119999999999999,0.3,0.5
+control,b9K2gqY8fAM,control (matched to several countries),10,0.38840385153889656,0.6,0.2,0.49449,0.8,0.1
+control,bY-H-wy3FLc,control (matched to several countries),10,0.6163937501609326,0.8,0.0,0.65296,1.0,0.0
+control,c8vjJ43bCVY,control (matched to several countries),10,-0.03249577283859252,0.4,0.6,0.009000000000000008,0.4,0.3
+control,ct_NV4sXOds,control (matched to several countries),10,0.1774075345136225,0.4,0.2,0.35079000000000005,0.6,0.2
+control,dF5UvIN1TUg,control (matched to several countries),10,-0.3341170775704086,0.1,0.5,-0.013140000000000002,0.3,0.3
+control,dKUvjjckV-8,control (matched to several countries),10,-0.30009081568568946,0.1,0.4,0.05613,0.2,0.2
+control,dVPCPK14sSk,control (matched to several countries),10,0.3285102965310216,0.6,0.3,0.34605,0.6,0.2
+control,eYLgCie3Mkc,control (matched to several countries),10,-0.3853546453639865,0.2,0.7,-0.09251000000000001,0.3,0.4
+control,fUwrpUcPoIQ,control (matched to several countries),10,0.15453413315117356,0.4,0.1,0.41957000000000005,0.8,0.0
+control,hf4JkKXc2Tg,control (matched to several countries),10,-0.3316719173453748,0.3,0.6,-0.02559000000000001,0.4,0.4
+control,iQN5QvmRw6c,control (matched to several countries),10,-0.026342432945966703,0.2,0.5,0.17921,0.6,0.3
+control,jgId-nnA9pk,control (matched to several countries),10,0.3262642903253436,0.5,0.1,0.13488,0.5,0.4
+control,k6J800BJ7Nc,control (matched to several countries),10,0.2886981719173491,0.7,0.1,0.24815,0.5,0.1
+control,l08ABLbnKHo,control (matched to several countries),10,-0.16390415420755744,0.3,0.5,-0.03908999999999999,0.4,0.4
+control,ljmx4W6Am20,control (matched to several countries),10,-0.42001607120037077,0.0,0.6,0.036210000000000006,0.3,0.1
+control,loFXg63IRlQ,control (matched to several countries),10,-0.5141483436338603,0.0,0.6,-0.09385999999999999,0.1,0.4
+control,mjRe_TdFHAs,control (matched to several countries),10,0.12946824114769698,0.6,0.2,0.46357,0.8,0.1
+control,n8YaaXvHzN4,control (matched to several countries),10,-0.21969232484698295,0.2,0.4,0.05510999999999999,0.2,0.1
+control,oLHxTBa11NQ,control (matched to several countries),10,0.03734889524057505,0.6,0.4,0.22513999999999998,0.6,0.1
+control,oXzNB77Xu0c,CA,10,0.4044464219361544,0.7,0.1,0.28306,0.7,0.1
+control,pDM0sMB9YQI,control (matched to several countries),10,-0.3487252099439501,0.0,0.3,0.013480000000000002,0.3,0.3
+control,pEIX-NWUI4Q,control (matched to several countries),10,-0.5935468755662441,0.0,0.8,0.23670999999999998,0.5,0.2
+control,pHWGPnWvegE,control (matched to several countries),10,-0.3476266359910369,0.2,0.6,0.008429999999999993,0.3,0.4
+control,p_zEDtJ4uKk,control (matched to several countries),10,0.05835932418704033,0.2,0.2,0.16626,0.3,0.1
+control,ppQMhaWdQ4U,control (matched to several countries),10,-0.15640423819422722,0.2,0.5,0.08330000000000001,0.3,0.3
+control,r7n2SRxE_58,control (matched to several countries),10,-0.30993774384260175,0.2,0.6,0.09352000000000002,0.6,0.3
+control,rCbjFFhvjew,control (matched to several countries),10,-0.2584381053224206,0.2,0.4,-0.15212,0.2,0.4
+control,uYr8M-fmhpI,control (matched to several countries),10,0.5122439568862319,0.7,0.0,0.41018,0.6,0.0
+control,vqYrBWGPWOc,control (matched to several countries),10,-0.14925895929336547,0.1,0.2,-0.12782,0.1,0.4
+control,wm1id2q9u-I,control (matched to several countries),10,-0.26173537485301496,0.3,0.6,-0.02044999999999999,0.3,0.4
+control,wqH-gyoXj_c,US,10,-0.46368901850655675,0.0,0.6,0.13313999999999998,0.6,0.2
+control,x83T5LIy2G4,control (matched to several countries),10,-0.4347993073053658,0.0,0.7,0.0009000000000000008,0.2,0.3
+control,y1PDr15raAA,control (matched to several countries),10,-0.3299266304820776,0.2,0.6,0.09683000000000001,0.5,0.3
+control,yEw2EcM9jyQ,control (matched to several countries),10,-0.25531402686610816,0.2,0.5,-0.08360999999999999,0.1,0.2
+control,ys2SsRPBrcE,control (matched to several countries),10,-0.37538214661180974,0.1,0.6,0.04911,0.4,0.4
+trending,0B6c3NDVyOA,US,10,0.3404729412868619,0.7,0.3,0.29113,0.5,0.2
+trending,1GtrjKhSwzM,US,10,-0.3143998371437192,0.2,0.7,-0.0029100000000000124,0.4,0.5
+trending,1yBSK22csvI,US,10,-0.09681905126199128,0.4,0.4,0.24889,0.7,0.3
+trending,2AOSvToZaDQ,US,10,0.17212894819676877,0.4,0.1,0.12685,0.4,0.3
+trending,2n3DNjKMpyk,US,10,0.1959679638966918,0.4,0.4,0.20159000000000002,0.5,0.4
+trending,4AWhD1O_PkA,US,10,-0.2582172716036439,0.3,0.6,0.22339000000000003,0.5,0.1
+trending,587Q2Wc_rJw,US,10,0.24419855661690235,0.7,0.2,0.17045,0.4,0.1
+trending,5IpTWq09mG8,US,10,-0.1491262372583151,0.4,0.6,0.55159,0.8,0.0
+trending,5jqNYzwCGlo,AU,10,-0.24191750399768353,0.1,0.5,0.046750000000000014,0.4,0.3
+trending,5um9-i2Ta7w,US,10,0.021705159544944765,0.3,0.3,0.23410000000000003,0.5,0.1
+trending,5z0Xp9XqAL0,US,10,-0.568539628200233,0.1,0.9,-0.09732,0.3,0.6
+trending,61zPppIwcQo,US,10,0.20332064563408495,0.5,0.4,0.28492,0.7,0.3
+trending,67dDe3QgJtM,US,10,-0.011101633217185736,0.4,0.5,0.33666999999999997,0.6,0.3
+trending,6E2cBXFCDyQ,US,10,0.1678976345807314,0.4,0.1,0.15206,0.4,0.1
+trending,7fRbU-uUNQA,US,10,0.1515843154862523,0.3,0.1,0.14616,0.3,0.2
+trending,8HmvF1_dm_8,US,10,-0.21062946245074268,0.1,0.5,0.034089999999999995,0.3,0.2
+trending,914ejh6CJ7s,US,10,-0.5399056975729764,0.1,0.8,0.09336,0.4,0.5
+trending,CukTYtF72KY,US,10,0.27378700822591784,0.6,0.1,0.38006,0.5,0.0
+trending,E-TXsQ8SLJg,US,10,-0.5914372305385769,0.2,0.8,0.13085,0.6,0.4
+trending,E4RGVl86E2U,US,10,0.2317588420584798,0.5,0.2,0.2922,0.7,0.2
+trending,FaTbU3CB_zE,US,10,0.09396026926115154,0.5,0.2,0.22419000000000003,0.4,0.1
+trending,Fg0jyss_YnU,US,10,-0.12211641371250152,0.1,0.4,0.08286,0.4,0.3
+trending,IA0BKHoE7dw,US,10,-0.3809065277688205,0.1,0.6,0.14205,0.6,0.3
+trending,JslbBOm80hY,US,10,-0.5932446334511041,0.0,0.9,-0.002639999999999987,0.4,0.5
+trending,K-_4W5IkFcM,US,10,0.24240125119686126,0.6,0.2,0.32686000000000004,0.5,0.0
+trending,KUDVhy5KFIQ,AU,10,-0.21380605790764093,0.3,0.5,0.16015000000000001,0.5,0.2
+trending,M8fO5lQpfrc,US,10,0.2623720928095281,0.6,0.2,0.11099,0.3,0.2
+trending,M9G4guYg-i8,US,10,0.2009250782430172,0.6,0.3,0.028859999999999997,0.3,0.3
+trending,OhkId-PF268,US,10,-0.08146465048193932,0.3,0.4,0.11709999999999998,0.3,0.1
+trending,QFVAI6hiE1k,US,10,-0.5863601713441312,0.1,0.8,0.10964000000000003,0.5,0.2
+trending,SGovymtCzvA,US,10,0.38997680312022565,0.7,0.2,0.13187,0.3,0.1
+trending,SjOEhn3M4cE,US,10,-0.6955162277445197,0.1,0.9,-0.19106,0.3,0.6
+trending,Tl55I1A7l_I,US,10,-0.4782181538641453,0.1,0.7,0.16990999999999998,0.5,0.2
+trending,UH7meZDNIdA,US,10,-0.427194151468575,0.1,0.7,0.148,0.6,0.2
+trending,Uq0q843F8sA,CA,10,-0.15829019425436855,0.3,0.5,0.025960000000000004,0.4,0.4
+trending,Vs3FDbCWR04,US,10,-0.2677129367366433,0.1,0.5,-0.0066200000000000096,0.3,0.3
+trending,VtQxuP95vhE,US,10,-0.07780657783150671,0.4,0.6,-0.017000000000000005,0.3,0.4
+trending,Wd-vKw3XYP0,US,10,0.03697924688458441,0.3,0.4,0.41335999999999995,0.8,0.0
+trending,YDNs_sPEcJc,US,10,-0.18757470436394216,0.3,0.5,0.10268,0.3,0.4
+trending,YQsxP_YEFTQ,US,10,-0.4002865281887352,0.2,0.5,-0.13189,0.4,0.5
+trending,_4iuMoJVChg,US,10,-0.03716354090720412,0.3,0.3,0.08013,0.3,0.1
+trending,_AY5krZErfg,US,10,-0.0335108483210206,0.2,0.2,0.18635000000000002,0.4,0.1
+trending,_ZyiLPu_lEI,US,10,-0.27368394043296573,0.3,0.6,0.13818,0.4,0.2
+trending,_e0oJSfmIFU,US,10,-0.5384007894434035,0.2,0.8,-0.08526000000000002,0.4,0.5
+trending,_xQDW6rRcqE,US,10,-0.24058214081451293,0.1,0.5,0.22016,0.6,0.3
+trending,_z5Dr5IV_Yo,US,10,-0.49894330445677043,0.1,0.8,0.08964000000000001,0.4,0.4
+trending,a6fnB86xlyM,US,10,0.22778973691165447,0.5,0.4,0.47241,0.9,0.1
+trending,aCc37BKbz2Y,US,10,-0.5682764868251979,0.0,0.8,0.01504999999999999,0.4,0.3
+trending,aJMoKGmLos0,US,10,-0.18903218507766723,0.1,0.4,0.23371,0.7,0.1
+trending,bphsL82cPA8,US,10,-0.40445134406909344,0.1,0.6,-0.09689,0.2,0.4
+trending,cJRsJQMAVYY,US,10,-0.08101029200479387,0.4,0.5,-0.0435,0.3,0.3
+trending,hX9S94XsySk,US,10,0.21335954796522855,0.6,0.2,0.16716000000000003,0.5,0.3
+trending,iMJz5X9lgqA,US,10,-0.2283804804086685,0.2,0.4,0.40540000000000004,0.6,0.0
+trending,jzggQ8p4Uxo,US,10,-0.07343969419598581,0.4,0.5,0.40015,0.7,0.1
+trending,lEuDV-JlqDw,CA,10,-0.605908440425992,0.1,0.8,-0.02409,0.5,0.4
+trending,mieJedsmxwE,US,10,-0.3501460772007704,0.3,0.6,0.04153000000000001,0.4,0.5
+trending,mkdYMCgLpp4,US,10,-0.509226356446743,0.1,0.8,-0.09164000000000001,0.3,0.5
+trending,mr8bMFCGzrQ,AU,10,-0.48523035552352667,0.1,0.7,0.2395,0.7,0.1
+trending,neF_pfj2-h4,US,10,-0.4233071205206215,0.1,0.6,0.02815000000000001,0.3,0.3
+trending,onkUy9goSo0,US,10,-0.05349163096398115,0.4,0.5,0.08353999999999999,0.2,0.2
+trending,oyHFwPNd_c4,US,10,-0.19078627545386556,0.3,0.5,0.0837,0.3,0.3
+trending,pPbYp0OXjz0,US,10,-0.3675718944519758,0.1,0.6,-0.19702,0.2,0.6
+trending,qsBU0bcpONA,US,10,-0.500116259045899,0.1,0.7,0.038160000000000006,0.3,0.4
+trending,rQLEb0W7REo,US,10,0.038368176482617825,0.5,0.3,0.26614,0.5,0.1
+trending,rw98WDnsgkw,US,10,0.13699615625664593,0.4,0.4,0.17902,0.4,0.2
+trending,tLdpJLVaVRQ,US,10,0.5323649497702718,0.7,0.0,0.26979,0.6,0.1
+trending,trT5jT-nGJo,CA,10,0.39839040031656625,0.7,0.2,0.29924,0.8,0.2
+trending,uZGnqBLC60Y,US,10,-0.14146108897402881,0.2,0.4,0.16909000000000002,0.3,0.2
+trending,vdhNar4uxm4,US,10,0.35894049871712924,0.7,0.2,0.30484,0.7,0.0
+trending,vs3p3mNhRXo,US,10,-0.3643054177053272,0.1,0.5,-0.04048999999999999,0.3,0.4
+trending,wEGdTkRL-uI,US,10,-0.11627724654972553,0.2,0.4,-0.10362,0.2,0.4
+trending,wXjS-20nlEg,CA,10,-0.3519903912208974,0.0,0.5,-0.1507,0.1,0.3
+trending,wt_W2w_N_Jk,US,10,-0.07558846659958361,0.2,0.4,0.35763,0.8,0.0
+trending,xSBK3BdliG4,US,10,-0.2742136104032397,0.2,0.5,0.07416999999999999,0.4,0.5
+trending,yHT4--yT3yE,US,10,-0.5806170681491494,0.1,0.7,0.26617999999999997,0.6,0.2

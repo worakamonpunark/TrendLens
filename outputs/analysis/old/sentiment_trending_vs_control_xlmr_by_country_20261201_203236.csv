@@ -1,0 +1,8 @@
+country,source,videos,xlmr_mean,xlmr_positive,xlmr_negative,vader_mean
+AU,control,3,-0.044,0.333,0.367,0.251
+AU,trending,3,-0.314,0.167,0.567,0.149
+CA,control,4,-0.126,0.3,0.475,0.086
+CA,trending,4,-0.179,0.275,0.5,0.038
+GB,control,3,-0.069,0.267,0.367,0.322
+US,control,1,-0.464,0.0,0.6,0.133
+US,trending,68,-0.138,0.3,0.472,0.139

@@ -1,0 +1,7 @@
+Verification,Expected,Actual,Status
+Physical Tables,9,9,PASS
+Physical Columns,101,101,PASS
+Database Constraints,147,147,PASS
+Validated and Enforced Constraints,147,147,PASS
+Physical Indexes,27,27,PASS
+"Valid, Ready and Live Indexes",27,27,PASS

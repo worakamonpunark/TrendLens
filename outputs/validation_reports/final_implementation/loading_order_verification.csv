@@ -1,0 +1,15 @@
+Constraint Name,Parent Table,Parent Load Position,Child Table,Child Load Position,Dependency Satisfied,Status
+fk_videos_category_id,categories,1,videos,3,True,PASS
+fk_videos_channel_id,channels,2,videos,3,True,PASS
+fk_channel_snapshots_channel_id,channels,2,channel_snapshots,4,True,PASS
+fk_trending_snapshots_video_id,videos,3,trending_snapshots,5,True,PASS
+fk_trending_snapshots_observed_channel_id,channels,2,trending_snapshots,5,True,PASS
+fk_control_snapshots_video_id,videos,3,control_snapshots,6,True,PASS
+fk_control_snapshots_observed_channel_id,channels,2,control_snapshots,6,True,PASS
+fk_comments_video_id,videos,3,comments,7,True,PASS
+fk_comment_states_video_id,videos,3,comment_states,8,True,PASS
+fk_control_matches_listed_video_id,videos,3,control_matches,9,True,PASS
+fk_control_matches_control_video_id,videos,3,control_matches,9,True,PASS
+fk_control_matches_listed_channel_id,channels,2,control_matches,9,True,PASS
+fk_control_matches_control_channel_id,channels,2,control_matches,9,True,PASS
+fk_control_matches_listed_category_id,categories,1,control_matches,9,True,PASS

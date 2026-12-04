@@ -1,0 +1,9 @@
+source,comment_length,scored_comments,share_of_group_pct,avg_sentiment
+trending,1. under 20,76334,22.6,0.112
+control,1. under 20,60453,22.4,0.145
+trending,2. 20-99,187831,55.5,0.146
+control,2. 20-99,153277,56.8,0.146
+trending,3. 100-299,61753,18.3,0.234
+control,3. 100-299,47393,17.6,0.181
+trending,4. 300 or more,12340,3.6,0.313
+control,4. 300 or more,8711,3.2,0.197

@@ -1,0 +1,12 @@
+Parameter,Setting,Unit
+effective_cache_size,524288,8kB
+enable_bitmapscan,on,
+enable_indexonlyscan,on,
+enable_indexscan,on,
+enable_seqscan,on,
+jit,on,
+max_parallel_workers_per_gather,2,
+random_page_cost,4,
+seq_page_cost,1,
+shared_buffers,16384,8kB
+work_mem,4096,kB

@@ -1,0 +1,10 @@
+Target Table,Expected Records,Committed Records,Expected NULL Values,Committed NULL Values,Record Count Match,NULL Count Match,Status
+categories,32,32,0,0,True,True,PASS
+channels,11071,11071,4051,4051,True,True,PASS
+videos,22829,22829,6102,6102,True,True,PASS
+channel_snapshots,11144,11144,0,0,True,True,PASS
+trending_snapshots,63187,63187,69690,69690,True,True,PASS
+control_snapshots,3182,3182,2316,2316,True,True,PASS
+comments,4772618,4772618,6981536,6981536,True,True,PASS
+comment_states,35538,35538,95,95,True,True,PASS
+control_matches,12636,12636,12636,12636,True,True,PASS

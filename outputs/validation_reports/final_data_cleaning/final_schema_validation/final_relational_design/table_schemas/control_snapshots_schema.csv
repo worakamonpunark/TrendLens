@@ -1,0 +1,15 @@
+Load Order,Table,Column Position,Column,PostgreSQL Type,Nullable,Key Role,Primary Key,Primary Key Position,Foreign Key,Referenced Table,Referenced Column,Foreign Key Reference,Revision ID,Revision Status,Revision Notes
+6,control_snapshots,1,video_id,TEXT,NO,"PK, FK",True,1,True,videos,video_id,videos(video_id),,UNCHANGED,
+6,control_snapshots,2,extraction_date,DATE,NO,PK,True,2,False,,,,,UNCHANGED,
+6,control_snapshots,3,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,4,observed_channel_id,TEXT,NO,FK,False,,True,channels,channel_id,channels(channel_id),,UNCHANGED,
+6,control_snapshots,5,observed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,6,view_count,BIGINT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,7,like_count,BIGINT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,8,comment_count,BIGINT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,9,age_days,DOUBLE PRECISION,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,10,views_per_day,DOUBLE PRECISION,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,11,engagement_rate,DOUBLE PRECISION,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,12,like_ratio,DOUBLE PRECISION,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,13,daily_view_gain,BIGINT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+6,control_snapshots,14,observed_category_id,INTEGER,NO,FK,False,,True,categories,category_id,categories(category_id),SR-03,NEW FIELD AND FOREIGN KEY,Preserves the category observed during control data collection.

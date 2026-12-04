@@ -1,0 +1,11 @@
+Test ID,Cell,Test Category,Test Objective,Execution Policy,Test Status
+RIT-01,277,Constraint Inventory,Verify final constraint definitions,READ ONLY,PASS
+RIT-02,278,SR-01,Accept repeated comment IDs across sources,ROLLBACK,PASS
+RIT-03,278,SR-01,Accept repeated comment IDs across dates,ROLLBACK,PASS
+RIT-04,278,SR-01,Reject duplicate composite primary keys,ROLLBACK,PASS
+RIT-05,279,SR-03,Verify trending historical category constraints,ROLLBACK,PASS
+RIT-06,279,SR-03,Verify control historical category constraints,ROLLBACK,PASS
+RIT-07,280,SR-02,Accept approved temporal exception patterns,ROLLBACK,PASS
+RIT-08,280,SR-02,Detect temporal exceptions using diagnostic SQL,ROLLBACK,PASS
+RIT-09,281,Index Coverage,Verify revised indexes and foreign key coverage,READ ONLY,PASS
+RIT-10,282,Final Verification,Verify zero remaining synthetic records,READ ONLY,PASS

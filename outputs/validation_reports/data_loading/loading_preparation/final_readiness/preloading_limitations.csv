@@ -1,0 +1,8 @@
+Area,Limitation,Follow-up
+COPY Compatibility,Sample-based testing rather than full-file COPY.,Full loading transaction
+Foreign Key Enforcement,Temporary COPY test tables do not inherit foreign keys.,Full loading transaction
+Constraint and Index Definitions,Counts and enforcement verified; exact definitions not independently reconciled again.,Retain previous schema validation evidence
+Storage Requirements,Available storage inspected; actual WAL and index storage requirements not measured.,Monitor full loading execution
+Temporal Exceptions,160 previously documented temporal exceptions retained.,Post-loading diagnostic validation
+Control Channel Timestamp,Original timestamp timezone remains unconfirmed.,Retain documented source semantics limitation
+Query Performance,Actual query and index performance not yet measured.,Step 9.6

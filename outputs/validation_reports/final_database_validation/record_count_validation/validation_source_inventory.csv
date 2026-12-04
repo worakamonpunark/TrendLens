@@ -1,0 +1,10 @@
+Target Table,Source File,File Exists,Expected Records,Expected File Size,Actual File Size,File Size Match,Status
+categories,categories.csv,True,32,526,526,True,PASS
+channels,channels.csv,True,11071,1546646,1546646,True,PASS
+videos,videos.csv,True,22829,31007892,31007892,True,PASS
+channel_snapshots,channel_snapshots.csv,True,11144,800434,800434,True,PASS
+trending_snapshots,trending_snapshots.csv,True,63187,11002251,11002251,True,PASS
+control_snapshots,control_snapshots.csv,True,3182,510725,510725,True,PASS
+comments,comments.csv,True,4772618,910174469,910174469,True,PASS
+comment_states,comment_states.csv,True,35538,2017225,2017225,True,PASS
+control_matches,control_matches.csv,True,12636,3283574,3283574,True,PASS

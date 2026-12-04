@@ -1,0 +1,10 @@
+Dependency ID,Affected Deliverable,Required Update,Implementation Status
+DEP-01,Relational Database Schema,Update comments primary key and observational grain.,PENDING
+DEP-02,Entity Relationship Diagram,Update comments composite primary key notation.,PENDING
+DEP-03,SQL Deployment Scripts,Update primary key and temporal constraint definitions.,PENDING
+DEP-04,Existing PostgreSQL Database,Apply approved schema revisions transactionally.,PENDING
+DEP-05,Primary Key Validation,Validate uniqueness using the revised composite key.,PENDING
+DEP-06,Temporal Validation,Retain temporal anomaly diagnostics.,PENDING
+DEP-07,Index Inventory,Review index coverage after primary key revision.,PENDING
+DEP-08,Database Documentation,Document revised schema and migration decisions.,PENDING
+DEP-09,Downstream Analytics,Distinguish comment observations from unique comments.,PENDING

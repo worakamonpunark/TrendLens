@@ -1,0 +1,10 @@
+Target Table,File Name,Expected Records,File Available,File Size Match,SHA-256 Match,Header Match,Column Count Match,CSV Configuration Match,Verification Status
+categories,categories.csv,32,True,True,True,True,True,True,PASS
+channels,channels.csv,11071,True,True,True,True,True,True,PASS
+videos,videos.csv,22829,True,True,True,True,True,True,PASS
+channel_snapshots,channel_snapshots.csv,11144,True,True,True,True,True,True,PASS
+trending_snapshots,trending_snapshots.csv,63187,True,True,True,True,True,True,PASS
+control_snapshots,control_snapshots.csv,3182,True,True,True,True,True,True,PASS
+comments,comments.csv,4772618,True,True,True,True,True,True,PASS
+comment_states,comment_states.csv,35538,True,True,True,True,True,True,PASS
+control_matches,control_matches.csv,12636,True,True,True,True,True,True,PASS

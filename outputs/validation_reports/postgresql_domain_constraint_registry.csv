@@ -1,0 +1,37 @@
+Table,Constraint Name,Rule Name,Check Expression
+categories,ck_categories_category_id_positive,category_id_positive,category_id > 0
+categories,ck_categories_category_name_nonblank,category_name_nonblank,category_name ~ '[^[:space:]]'
+videos,ck_videos_duration_sec_nonnegative,duration_sec_nonnegative,duration_sec >= 0
+channel_snapshots,ck_channel_snapshots_source_valid,source_valid,"source IN ('trending', 'control')"
+channel_snapshots,ck_channel_snapshots_subscriber_count_nonnegative,subscriber_count_nonnegative,subscriber_count >= 0
+channel_snapshots,ck_channel_snapshots_channel_view_count_nonnegative,channel_view_count_nonnegative,channel_view_count >= 0
+channel_snapshots,ck_channel_snapshots_channel_video_count_nonnegative,channel_video_count_nonnegative,channel_video_count >= 0
+trending_snapshots,ck_trending_snapshots_region_nonblank,region_nonblank,region ~ '[^[:space:]]'
+trending_snapshots,ck_trending_snapshots_rank_positive,rank_positive,rank >= 1
+comments,ck_comments_source_valid,source_valid,"source IN ('trending', 'control')"
+comments,ck_comments_comment_rank_positive,comment_rank_positive,comment_rank >= 1
+comments,ck_comments_like_count_nonnegative,like_count_nonnegative,like_count >= 0
+comments,ck_comments_reply_count_nonnegative,reply_count_nonnegative,reply_count >= 0
+comments,ck_comments_sentiment_compound_range,sentiment_compound_range,sentiment_compound BETWEEN -1 AND 1
+comment_states,ck_comment_states_last_comment_count_nonnegative,last_comment_count_nonnegative,last_comment_count >= 0
+comment_states,ck_comment_states_status_nonblank,status_nonblank,status ~ '[^[:space:]]'
+control_matches,ck_control_matches_listed_subscriber_count_positive,listed_subscriber_count_positive,listed_subscriber_count > 0
+control_matches,ck_control_matches_control_subscriber_count_positive,control_subscriber_count_positive,control_subscriber_count > 0
+control_matches,ck_control_matches_publication_gap_days_nonnegative,publication_gap_days_nonnegative,publication_gap_days >= 0 AND publication_gap_days < 'Infinity'::double precision
+control_matches,ck_control_matches_subscriber_ratio_range,subscriber_ratio_range,subscriber_ratio BETWEEN 0.5 AND 2
+control_matches,ck_control_matches_window_days_valid,window_days_valid,"window_days IN (3, 7)"
+control_matches,ck_control_matches_candidate_pool_size_positive,candidate_pool_size_positive,candidate_pool_size >= 1
+trending_snapshots,ck_trending_snapshots_view_count_nonnegative,view_count_nonnegative,view_count >= 0
+trending_snapshots,ck_trending_snapshots_like_count_nonnegative,like_count_nonnegative,like_count >= 0
+trending_snapshots,ck_trending_snapshots_comment_count_nonnegative,comment_count_nonnegative,comment_count >= 0
+trending_snapshots,ck_trending_snapshots_age_days_nonnegative,age_days_nonnegative,age_days >= 0 AND age_days < 'Infinity'::double precision
+trending_snapshots,ck_trending_snapshots_views_per_day_nonnegative,views_per_day_nonnegative,views_per_day >= 0 AND views_per_day < 'Infinity'::double precision
+trending_snapshots,ck_trending_snapshots_engagement_rate_nonnegative,engagement_rate_nonnegative,engagement_rate >= 0 AND engagement_rate < 'Infinity'::double precision
+trending_snapshots,ck_trending_snapshots_like_ratio_nonnegative,like_ratio_nonnegative,like_ratio >= 0 AND like_ratio < 'Infinity'::double precision
+control_snapshots,ck_control_snapshots_view_count_nonnegative,view_count_nonnegative,view_count >= 0
+control_snapshots,ck_control_snapshots_like_count_nonnegative,like_count_nonnegative,like_count >= 0
+control_snapshots,ck_control_snapshots_comment_count_nonnegative,comment_count_nonnegative,comment_count >= 0
+control_snapshots,ck_control_snapshots_age_days_nonnegative,age_days_nonnegative,age_days >= 0 AND age_days < 'Infinity'::double precision
+control_snapshots,ck_control_snapshots_views_per_day_nonnegative,views_per_day_nonnegative,views_per_day >= 0 AND views_per_day < 'Infinity'::double precision
+control_snapshots,ck_control_snapshots_engagement_rate_nonnegative,engagement_rate_nonnegative,engagement_rate >= 0 AND engagement_rate < 'Infinity'::double precision
+control_snapshots,ck_control_snapshots_like_ratio_nonnegative,like_ratio_nonnegative,like_ratio >= 0 AND like_ratio < 'Infinity'::double precision

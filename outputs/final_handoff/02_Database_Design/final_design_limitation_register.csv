@@ -1,0 +1,10 @@
+Exception ID,Affected Table,Issue,Affected Records,Severity,Treatment,Status,Follow-up
+EX-01,trending_snapshots,Publication after batch extraction timestamp,1,WARNING,Preserve original timestamps,DOCUMENTED,Temporal diagnostic validation
+EX-02,comments,Publication date after extraction date,159,WARNING,Preserve original dates and timestamps,PENDING SOURCE CONFIRMATION,Review strict temporal CHECK constraint
+EX-03,comments,Missing sentiment scores,1776658,LIMITATION,Preserve NULL values,DOCUMENTED,Report sentiment coverage by source
+EX-04,control_snapshots,Irregular observation intervals,,LIMITATION,Preserve original observation dates,DOCUMENTED,Use actual elapsed time for growth analysis
+EX-05,trending_snapshots,Global video metrics repeated across regions,,LIMITATION,Preserve regional observations,DOCUMENTED,Avoid summing global metrics across regions
+EX-06,control_matches,Historical matching eligibility not independently reconstructed,,LIMITATION,Preserve historical matching metadata,DOCUMENTED,Interpret matching results within source limitations
+EX-07,control_matches,Control channel timestamp timezone unspecified,,LIMITATION,Preserve timezone-naive timestamps,PENDING SOURCE CONFIRMATION,Confirm source timestamp semantics
+EX-08,comments,November 23 backfill collected on November 25,249509,LIMITATION,Preserve actual extraction dates,DOCUMENTED,Distinguish collection date from intended coverage date
+EX-09,trending_snapshots,Regional coverage expanded during collection,,LIMITATION,Preserve observed region-date combinations,DOCUMENTED,Account for changing regional coverage

@@ -1,0 +1,7 @@
+Validation Area,Expected Checks,Actual Checks,Passed Checks,Failed Checks,Status
+Constraint Count Validation,5,5,5,0,PASS
+Constraint Status Validation,144,144,144,0,PASS
+Primary Key Definition Verification,9,9,9,0,PASS
+Foreign Key Definition Verification,14,14,14,0,PASS
+CHECK Definition Verification,46,46,46,0,PASS
+Column Nullability Verification,99,99,99,0,PASS

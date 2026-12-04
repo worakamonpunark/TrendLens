@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Video performance{% endblock %}
+{% from "sentiment/_macros.html" import scope %}
+{% block content %}
+{{ scope(scope_text) }}
+<iframe id="perf-frame" class="embed-frame" src="{{ src }}" title="Video performance" scrolling="no"></iframe>
+<script>
+(function(){
+  var f=document.getElementById('perf-frame');
+  function fit(){try{var d=f.contentDocument;var m=d.querySelector('main');if(m){f.style.height=(m.scrollHeight+30)+'px';}}catch(e){}}
+  f.addEventListener('load',function(){fit();setInterval(fit,500);});
+})();
+</script>
+{% endblock %}

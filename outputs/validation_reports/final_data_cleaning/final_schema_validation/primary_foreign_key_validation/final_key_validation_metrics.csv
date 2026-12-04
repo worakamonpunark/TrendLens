@@ -1,0 +1,20 @@
+Metric,Value
+Target Tables,9
+Primary Key Constraints,9
+Foreign Key Constraints,16
+Single-column Primary Keys,3
+Composite Primary Keys,6
+Records Validated,4932237
+Distinct Primary Keys,4932237
+NULL Primary Key Records,0
+Blank Primary Key Records,0
+Duplicate Excess Records,0
+Expected Foreign Key References,5127245
+Validated Foreign Key References,5127245
+Matched Foreign Key References,5127245
+NULL Foreign Key References,0
+Blank Foreign Key References,0
+Orphan Foreign Key References,0
+Required Foreign Key NULL Violations,0
+Passed Primary Key Constraints,9
+Passed Foreign Key Constraints,16

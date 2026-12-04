@@ -1,0 +1,10 @@
+Load Order,Target Table,Expected Records,Committed Records,Status
+1,categories,32,32,PASS
+2,channels,11071,11071,PASS
+3,videos,22829,22829,PASS
+4,channel_snapshots,11144,11144,PASS
+5,trending_snapshots,63187,63187,PASS
+6,control_snapshots,3182,3182,PASS
+7,comments,4772618,4772618,PASS
+8,comment_states,35538,35538,PASS
+9,control_matches,12636,12636,PASS

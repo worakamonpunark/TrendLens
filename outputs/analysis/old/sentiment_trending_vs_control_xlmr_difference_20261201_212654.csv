@@ -1,0 +1,7 @@
+metric,trending_minus_control,ci_low,ci_high,clear_difference
+xlmr_mean,0.051,0.019,0.081,True
+xlmr_positive,0.033,0.007,0.058,True
+xlmr_negative,-0.046,-0.068,-0.023,True
+vader_mean,0.004,-0.018,0.026,False
+vader_positive,0.019,-0.003,0.04,False
+vader_negative,-0.008,-0.024,0.008,False

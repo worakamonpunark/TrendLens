@@ -1,0 +1,10 @@
+Target Table,Estimated Live Tuples,Estimated Dead Tuples,Last Analyze,Last Autoanalyze
+categories,32,38,,
+channel_snapshots,11144,30,,2026-11-29 10:42:30.814753-05:00
+channels,11071,34,,2026-11-29 10:43:26.476479-05:00
+comment_states,35538,16,,2026-11-29 10:43:25.525560-05:00
+comments,4771972,150,,2026-11-29 10:46:23.468751-05:00
+control_matches,12636,16,,2026-11-29 10:43:28.107056-05:00
+control_snapshots,3182,0,,2026-11-29 10:43:53.211024-05:00
+trending_snapshots,63187,23,,2026-11-29 10:43:46.606681-05:00
+videos,22829,34,,2026-11-29 10:43:40.898327-05:00

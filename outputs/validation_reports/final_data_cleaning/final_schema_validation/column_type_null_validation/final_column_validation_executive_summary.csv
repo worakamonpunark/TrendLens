@@ -1,0 +1,31 @@
+Metric,Value
+Target Tables,9.0
+Structured Tables,8.0
+Chunk-processed Tables,1.0
+Total Records,4932237.0
+Total Fields,101.0
+PostgreSQL Data Types,8.0
+Data Cells Validated,68915909.0
+Required Fields,77.0
+Nullable Fields,24.0
+SQL NULL Values,7076426.0
+Non-NULL Values,61839483.0
+Overall NULL Rate (%),10.2682
+Valid Type Values,61839483.0
+Invalid Type Values,0.0
+Valid Type Rate (%),100.0
+Required NULL Violations,0.0
+Fields Without NULL,78.0
+Partially NULL Fields,22.0
+Fully NULL Fields,1.0
+Passed Table Validations,9.0
+Passed Field Validations,101.0
+Passed Type Validations,8.0
+Table-field Reconciliation Checks,81.0
+Type-field Reconciliation Checks,8.0
+Documented Findings,18.0
+INFO Findings,10.0
+WARNING Findings,2.0
+LIMITATION Findings,6.0
+Core Reports Exported,52.0
+Core Reports Verified,52.0

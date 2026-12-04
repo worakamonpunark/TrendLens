@@ -1,0 +1,4 @@
+Revision ID,Affected Table,Current Design,Target Design,Prerequisite Verified,Migration Status
+SR-01,comments,PRIMARY KEY (comment_id),"PRIMARY KEY (comment_id, source, extraction_date)",True,PENDING
+SR-02,comments,Strict publication date CHECK,Subject to temporal policy approval,True,PENDING POLICY APPROVAL
+SR-03,"trending_snapshots, control_snapshots",No observed_category_id,INTEGER NOT NULL with category foreign key,True,PENDING

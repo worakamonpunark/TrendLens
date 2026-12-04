@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+STV-01,Synthetic validation tests passed,PASS
+STV-02,All structured tables loaded,PASS
+STV-03,All record structure validations passed,PASS
+STV-04,No malformed CSV records,PASS
+STV-05,Record structure error report is empty,PASS
+STV-06,Total record count matches,PASS
+STV-07,Total field count matches,PASS
+STV-08,All expected schema fields validated,PASS
+STV-09,No duplicate field validation results,PASS
+STV-10,Total data cell count matches,PASS
+STV-11,Total NULL count matches,PASS
+STV-12,NULL and non-NULL counts reconcile,PASS
+STV-13,Valid and invalid type counts reconcile,PASS
+STV-14,No invalid data type values,PASS
+STV-15,No required NULL violations,PASS
+STV-16,All field-level type validations passed,PASS
+STV-17,All field-level NULL validations passed,PASS
+STV-18,All overall field validations passed,PASS
+STV-19,Field-level error report is empty,PASS
+STV-20,All table-level validations passed,PASS

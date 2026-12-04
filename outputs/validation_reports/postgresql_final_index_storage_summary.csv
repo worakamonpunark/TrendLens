@@ -1,0 +1,10 @@
+Table,Total Indexes,Primary Key Indexes,Total Index Size (Bytes),Additional Indexes,Total Index Size (KB)
+categories,1,1,16384,0,16.0
+channels,1,1,16384,0,16.0
+videos,3,1,32768,2,32.0
+channel_snapshots,2,1,24576,1,24.0
+trending_snapshots,4,1,40960,3,40.0
+control_snapshots,3,1,32768,2,32.0
+comments,3,1,32768,2,32.0
+comment_states,2,1,24576,1,24.0
+control_matches,6,1,57344,5,56.0

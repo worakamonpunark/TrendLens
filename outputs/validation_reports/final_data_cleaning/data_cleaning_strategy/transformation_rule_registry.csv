@@ -1,0 +1,13 @@
+Rule ID,Transformation Scope,Transformation Rule,Preservation Policy
+TR-01,TEXT,Preserve original string content.,Do not globally strip or replace literal text.
+TR-02,INTEGER,Convert valid integer values to nullable Int32.,Validate integer range before conversion.
+TR-03,BIGINT,Convert valid integer values to nullable Int64.,Preserve exact integer values.
+TR-04,DOUBLE PRECISION,Convert valid numeric values to Float64.,Reject invalid or non-finite numeric values.
+TR-05,BOOLEAN,Convert recognized boolean representations.,Preserve unknown values as NULL when allowed.
+TR-06,DATE,Convert valid source values to calendar dates.,Do not infer dates from source filenames.
+TR-07,TIMESTAMP WITH TIME ZONE,Normalize timestamps to UTC using confirmed source timezone conventions.,Preserve the original instant in time.
+TR-08,TIMESTAMP WITHOUT TIME ZONE,Preserve timezone-naive timestamp values.,Do not assign an unconfirmed timezone.
+TR-09,GENERATED SOURCE,Generate trending or control source labels.,Use deterministic source dataset mappings.
+TR-10,COLUMN MAPPING,Apply existing source-to-target mappings.,Preserve original source fields in raw files.
+TR-11,CSV NULL REPRESENTATION,Export SQL NULL using the agreed NULL marker.,Check for collisions with literal source values.
+TR-12,COMMENT PROCESSING,Process large comment datasets in chunks.,Preserve every valid comment observation.

@@ -1,0 +1,10 @@
+Table,Records,Columns,Primary Key,Description,Data Grain,Recommended Analytical Use
+categories,32,2,category_id,YouTube category reference information.,One record per category.,Category classification and grouping.
+channels,11071,6,channel_id,Canonical channel metadata.,One record per unique channel.,Channel identification and characteristics.
+videos,22829,15,video_id,Canonical video metadata across both sources.,One record per unique video.,Video identification and content characteristics.
+channel_snapshots,11144,7,"channel_id, extraction_date, source",Observed channel-level statistics.,"One record per channel, extraction date and source.",Channel size and subscriber analysis.
+trending_snapshots,63187,18,"video_id, extraction_date, region",Regional trending video observations.,"One record per video, extraction date and region.","Trending rank, engagement and regional analysis."
+control_snapshots,3182,14,"video_id, extraction_date",Observed control video statistics.,One record per video and extraction date.,Control video performance analysis.
+comments,4772618,14,"comment_id, source, extraction_date",Comment observations from trending and control sources.,"One record per comment, source and extraction date.","Comment engagement, language and sentiment analysis."
+comment_states,35538,5,"video_id, extraction_date",Trending comment collection status.,One record per video and extraction date.,Comment collection coverage and availability.
+control_matches,12636,20,"listed_video_id, control_video_id",Matching relationships between listed and control videos.,One record per listed video and control video pair.,Matched trending-control comparisons.

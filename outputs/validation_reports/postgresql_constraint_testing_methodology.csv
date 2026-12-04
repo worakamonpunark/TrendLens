@@ -1,0 +1,12 @@
+Topic,Description
+Testing Environment,PostgreSQL project database and production schema before actual data loading.
+Synthetic Test Data,13 valid synthetic records covering all nine relational tables.
+Test Isolation,Individual test cases isolated using transaction savepoints.
+Error Verification,"Expected outcomes, SQLSTATE codes, constraint names and column names verified where applicable."
+Transaction Rollback,All synthetic records and temporary modifications removed through rollback.
+Constraint Coverage,All 144 implemented database constraints covered by individual enforcement tests.
+Nullable Fields,All 24 nullable fields tested under valid record conditions. Some baseline values were already NULL.
+Trending Timestamp Warning,Strict publication-before-extraction enforcement intentionally omitted for trending snapshots due to batch-level timestamp uncertainty.
+Business Rule Limitations,Cross-record business rules and derived metric consistency require additional ETL and post-loading validation.
+Testing Scope Limitations,"Representative positive, negative and boundary scenarios were tested. The tests are not exhaustive across all possible data combinations."
+Actual Data Loading,Historical and incremental data loading will be verified separately.

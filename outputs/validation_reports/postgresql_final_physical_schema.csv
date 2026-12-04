@@ -1,0 +1,100 @@
+Table,Column,Column Position,PostgreSQL Type,Nullable
+categories,category_id,1,integer,NO
+categories,category_name,2,text,NO
+channel_snapshots,channel_id,1,text,NO
+channel_snapshots,extraction_date,2,date,NO
+channel_snapshots,source,3,text,NO
+channel_snapshots,subscriber_count,4,bigint,YES
+channel_snapshots,channel_view_count,5,bigint,NO
+channel_snapshots,channel_video_count,6,bigint,NO
+channel_snapshots,subscribers_hidden,7,boolean,NO
+channels,channel_id,1,text,NO
+channels,channel_url,2,text,NO
+channels,channel_title,3,text,NO
+channels,custom_url,4,text,YES
+channels,channel_created_at_utc,5,timestamp with time zone,NO
+channels,country,6,text,YES
+comment_states,video_id,1,text,NO
+comment_states,extraction_date,2,date,NO
+comment_states,last_pull_utc,3,timestamp with time zone,NO
+comment_states,last_comment_count,4,bigint,YES
+comment_states,status,5,text,NO
+comments,comment_id,1,text,NO
+comments,video_id,2,text,NO
+comments,extraction_date,3,date,NO
+comments,region,4,text,YES
+comments,source,5,text,NO
+comments,comment_rank,6,integer,NO
+comments,text,7,text,NO
+comments,like_count,8,bigint,NO
+comments,reply_count,9,bigint,NO
+comments,published_at_utc,10,timestamp with time zone,NO
+comments,comment_language,11,text,YES
+comments,is_english,12,boolean,YES
+comments,sentiment_compound,13,double precision,YES
+comments,sentiment_label,14,text,YES
+control_matches,listed_video_id,1,text,NO
+control_matches,control_video_id,2,text,NO
+control_matches,matched_date,3,date,NO
+control_matches,matched_at_utc,4,timestamp with time zone,NO
+control_matches,source_data_date,5,date,NO
+control_matches,source_channel_data_date,6,date,NO
+control_matches,listed_category_id,7,integer,NO
+control_matches,listed_published_at_utc,8,timestamp with time zone,NO
+control_matches,listed_channel_id,9,text,NO
+control_matches,listed_subscriber_count,10,bigint,NO
+control_matches,control_published_at_utc,11,timestamp with time zone,NO
+control_matches,control_channel_id,12,text,NO
+control_matches,control_subscriber_count,13,bigint,NO
+control_matches,control_channel_data_ts,14,timestamp without time zone,NO
+control_matches,publication_gap_days,15,double precision,NO
+control_matches,subscriber_ratio,16,double precision,NO
+control_matches,window_days,17,integer,NO
+control_matches,search_region,18,text,YES
+control_matches,search_order,19,text,NO
+control_matches,candidate_pool_size,20,integer,NO
+control_snapshots,video_id,1,text,NO
+control_snapshots,extraction_date,2,date,NO
+control_snapshots,extraction_ts_utc,3,timestamp with time zone,NO
+control_snapshots,observed_channel_id,4,text,NO
+control_snapshots,observed_published_at_utc,5,timestamp with time zone,NO
+control_snapshots,view_count,6,bigint,NO
+control_snapshots,like_count,7,bigint,YES
+control_snapshots,comment_count,8,bigint,YES
+control_snapshots,age_days,9,double precision,NO
+control_snapshots,views_per_day,10,double precision,NO
+control_snapshots,engagement_rate,11,double precision,YES
+control_snapshots,like_ratio,12,double precision,YES
+control_snapshots,daily_view_gain,13,bigint,YES
+trending_snapshots,video_id,1,text,NO
+trending_snapshots,extraction_date,2,date,NO
+trending_snapshots,region,3,text,NO
+trending_snapshots,extraction_ts_utc,4,timestamp with time zone,NO
+trending_snapshots,observed_channel_id,5,text,NO
+trending_snapshots,observed_published_at_utc,6,timestamp with time zone,NO
+trending_snapshots,rank,7,integer,NO
+trending_snapshots,view_count,8,bigint,NO
+trending_snapshots,like_count,9,bigint,YES
+trending_snapshots,comment_count,10,bigint,YES
+trending_snapshots,age_days,11,double precision,NO
+trending_snapshots,views_per_day,12,double precision,NO
+trending_snapshots,engagement_rate,13,double precision,YES
+trending_snapshots,like_ratio,14,double precision,YES
+trending_snapshots,daily_view_gain,15,bigint,YES
+trending_snapshots,rank_change,16,integer,YES
+trending_snapshots,is_new_entrant,17,boolean,YES
+videos,video_id,1,text,NO
+videos,title,2,text,NO
+videos,description,3,text,YES
+videos,tags,4,text,YES
+videos,video_url,5,text,NO
+videos,channel_id,6,text,NO
+videos,category_id,7,integer,NO
+videos,published_at_utc,8,timestamp with time zone,NO
+videos,language,9,text,NO
+videos,duration_sec,10,integer,NO
+videos,definition,11,text,NO
+videos,has_caption,12,boolean,NO
+videos,live_broadcast,13,text,NO
+videos,made_for_kids,14,boolean,NO
+videos,paid_placement,15,boolean,NO

@@ -1,0 +1,4 @@
+Target Table,Expected Records,Actual Records,Expected Columns,Actual Columns,Column Match,Record Count Match,Missing Primary Keys,Duplicate Primary Keys,Missing Required Values,Validation Status
+categories,32,32,2,2,True,True,0,0,0,PASS
+comment_states,35538,35538,5,5,True,True,0,0,0,PASS
+control_matches,12636,12636,20,20,True,True,0,0,0,PASS

@@ -1,0 +1,13 @@
+Verification,Expected,Actual,Status
+Physical Tables,9,9,PASS
+Physical Columns,101,101,PASS
+Primary Keys,9,9,PASS
+Foreign Keys,16,16,PASS
+NOT NULL Constraints,77,77,PASS
+CHECK Constraints,45,45,PASS
+Total Constraints,147,147,PASS
+Validated and Enforced Constraints,147,147,PASS
+Physical Indexes,27,27,PASS
+Primary Indexes,9,9,PASS
+Secondary Indexes,18,18,PASS
+"Valid, Ready and Live Indexes",27,27,PASS

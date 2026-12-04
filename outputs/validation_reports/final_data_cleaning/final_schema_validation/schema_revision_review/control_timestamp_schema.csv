@@ -1,0 +1,2 @@
+Table,Column,Column Position,PostgreSQL Type,Nullable
+control_matches,control_channel_data_ts,14,TIMESTAMP WITHOUT TIME ZONE,NO

@@ -1,0 +1,15 @@
+Query ID,Query Name,Query Type,Executions,Minimum Execution Time (ms),Median Execution Time (ms),Maximum Execution Time (ms),Average Planning Time (ms),Index Used in Any Run,Returned Rows,Total Shared Hit Blocks,Total Shared Read Blocks,Total Temp Written Blocks,Status
+Q01,Video Primary Key Lookup,Point Lookup,3,0.023,0.03,0.809,1.2996666666666667,True,1.0,6,3,0,PASS
+Q02,Channel Primary Key Lookup,Point Lookup,3,0.031,0.035,0.068,0.636,True,1.0,9,0,0,PASS
+Q03,Trending Video History,Filtered Retrieval,3,0.051,0.054,1.043,0.9423333333333334,True,117.0,20,4,0,PASS
+Q04,Daily Regional Trending List,Filtered Retrieval,3,0.199,0.226,0.593,0.09166666666666667,True,192.0,564,0,0,PASS
+Q05,Trending Video Metadata Join,Multi-table JOIN,3,1.046,1.062,37.756,1.0713333333333332,True,192.0,2046,285,0,PASS
+Q06,Video Comment Retrieval,Filtered Retrieval,3,3.36,4.464,7.588,1.1636666666666666,True,11259.0,826,380,0,PASS
+Q07,Video Sentiment Aggregation,Filtered Aggregation,3,2.538,2.811,2.85,0.2846666666666667,True,1.0,1203,0,0,PASS
+Q08,Source-level Sentiment Aggregation,Full-table Aggregation,3,600.186,608.322,642.419,0.08266666666666667,False,2.0,8955,366288,0,PASS
+Q09,Control Match Retrieval,Filtered Retrieval,3,0.018,0.029,0.071,1.0176666666666667,True,5.0,7,2,0,PASS
+Q10,Matched Control Metadata Join,Multi-table JOIN,3,0.04,0.05,0.914,0.7296666666666667,True,5.0,48,6,0,PASS
+Q11,Regional Daily Trending Aggregation,Grouped Aggregation,3,15.081,15.329,16.793,0.36433333333333334,False,320.0,4431,0,0,PASS
+Q12,Trending Category Aggregation,JOIN and Aggregation,3,127.046,129.526,132.321,0.13933333333333334,False,14.0,4437,0,0,PASS
+Q13,Channel Snapshot History,Filtered Retrieval,3,0.018,0.021,1.695,0.7613333333333333,True,1.0,6,3,0,PASS
+Q14,Trending and Control Population Summary,Multi-table Aggregation,3,7.094,8.312,57.731,1.2020000000000002,True,2.0,894,435,0,PASS

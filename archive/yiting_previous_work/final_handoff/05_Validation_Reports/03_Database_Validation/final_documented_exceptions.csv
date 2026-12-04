@@ -1,0 +1,3 @@
+Exception ID,Affected Table,Description,Expected Records,Actual Records,Treatment,Root Cause,Severity,Status
+TEMP-VID-01,trending_snapshots,Observed publication timestamp is later than the recorded extraction timestamp.,1,1,Preserve original timestamps and retain the temporal diagnostic.,Possible batch timestamp semantics; not independently confirmed.,WARNING,EXPECTED WARNING
+TEMP-COM-01,comments,Comment publication date in Eastern Time is later than the recorded extraction date.,159,159,Preserve original timestamps and retain the temporal diagnostic.,Possible cross-midnight collection with batch-level extraction dates; not independently confirmed.,WARNING,EXPECTED WARNING

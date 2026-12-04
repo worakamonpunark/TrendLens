@@ -1,0 +1,9 @@
+Limitation ID,Area,Description
+PERF-L01,Cache Conditions,Measurements reflect existing PostgreSQL and operating system cache conditions. Caches were not cleared.
+PERF-L02,Benchmark Scope,Fourteen representative query patterns were selected for evaluation. Results do not represent every possible analytical workload.
+PERF-L03,Index Usage,An index not observed in the benchmark plans is not necessarily redundant or unnecessary.
+PERF-L04,Optimizer Statistics,Existing optimizer statistics were preserved. ANALYZE and VACUUM were not manually executed.
+PERF-L05,Sequential Scans,Sequential scans may be optimal for small tables and full-population aggregations.
+PERF-L06,Performance Baseline,No unindexed baseline was executed. Index-related speedup is not quantified.
+PERF-L07,Execution Environment,"Results represent the current local PostgreSQL environment, not production concurrency or distributed workloads."
+PERF-L08,Performance Thresholds,"No externally specified response-time SLA was provided. PASS indicates successful benchmark execution, not SLA compliance."

@@ -1,0 +1,10 @@
+Target Table,Source File,Expected Columns,Actual Columns,Duplicate Columns,Duplicate Column Names,Header Available
+categories,categories.csv,2,2,0,,True
+channels,channels.csv,6,6,0,,True
+videos,videos.csv,15,15,0,,True
+channel_snapshots,channel_snapshots.csv,7,7,0,,True
+trending_snapshots,trending_snapshots.csv,18,18,0,,True
+control_snapshots,control_snapshots.csv,14,14,0,,True
+comments,comments.csv,14,14,0,,True
+comment_states,comment_states.csv,5,5,0,,True
+control_matches,control_matches.csv,20,20,0,,True

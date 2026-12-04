@@ -1,0 +1,4 @@
+performance,videos,spearman,ci_low,ci_high,spearman_within_category,clear_relation
+log_views,75,0.452,0.24,0.616,0.39,True
+engagement_rate,75,0.022,-0.215,0.274,0.013,False
+views_per_day,75,0.365,0.16,0.56,0.354,True

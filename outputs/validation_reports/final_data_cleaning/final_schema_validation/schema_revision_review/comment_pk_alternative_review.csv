@@ -1,0 +1,4 @@
+Option,Primary Key,Total Observations,Distinct Keys,Excess Observations,Preserves All Observations,Recommendation
+A,comment_id,4237654,4229220,8434,False,REJECT
+B,"comment_id, source",4237654,4237432,222,False,REJECT
+C,"comment_id, source, extraction_date",4237654,4237654,0,True,RECOMMENDED

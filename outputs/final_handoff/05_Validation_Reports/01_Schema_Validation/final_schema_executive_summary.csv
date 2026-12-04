@@ -1,0 +1,51 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+PostgreSQL Version,18.6
+Schema Validation Milestones,9
+Target Tables,9
+Target Columns,101
+Expected Loaded Records,4932237
+Expected NULL Values,7076426
+Validated Data Size (Bytes),960343742
+Validated Data Size (MiB),915.86
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Total Logical Constraints,147
+Indexes,27
+Validated Primary Key Records,4376893
+Validated Foreign Key References,4550881
+Duplicate Primary Keys,0
+Orphan Foreign Keys,0
+Constraint and Business Rules,55
+Passed Constraint and Business Rules,53
+Approved Diagnostic Warning Rules,2
+Failed Constraint and Business Rules,0
+Mandatory Constraint Violations,0
+Expected Video Temporal Exceptions,1
+Expected Comment Temporal Exceptions,159
+Total Expected Diagnostic Exceptions,160
+Approved Schema Revisions,3
+Implemented Schema Revisions,3
+Verified Schema Revisions,3
+Targeted Enforcement Tests Passed,21
+Temporal Diagnostic Tests Passed,2
+Foreign Keys with Supporting Indexes,16
+Representative Query Patterns Covered,14
+Final Target Files Verified,9
+Loading Dependencies Verified,16
+Final Consolidated Verification Checks,44
+Passed Consolidated Verification Checks,44
+Failed Consolidated Verification Checks,0
+Persistent Database Records,0
+Unresolved Schema Policy Blockers,0
+Temporal Root Causes Confirmed,False
+Control Timestamp Timezone Confirmed,False
+Fresh Database Deployment Tested,False
+Actual Query Performance Tested,False
+Research Data Loaded,False
+Ready for Final Loading Preparation,True
+Ready for Loading Execution,False
+Next Stage,8.7 Final Loading Preparation

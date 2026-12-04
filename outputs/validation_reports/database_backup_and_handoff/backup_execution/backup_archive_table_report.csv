@@ -1,0 +1,10 @@
+Target Table,Expected Records,Table Definition Entries,Table Data Entries,Status
+categories,32,1,1,PASS
+channels,11071,1,1,PASS
+videos,22829,1,1,PASS
+channel_snapshots,11144,1,1,PASS
+trending_snapshots,63187,1,1,PASS
+control_snapshots,3182,1,1,PASS
+comments,4772618,1,1,PASS
+comment_states,35538,1,1,PASS
+control_matches,12636,1,1,PASS

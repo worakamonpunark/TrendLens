@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, ai, tone, bullets, video_card, pills, ticks, scope %}
+{% block title %}Categories{% endblock %}
+{% block content %}
+<h1>Categories: what people talk about and how they feel</h1>
+<p class="lead">Pick a category. The numbers come from XLM-R sentiment on the comments; the summaries, creator ideas and brand notes were written by Gemini from the most-liked comments of the most-viewed videos, so they show the popular opinion in a sample, not every comment.</p>
+{{ scope("Trending videos of the US, Canada, the UK and Australia, in the five biggest categories. Gemini summaries cover the three largest (Gaming, Music, Entertainment); the others show the numbers only.") }}
+
+{% if categories %}
+<div class="chips">
+  {% for c in categories %}
+  <button class="chip {{ 'active' if loop.first else '' }}" data-charts="cat-shares cat-words" data-param="category" data-value="{{ c.name }}" data-panels="cat">{{ c.name }}</button>
+  {% endfor %}
+</div>
+
+<div class="grid g2">
+  <div class="card flush">{{ chart("cat-shares", "category_group_shares", {"category": categories[0].name}) }}</div>
+  <div class="card flush">{{ chart("cat-words", "theme_words", {"category": categories[0].name}) }}</div>
+  </div>
+<div class="card" id="cat-stats-wrap" style="margin-top:18px">
+    {% for c in categories %}
+    <div class="panel {{ 'active' if loop.first else '' }}" data-group="cat" data-key="{{ c.name }}">
+      <h3>{{ c.name }} {% if c.tone %}· audience tone: {{ tone(c.tone) }} {{ ai() }}{% endif %}</h3>
+      {% if c.stats %}
+      <div class="statbar">
+        <div><b>{{ c.stats.trend | signed }}</b><span>average score, trending ({{ c.stats.n_trend | thousands }} videos)</span></div>
+        <div><b>{{ c.stats.control | signed }}</b><span>average score, control ({{ c.stats.n_control | thousands }} videos)</span></div>
+        <div><b>{{ c.stats.diff | signed }}</b><span>difference{{ '' if c.stats.clear else ' (not clear)' }}</span></div>
+      </div>
+      {% endif %}
+      {% if c.summary %}<p class="small">{{ c.summary }}</p>{% endif %}
+      {% if c.themes %}<b class="small">Main themes</b>{{ pills(c.themes) }}{% endif %}
+      {% if not c.summary and not c.themes %}<p class="muted small">No comment summary was made for this category.</p>{% endif %}
+    </div>
+    {% endfor %}
+</div>
+
+{% for c in categories %}
+<div class="panel {{ 'active' if loop.first else '' }}" data-group="cat" data-key="{{ c.name }}">
+  {% if c.insight %}
+  <h2>{{ c.name }}: insights {{ ai("Based on the " ~ c.insight.videos_used ~ " most-viewed videos' most-liked comments") }}</h2>
+  <div class="card">
+    <div class="tabs">
+      <button class="tab active" data-tab="brands">For brands</button>
+      <button class="tab" data-tab="creators">For creators</button>
+      <button class="tab" data-tab="audience">The audience</button>
+    </div>
+    <div class="tabpane active" data-tab="brands">
+      <p class="small muted">Ideas from the data, not tested advice.</p>{{ ticks(c.insight.brands, "idea") }}
+    </div>
+    <div class="tabpane" data-tab="creators">
+      <p class="small muted">Ideas from the data, not tested advice.</p>{{ ticks(c.insight.creators, "idea") }}
+    </div>
+    <div class="tabpane" data-tab="audience">
+      <p>{{ c.insight.feeling }}</p>
+      <div class="grid g2"><div><b>What people love</b>{{ ticks(c.insight.love, "love") }}</div><div><b>What people dislike</b>{{ ticks(c.insight.dislike, "no") }}</div></div>
+    </div>
+  </div>
+  {% else %}
+  <div class="note" style="margin-top:18px">Creator ideas and brand notes were made only for the top 3 categories by number of trending videos.</div>
+  {% endif %}
+
+  {% if c.videos %}
+  <h2>{{ c.name }}: the most-viewed videos {{ ai("Gemini read the most-liked comments of each video") }}</h2>
+  <div class="chips">
+    <button class="chip active" data-rows="vids-{{ loop.index }}" data-attr="tone" data-value="all">All tones</button>
+    <button class="chip" data-rows="vids-{{ loop.index }}" data-attr="tone" data-value="positive">Positive</button>
+    <button class="chip" data-rows="vids-{{ loop.index }}" data-attr="tone" data-value="mixed">Mixed</button>
+    <button class="chip" data-rows="vids-{{ loop.index }}" data-attr="tone" data-value="negative">Negative</button>
+  </div>
+  <div id="vids-{{ loop.index }}">
+    {% for v in c.videos %}{{ video_card(v, ("tone", v.tone)) }}{% endfor %}
+  </div>
+  {% else %}
+  <div class="note" style="margin-top:18px">Video-by-video summaries were made only for the top 3 categories by number of trending videos.</div>
+  {% endif %}
+</div>
+{% endfor %}
+{% else %}
+<div class="note warn">No category tables found. Run the sentiment cells of <code>analysis/insight.ipynb</code> and cell 7.7.</div>
+{% endif %}
+{% endblock %}

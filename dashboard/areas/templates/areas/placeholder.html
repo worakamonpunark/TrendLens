@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}{{ info.title }}{% endblock %}
+{% block content %}
+<section class="hero"><h1>{{ info.title }}</h1>
+<p>Waiting for {{ area.owner }}'s code. This page is ready in the menu; it will show the charts as soon as the code is added.</p></section>
+<div class="card placeholder"><span class="pill-tag">Coming next</span><h3>What will be here</h3><p>{{ info.expect }}</p>
+<p class="muted">The Sentiment and Video performance areas are already live, so the common menu, colours and layout are the same here.</p></div>
+{% endblock %}

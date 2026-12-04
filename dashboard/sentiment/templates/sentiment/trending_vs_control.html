@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, table, scope %}
+{% block title %}Trending vs control{% endblock %}
+{% block content %}
+<h1>Trending vs control</h1>
+<p class="lead">Are the comments under trending videos more negative or more positive than under similar videos that did not trend? Control videos are matched on category, video age and channel size, and only the days both groups have are compared. A faded point or bar means a small group, which is only a hint.</p>
+{{ scope("Trending videos of the US, Canada, the UK and Australia against control videos matched on category, video age and channel size. Only the days both groups have; one value per video, and only videos with at least 10 scored comments. Groups under 30 videos are only a hint.") }}
+
+<h2>Overall</h2>
+<div class="grid g2">
+  <div class="card flush">{{ chart("t-diff", "difference_overview") }}</div>
+  <div class="card flush">{{ chart("t-pairs", "matched_pairs") }}</div>
+</div>
+<p class="note">A negative "share negative" difference means trending videos have <b>fewer</b> negative comments. XLM-R is the main method for comparing groups; VADER gives about the same answer for the average but is a weak baseline on slang and non-English comments.</p>
+
+<h2>By country</h2>
+<div class="controls">
+  {{ select("Measure", "t-country", "metric", [("xlmr_mean", "Average score (XLM-R)"), ("xlmr_negative", "Share negative (XLM-R)"), ("xlmr_positive", "Share positive (XLM-R)"), ("vader_mean", "Average score (VADER)")], "xlmr_mean") }}
+</div>
+<div class="card flush">{{ chart("t-country", "by_country") }}</div>
+
+<h2>By category</h2>
+<div class="controls">
+  {{ select("Show", "t-cat", "view", [("means", "Trending and control side by side"), ("difference", "Difference with 95% interval")], "means") }}
+  {{ select("Measure", "t-cat", "metric", [("mean", "Average score"), ("negative", "Share negative")], "mean") }}
+</div>
+<div class="card flush">{{ chart("t-cat", "by_category") }}</div>
+
+<h2>By video length</h2>
+<div class="controls">
+  {{ select("Category", "t-len", "category", category_options, "All categories") }}
+  {{ select("Show", "t-len", "view", [("means", "Trending and control side by side"), ("difference", "Difference with 95% interval")], "means") }}
+  {{ select("Measure", "t-len", "metric", [("mean", "Average score"), ("negative", "Share negative")], "mean") }}
+</div>
+<div class="card flush">{{ chart("t-len", "by_length") }}</div>
+
+<h3 style="margin-top:20px">Length within each category, trending videos only</h3>
+<p class="lead">Some categories have no matching control group for every length, so this view uses the trending videos only.</p>
+<div class="card flush">{{ chart("t-len-cat", "length_by_category_trending") }}</div>
+
+<h2>By comment length</h2>
+<div class="controls">
+  {{ select("Measure", "t-comment", "metric", [("mean", "Average score"), ("negative", "Share negative")], "mean") }}
+</div>
+<div class="card flush">{{ chart("t-comment", "comment_length") }}</div>
+{% if comment_vader %}
+<details class="card" style="margin-top:12px">
+  <summary><b>The same split with VADER</b>: share of comments and average score per comment length</summary>
+  <p class="small muted">VADER only scores English comments, so these numbers describe the English part of the data.</p>
+  {{ table(comment_vader, [("source", "Group", ""), ("comment_length", "Comment length", ""), ("scored_comments", "Scored comments", "int"), ("share_of_group_pct", "Share of the group", "pct1"), ("avg_sentiment", "Average VADER score", "signed")]) }}
+</details>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,5 @@
+Metric,Value
+Original Database Size (MiB),1479.36
+Backup Archive Size (MiB),302.43
+Restored Database Size (MiB),1383.5
+Restoration Execution Time (Seconds),143.55

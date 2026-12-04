@@ -1,0 +1,6 @@
+category_name,trending_videos_scored,control_videos,xlmr_trending,xlmr_control,xlmr_negative_trending,xlmr_negative_control,vader_trending,vader_control,xlmr_difference,ci_low,ci_high,clear_difference,enough_videos,trending_videos_all
+Gaming,797,112,-0.052,-0.188,0.366,0.454,0.16,0.066,0.136,0.094,0.179,True,True,3105
+Music,106,112,0.316,0.272,0.197,0.224,0.273,0.337,0.044,-0.034,0.123,False,True,709
+Entertainment,83,81,-0.03,-0.156,0.377,0.454,0.159,0.123,0.126,0.03,0.218,True,True,353
+People & Blogs,50,98,-0.018,-0.14,0.356,0.428,0.183,0.146,0.121,0.025,0.223,True,True,191
+Film & Animation,27,30,-0.0,-0.133,0.348,0.423,0.194,0.112,0.133,-0.014,0.281,False,False,93

@@ -1,0 +1,5 @@
+video_length,trending_videos,control_videos,xlmr_trending,xlmr_control,xlmr_negative_trending,xlmr_negative_control,vader_trending,vader_control,enough_videos,xlmr_difference,ci_low,ci_high,clear_difference
+under 1 min,0,25,,-0.194,,0.456,,0.123,False,,,,
+1-5 min,16,39,-0.008,-0.141,0.337,0.441,0.099,0.14,False,0.132,-0.055,0.322,False
+5-15 min,19,6,-0.226,-0.17,0.553,0.517,0.113,0.254,False,-0.056,-0.337,0.199,False
+over 15 min,40,14,-0.166,-0.158,0.497,0.507,0.158,0.164,False,-0.008,-0.211,0.192,False

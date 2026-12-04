@@ -1,0 +1,9 @@
+Target Table,Foreign Key,References Checked,Missing References,Unmatched References,Validation Status
+videos,channel_id,22829,0,0,PASS
+videos,category_id,22829,0,0,PASS
+trending_snapshots,video_id,63187,0,0,PASS
+trending_snapshots,observed_channel_id,63187,0,0,PASS
+trending_snapshots,observed_category_id,63187,0,0,PASS
+control_snapshots,video_id,3182,0,0,PASS
+control_snapshots,observed_channel_id,3182,0,0,PASS
+control_snapshots,observed_category_id,3182,0,0,PASS

@@ -1,0 +1,4 @@
+Script Name,File Exists,File Size (Bytes),Line Count,UTF-8 Valid,SHA-256,Status
+01_create_tables.sql,True,4526,138,True,2fdbac68dee3364fbd55dfab61261bb7a22a0ec5e19a5cbb5bd6fc0acd8e6c86,PASS
+02_create_constraints.sql,True,12735,375,True,681790cf47c5d9bd93e7a776b535f852e9d260d335593ba0a272e37a4f3671c0,PASS
+03_create_indexes.sql,True,4361,128,True,04c87bc17ae3479950db505be27acf05949ff1124c1fc03c5cb2894f3ef28290,PASS

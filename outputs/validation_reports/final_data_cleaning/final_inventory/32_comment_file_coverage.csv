@@ -1,0 +1,18 @@
+Dataset Key,Dataset,File Name,Records,Chunks,Observed Dates,First Observed Date,Last Observed Date,Date List,Observed Regions,Region List,Unique Videos
+trending_comments,Trending Comments,youtube_comments_2026-11-12.csv,224102,3,1,2026-11-12,2026-11-12,2026-11-12,8,"AU, CA, GB, IE, IN, NZ, SG, US",924
+trending_comments,Trending Comments,youtube_comments_2026-11-13.csv,93988,1,1,2026-11-13,2026-11-13,2026-11-13,8,"AU, CA, GB, IE, IN, NZ, SG, US",731
+trending_comments,Trending Comments,youtube_comments_2026-11-14.csv,99493,1,1,2026-11-14,2026-11-14,2026-11-14,8,"AU, CA, GB, IE, IN, NZ, SG, US",693
+trending_comments,Trending Comments,youtube_comments_2026-11-15.csv,134910,2,1,2026-11-15,2026-11-15,2026-11-15,8,"AU, CA, GB, IE, IN, NZ, SG, US",741
+trending_comments,Trending Comments,youtube_comments_2026-11-16.csv,507946,6,1,2026-11-16,2026-11-16,2026-11-16,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2961
+trending_comments,Trending Comments,youtube_comments_2026-11-17.csv,286040,3,1,2026-11-17,2026-11-17,2026-11-17,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2580
+trending_comments,Trending Comments,youtube_comments_2026-11-18.csv,295116,3,1,2026-11-18,2026-11-18,2026-11-18,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2455
+trending_comments,Trending Comments,youtube_comments_2026-11-19.csv,332180,4,1,2026-11-19,2026-11-19,2026-11-19,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2499
+trending_comments,Trending Comments,youtube_comments_2026-11-20.csv,362196,4,1,2026-11-20,2026-11-20,2026-11-20,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2555
+trending_comments,Trending Comments,youtube_comments_2026-11-21.csv,291654,3,1,2026-11-21,2026-11-21,2026-11-21,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2535
+trending_comments,Trending Comments,youtube_comments_2026-11-22.csv,279726,3,1,2026-11-22,2026-11-22,2026-11-22,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2531
+trending_comments,Trending Comments,youtube_comments_2026-11-23_backfill.csv,249509,3,1,2026-11-25,2026-11-25,2026-11-25,23,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",1397
+trending_comments,Trending Comments,youtube_comments_2026-11-24.csv,308002,4,1,2026-11-24,2026-11-24,2026-11-24,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2596
+trending_comments,Trending Comments,youtube_comments_2026-11-25.csv,261364,3,1,2026-11-25,2026-11-25,2026-11-25,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2542
+trending_comments,Trending Comments,youtube_comments_2026-11-26.csv,255411,3,1,2026-11-26,2026-11-26,2026-11-26,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2510
+trending_comments,Trending Comments,youtube_comments_2026-11-27.csv,279553,3,1,2026-11-27,2026-11-27,2026-11-27,24,"AE, AU, BR, CA, DE, FR, GB, HK, ID, IE, IN, JP, KE, KR, MX, MY, NG, NZ, PH, PK, SG, TR, US, ZA",2572
+control_comments,Control Comments,control_comments.csv,511428,6,5,2026-11-15,2026-11-23,"2026-11-15, 2026-11-16, 2026-11-18, 2026-11-19, 2026-11-23",0,,975

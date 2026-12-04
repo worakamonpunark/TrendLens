@@ -1,0 +1,4 @@
+group,videos,summarised,positive,mixed,negative,mean_vader
+top 1 YouTuber,20,20,15,5,0,0.179
+longest on the list,10,8,8,0,0,0.328
+most views,10,10,9,1,0,0.228

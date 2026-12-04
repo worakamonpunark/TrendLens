@@ -1,0 +1,17 @@
+Parameter,Configuration
+Backup Scope,Complete PostgreSQL database
+Backup Format,Custom archive
+Backup Format Flag,--format=custom
+Compression,gzip level 6
+Backup Utility,C:\Program Files\PostgreSQL\18\bin\pg_dump.exe
+Restoration Utility,C:\Program Files\PostgreSQL\18\bin\pg_restore.exe
+Source Database,youtube_research
+Source Schema,youtube
+Backup File,C:\TrendLens\outputs\database_backup\youtube_research_20261129_161521_617050.dump
+Restoration Test Database,youtube_research_restore_test_20261129_161521_617050
+Restore Ownership Policy,Do not restore original owners
+Restore ACL Policy,Do not restore original privileges
+Original Database Modification,Not permitted
+Backup Integrity Verification,SHA-256
+Restoration Verification,Structure and data reconciliation
+Cluster-wide Roles and Tablespaces,Not included

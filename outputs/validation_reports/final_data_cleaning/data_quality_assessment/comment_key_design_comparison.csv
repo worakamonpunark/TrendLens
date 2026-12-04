@@ -1,0 +1,4 @@
+Design,Candidate Primary Key,Total Source Records,Duplicate Key Groups,Excess Records,Expected Unique Records,Preserves All Observations,Assessment Status
+A - Global Comment Identity,comment_id,4772618,8761,8761,4763857,False,KEY CONFLICT
+B - Source-level Comment,"comment_id, source",4772618,549,549,4772069,False,KEY CONFLICT
+C - Comment Observation,"comment_id, source, extraction_date",4772618,0,0,4772618,True,PASS

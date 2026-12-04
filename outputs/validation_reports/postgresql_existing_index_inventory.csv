@@ -1,0 +1,10 @@
+Schema,Table,Index Name,Index Method,Primary Key Index,Unique Index,Valid,Ready,Live,Indexed Columns,Index Definition,Index Size (Bytes)
+youtube,categories,pk_categories,btree,True,True,True,True,True,['category_id'],CREATE UNIQUE INDEX pk_categories ON youtube.categories USING btree (category_id),16384
+youtube,channel_snapshots,pk_channel_snapshots,btree,True,True,True,True,True,"['channel_id', 'extraction_date', 'source']","CREATE UNIQUE INDEX pk_channel_snapshots ON youtube.channel_snapshots USING btree (channel_id, extraction_date, source)",16384
+youtube,channels,pk_channels,btree,True,True,True,True,True,['channel_id'],CREATE UNIQUE INDEX pk_channels ON youtube.channels USING btree (channel_id),16384
+youtube,comment_states,pk_comment_states,btree,True,True,True,True,True,"['video_id', 'extraction_date']","CREATE UNIQUE INDEX pk_comment_states ON youtube.comment_states USING btree (video_id, extraction_date)",16384
+youtube,comments,pk_comments,btree,True,True,True,True,True,['comment_id'],CREATE UNIQUE INDEX pk_comments ON youtube.comments USING btree (comment_id),16384
+youtube,control_matches,pk_control_matches,btree,True,True,True,True,True,"['listed_video_id', 'control_video_id']","CREATE UNIQUE INDEX pk_control_matches ON youtube.control_matches USING btree (listed_video_id, control_video_id)",16384
+youtube,control_snapshots,pk_control_snapshots,btree,True,True,True,True,True,"['video_id', 'extraction_date']","CREATE UNIQUE INDEX pk_control_snapshots ON youtube.control_snapshots USING btree (video_id, extraction_date)",16384
+youtube,trending_snapshots,pk_trending_snapshots,btree,True,True,True,True,True,"['video_id', 'extraction_date', 'region']","CREATE UNIQUE INDEX pk_trending_snapshots ON youtube.trending_snapshots USING btree (video_id, extraction_date, region)",16384
+youtube,videos,pk_videos,btree,True,True,True,True,True,['video_id'],CREATE UNIQUE INDEX pk_videos ON youtube.videos USING btree (video_id),16384

@@ -1,0 +1,21 @@
+Validation Check,Status
+All comment source files scanned,PASS
+Trending comment record counts reconciled,PASS
+Control comment record counts reconciled,PASS
+Total comment record counts reconciled,PASS
+Regional comment counts reconciled,PASS
+All trending regions represented,PASS
+Date-region combinations reconciled,PASS
+Matched date-region combinations verified,PASS
+Video-only combinations documented,PASS
+No comment-only date-region combinations,PASS
+All commented videos have source records,PASS
+Video coverage counts reconciled,PASS
+Backfill record counts reconciled,PASS
+Backfill video counts reconciled,PASS
+All backfill videos match November 23,PASS
+Backfill cohort classification reconciled,PASS
+All backfill video-region keys matched,PASS
+Control dataset collection dates aligned,PASS
+All comment extraction dates within research period,PASS
+Comment coverage findings documented,PASS

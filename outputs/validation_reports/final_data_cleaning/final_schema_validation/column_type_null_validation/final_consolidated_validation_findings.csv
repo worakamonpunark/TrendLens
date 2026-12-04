@@ -1,0 +1,19 @@
+Finding ID,Category,Severity,Finding,Evidence,Status,Follow-up
+CTN-01,Coverage,INFO,All nine target tables were validated.,9 tables,COMPLETE,Retain validation reports.
+CTN-02,Coverage,INFO,All final target records were covered.,"4,932,237 records",COMPLETE,Retain record count reconciliation.
+CTN-03,Schema Alignment,INFO,All target field definitions match the revised schema.,101 fields,COMPLETE,Use the revised schema for subsequent validation.
+CTN-04,Data Type,INFO,All non-NULL values passed the defined type rules.,"61,839,483 values",COMPLETE,Verify native PostgreSQL compatibility during loading.
+CTN-05,Nullability,INFO,No required field contains SQL NULL.,0 violations,COMPLETE,Preserve NOT NULL requirements.
+CTN-06,Nullability,INFO,All observed SQL NULL values occur in nullable fields.,"7,076,426 NULL values",COMPLETE,Preserve SQL NULL without imputation.
+CTN-07,Nullability,INFO,Nullable fields do not necessarily contain NULL.,24 nullable fields; 23 contain NULL,COMPLETE,Retain schema nullability definitions.
+CTN-08,Text Quality,INFO,No empty or whitespace-only values were detected.,0 values,COMPLETE,Preserve validated text values.
+CTN-09,Key Fields,INFO,All primary key fields satisfy NOT NULL requirements.,18 field memberships,COMPLETE,Validate primary key uniqueness in Step 8.6.5.
+CTN-10,Reconciliation,INFO,"Field, table and data type reports are consistent.",89 cross-report reconciliation checks,COMPLETE,Retain consolidated reports.
+CTN-11,Primary Key,LIMITATION,Type and NULL validation does not establish key uniqueness.,9 primary key constraints,PENDING,Perform final primary key validation in Step 8.6.5.
+CTN-12,Foreign Key,LIMITATION,Type validation does not establish referential integrity.,16 foreign key constraints,PENDING,Perform final foreign key validation in Step 8.6.5.
+CTN-13,Business Rules,LIMITATION,Valid data types do not establish business rule compliance.,All target tables,PENDING,Perform constraint validation in Step 8.6.6.
+CTN-14,PostgreSQL Compatibility,LIMITATION,Validation was performed using Python-based rules.,8 PostgreSQL data types,PENDING,Verify native PostgreSQL behavior during loading.
+CTN-15,Schema Implementation,WARNING,The revised target schema has not yet been deployed.,Pending schema revisions,PENDING,Complete PostgreSQL schema migration in Step 8.6.7.
+CTN-16,Temporal Consistency,WARNING,Previously documented comment publication-date exceptions remain unresolved.,159 comment records,PENDING,Resolve temporal constraint policy before loading.
+CTN-17,Timestamp Semantics,LIMITATION,The source timezone of control_channel_data_ts has not been confirmed.,[computed] matching records,PENDING SOURCE CONFIRMATION,Preserve TIMESTAMP WITHOUT TIME ZONE provisionally.
+CTN-18,Missingness,LIMITATION,control_matches.search_region contains no observed non-NULL values.,"12,636 NULL values",DOCUMENTED,Preserve the nullable field and document its current analytical limitation.

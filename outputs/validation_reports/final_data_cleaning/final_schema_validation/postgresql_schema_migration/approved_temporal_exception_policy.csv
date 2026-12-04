@@ -1,0 +1,3 @@
+Exception ID,Target Table,Affected Records,Approved Treatment,Root Cause Confirmed,Policy Status,Blocks Loading
+TEMP-VID-01,trending_snapshots,1,Preserve original timestamps and retain diagnostic warning,False,APPROVED,False
+TEMP-COM-01,comments,159,Remove strict temporal CHECK and perform independent diagnostic validation,False,APPROVED,False

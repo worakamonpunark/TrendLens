@@ -1,0 +1,15 @@
+Strategy ID,Strategy Component,Execution Policy
+LS-01,Source Files,Use final validated target CSV files only.
+LS-02,Loading Method,Use PostgreSQL COPY with explicit target column lists.
+LS-03,Loading Order,Follow the verified parent-before-child loading sequence.
+LS-04,Transaction Management,Load all target tables within a controlled transaction.
+LS-05,Primary Key Enforcement,Keep primary key constraints active during loading.
+LS-06,Foreign Key Enforcement,Keep foreign key constraints active during loading.
+LS-07,CHECK Constraint Enforcement,Use the final approved CHECK constraint definitions.
+LS-08,NULL Representation,Interpret the documented NULL marker as SQL NULL.
+LS-09,Failure Handling,Roll back the loading transaction if an error occurs.
+LS-10,Record Count Reconciliation,Verify target record counts before committing.
+LS-11,Source Integrity,Verify source file checksums before loading.
+LS-12,Preloading Readiness,Require final schema validation and physical schema migration.
+LS-13,Outstanding Schema Decision,Resolve SR-02 before authorizing full database loading.
+LS-14,Post-loading Validation,Perform database integrity and source-to-database reconciliation.

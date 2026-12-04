@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Status{% endblock %}
+{% block content %}
+<h1>Result tables</h1>
+<p class="lead">The dashboard reads these files from <code>{{ folder }}</code>. A missing file means its notebook cell has not been run (or 7.7 has not saved it yet).</p>
+<div class="card">
+  <table class="t"><thead><tr><th>Table</th><th>Status</th></tr></thead><tbody>
+    {% for r in rows %}<tr><td>{{ r.name }}.csv</td><td class="{{ 'found' if r.found else 'missing' }}">{{ 'found' if r.found else 'missing' }}</td></tr>{% endfor %}
+  </tbody></table>
+</div>
+{% endblock %}

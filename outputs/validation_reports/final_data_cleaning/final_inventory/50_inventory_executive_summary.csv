@@ -1,0 +1,43 @@
+Component,Metric,Value
+Source Inventory,Total Source Files,344
+Source Inventory,Primary CSV Files,24
+Source Inventory,Raw JSON Archive Files,320
+Source Inventory,Total Source Size (MiB),1234.63
+Source Inventory,Primary Datasets,9
+Source Inventory,Primary Source Records,4898337
+Source Inventory,Source Column Definitions,154
+Trending Coverage,Research Start Date,2026-11-12
+Trending Coverage,Research End Date,2026-11-27
+Trending Coverage,Observed Collection Days,16
+Trending Coverage,Observed Regions,24
+Trending Coverage,Trending Video Observations,63187
+Trending Coverage,Unique Trending Videos,21843
+Trending Coverage,Observed Date-Region Combinations,320
+Trending Coverage,Theoretical Date-Region Combinations,384
+Raw JSON Reconciliation,Original JSON Observations,63188
+Raw JSON Reconciliation,Excluded Duplicate Observations,1
+Raw JSON Reconciliation,Reconciled JSON Observations,63187
+Control Coverage,Unique Control Videos,994
+Control Coverage,Control Video Observations,3182
+Control Coverage,Observed Collection Days,5
+Control Coverage,Control Matching Records,12636
+Comment Coverage,Trending Comment Records,4261190
+Comment Coverage,Control Comment Records,511428
+Comment Coverage,Total Comment Records,4772618
+Comment Coverage,Matched Date-Region Combinations,296
+Comment Coverage,Date-Region Coverage (%),92.5
+Backfill Reconciliation,Backfill Comment Records,249509
+Backfill Reconciliation,Unique Backfill Videos,1397
+Backfill Reconciliation,Supported Target Cohort Date,2026-11-23
+Backfill Reconciliation,Actual Extraction Date,2026-11-25
+Backfill Reconciliation,Target Cohort Coverage (%),42.36
+Coverage Findings,Total Consolidated Findings,19
+Coverage Findings,Informational Findings,7
+Coverage Findings,Documented Warnings,2
+Coverage Findings,Documented Limitations,10
+Final Verification,Overall Coverage Checks Passed,20
+Final Verification,Overall Coverage Checks Failed,0
+Final Verification,Completeness Checks Passed,16
+Final Verification,Completeness Checks Failed,0
+Final Verification,Required Datasets Passed,9
+Final Verification,Inventory Readiness,READY FOR DATA QUALITY ASSESSMENT

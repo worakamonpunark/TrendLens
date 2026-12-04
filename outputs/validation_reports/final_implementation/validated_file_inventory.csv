@@ -1,0 +1,10 @@
+Table,File Name,File Path,File Exists,File Size (Bytes),File Size (MB),Status
+categories,categories.csv,C:\TrendLens\outputs\validated_data\categories.csv,True,493,0.0,PASS
+channels,channels.csv,C:\TrendLens\outputs\validated_data\channels.csv,True,1535574,1.46,PASS
+videos,videos.csv,C:\TrendLens\outputs\validated_data\videos.csv,True,30985088,29.55,PASS
+channel_snapshots,channel_snapshots.csv,C:\TrendLens\outputs\validated_data\channel_snapshots.csv,True,789289,0.75,PASS
+trending_snapshots,trending_snapshots.csv,C:\TrendLens\outputs\validated_data\trending_snapshots.csv,True,10750922,10.25,PASS
+control_snapshots,control_snapshots.csv,C:\TrendLens\outputs\validated_data\control_snapshots.csv,True,498252,0.48,PASS
+comments,comments.csv,C:\TrendLens\outputs\validated_data\comments.csv,True,903779987,861.91,PASS
+comment_states,comment_states.csv,C:\TrendLens\outputs\validated_data\comment_states.csv,True,1981686,1.89,PASS
+control_matches,control_matches.csv,C:\TrendLens\outputs\validated_data\control_matches.csv,True,3270937,3.12,PASS

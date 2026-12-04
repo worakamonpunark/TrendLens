@@ -1,0 +1,4 @@
+Dataset,Date Field,Total Records,Valid Date Records,Invalid or Missing Dates,First Observed Date,Last Observed Date,Observed Collection Days,Calendar Span (Days),Unobserved Days Within Span
+Control Videos,extraction_date,3182,3182,0,2026-11-15,2026-11-23,5,9,4
+Control Channels,extraction_date,889,889,0,2026-11-15,2026-11-23,5,9,4
+Control Matches,matched_date,12636,12636,0,2026-11-15,2026-11-23,5,9,4

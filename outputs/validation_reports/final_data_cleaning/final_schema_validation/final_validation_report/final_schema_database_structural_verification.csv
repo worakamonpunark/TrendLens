@@ -1,0 +1,18 @@
+Check ID,Verification Check,Verification Status
+MSR-01,All expected object counts match,PASS
+MSR-02,All nine expected tables exist,PASS
+MSR-03,All 101 column definitions match,PASS
+MSR-04,All nine primary key definitions match,PASS
+MSR-05,All sixteen foreign key definitions match,PASS
+MSR-06,All foreign keys reference the project schema,PASS
+MSR-07,All retained foreign key definitions unchanged,PASS
+MSR-08,All 45 retained CHECK definitions unchanged,PASS
+MSR-09,Strict comment temporal CHECK removed,PASS
+MSR-10,All constraints validated,PASS
+MSR-11,All indexes valid,PASS
+MSR-12,All indexes ready,PASS
+MSR-13,All indexes live,PASS
+MSR-14,Nine primary key indexes exist,PASS
+MSR-15,Existing non-revised indexes unchanged,PASS
+MSR-16,Both new category indexes exist,PASS
+MSR-17,All nine tables remain empty,PASS

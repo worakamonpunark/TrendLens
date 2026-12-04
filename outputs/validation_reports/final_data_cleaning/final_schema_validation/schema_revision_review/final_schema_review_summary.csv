@@ -1,0 +1,11 @@
+Schema Component,Previous Implementation,Revised Logical Design,Revision Status
+Relational Tables,9,9,UNCHANGED
+Field Definitions,99,101,2 ADDED
+Primary Keys,9,9,1 MODIFIED
+Foreign Keys,14,16,2 ADDED
+Required Fields,75,77,2 ADDED
+Nullable Fields,24,24,UNCHANGED
+Single-Column Primary Keys,4,3,1 CONVERTED
+Composite Primary Keys,5,6,1 ADDED
+CHECK Constraints,46,,PENDING SR-02 RESOLUTION
+Expected Target Records,864736,4932237,FINAL DATASET EXPANSION

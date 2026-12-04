@@ -1,0 +1,27 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+Tables,9
+Columns,101
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Total Constraints,147
+Indexes,27
+Retained Unchanged Constraints,142
+Targeted Enforcement Tests,21
+Passed Enforcement Tests,21
+Temporal Diagnostic Tests,2
+Passed Temporal Diagnostic Tests,2
+Foreign Keys Covered,16
+Representative Query Patterns Covered,14
+Persistent Database Records,0
+Schema Unchanged,True
+Constraints Unchanged,True
+Indexes Unchanged,True
+Research Data Loaded,False
+Fresh Database Deployment Tested,False
+Actual Query Performance Tested,False
+Completion Checks Passed,True
+Next Stage,8.6.9 Final Schema Validation Report

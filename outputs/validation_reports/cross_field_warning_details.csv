@@ -1,0 +1,2 @@
+video_id,extraction_date,region,extraction_ts_utc,observed_channel_id,observed_published_at_utc,rank,view_count,like_count,comment_count,age_days,views_per_day,engagement_rate,like_ratio,daily_view_gain,rank_change,is_new_entrant,time_difference_seconds,Severity,Reason,Resolution
+MK3nzMv_q70,2026-11-23,JP,2026-11-24 02:00:04+00:00,UCiZy34nAiXNVnXcVLJyZozw,2026-11-24 02:00:26+00:00,69,188267,308,0,0.0,4518408.0,0.001636,0.001636,,,True,22.0,WARNING,Shared batch-level extraction timestamp.,Preserve original record and timestamps.

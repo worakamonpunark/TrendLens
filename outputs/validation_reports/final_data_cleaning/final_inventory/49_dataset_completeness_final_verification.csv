@@ -1,0 +1,17 @@
+Validation Check,Status
+All nine required primary datasets registered,PASS
+Dataset keys are unique,PASS
+All required dataset overviews available,PASS
+All primary source files available,PASS
+All primary source files nonempty,PASS
+All primary datasets contain records,PASS
+All primary datasets contain columns,PASS
+All nine datasets passed completeness checks,PASS
+Primary source file count verified,PASS
+Primary source record count verified,PASS
+Source column count verified,PASS
+All seven inventory reconciliation checks passed,PASS
+All inventory reconciliation differences equal zero,PASS
+Raw archive file count verified,PASS
+Total source file count verified,PASS
+Previous coverage verification completed,PASS

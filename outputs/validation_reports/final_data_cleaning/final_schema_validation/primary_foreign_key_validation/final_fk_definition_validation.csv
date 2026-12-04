@@ -1,0 +1,17 @@
+Foreign Key ID,Child Table,Foreign Key,Parent Table,Referenced Key,Definition Valid
+FK-01,channel_snapshots,channel_id,channels,channel_id,True
+FK-02,comment_states,video_id,videos,video_id,True
+FK-03,comments,video_id,videos,video_id,True
+FK-04,control_matches,control_channel_id,channels,channel_id,True
+FK-05,control_matches,control_video_id,videos,video_id,True
+FK-06,control_matches,listed_category_id,categories,category_id,True
+FK-07,control_matches,listed_channel_id,channels,channel_id,True
+FK-08,control_matches,listed_video_id,videos,video_id,True
+FK-09,control_snapshots,observed_channel_id,channels,channel_id,True
+FK-10,control_snapshots,video_id,videos,video_id,True
+FK-11,trending_snapshots,observed_channel_id,channels,channel_id,True
+FK-12,trending_snapshots,video_id,videos,video_id,True
+FK-13,videos,category_id,categories,category_id,True
+FK-14,videos,channel_id,channels,channel_id,True
+FK-15,trending_snapshots,observed_category_id,categories,category_id,True
+FK-16,control_snapshots,observed_category_id,categories,category_id,True

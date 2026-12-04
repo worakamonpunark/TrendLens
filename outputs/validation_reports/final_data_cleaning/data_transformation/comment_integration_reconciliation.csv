@@ -1,0 +1,7 @@
+Source,Metric,Expected,Actual,Difference,Verification Status
+trending,Records,3726226,4261190,534964,PASS
+trending,Missing Sentiment Scores,1631168,1899989,268821,PASS
+trending,Temporal Exceptions,159,159,0,PASS
+control,Records,511428,511428,0,PASS
+control,Missing Sentiment Scores,145490,145490,0,PASS
+control,Temporal Exceptions,0,0,0,PASS

@@ -1,0 +1,11 @@
+Metric,Value
+Affected Records,159
+Distinct Comments,159
+Distinct Videos,45
+Distinct Regions,5
+Earliest Published At ET,2026-11-14 00:00:00-05:00
+Latest Published At ET,2026-11-14 00:12:03-05:00
+Minimum Minutes After Midnight,0.0
+Maximum Minutes After Midnight,12.05
+Previously Documented Pattern Reconciled,True
+Exact Identity Reconciliation,PASS

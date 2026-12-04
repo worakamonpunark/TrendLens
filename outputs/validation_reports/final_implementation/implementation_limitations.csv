@@ -1,0 +1,11 @@
+Limitation,Status,Description,Follow-up Stage
+Historical Data Loading,PENDING,Validated CSV files have not yet been loaded into the target database.,Step 8
+PostgreSQL COPY Compatibility,PENDING,"Python CSV checks passed, but PostgreSQL COPY parsing has not yet been tested with the complete historical dataset.",Step 8
+Incremental Loading,PENDING,"Incremental batch processing, correction handling and idempotency have not yet been demonstrated.",Step 8
+Post-load Data Validation,PENDING,"Database record counts, data values and cross-table business rules require validation after data loading.",Step 8 and Step 9
+Query Performance,PENDING,"Index coverage has been verified structurally, but query execution performance has not yet been evaluated using populated tables.",After data loading
+Independent SQL Deployment,NOT TESTED,Exported SQL scripts passed static verification but have not been independently executed against a fresh database.,Optional deployment test
+Trending Publication Timestamp,KNOWN WARNING,One observed publication timestamp occurs 22 seconds after the recorded batch timestamp. The original observation is preserved.,Monitor future batches
+Control Channel Data Timestamp,PROVISIONAL,The source time zone has not been confirmed. The field is stored as TIMESTAMP WITHOUT TIME ZONE.,Confirm source metadata
+Cross-table Business Rules,ETL VALIDATION,Selected research-specific business rules are validated outside PostgreSQL CHECK constraints.,Step 8 and Step 9
+Historical Trending Comment Coverage,SOURCE LIMITATION,The current validated trending comment dataset contains the available November 12 comment file.,Update when additional files are available

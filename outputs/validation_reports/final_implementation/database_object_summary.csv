@@ -1,0 +1,13 @@
+Database Object,Expected,Actual,Status
+Database Tables,9,9,PASS
+Database Columns,99,99,PASS
+Primary Keys,9,9,PASS
+Foreign Keys,14,14,PASS
+NOT NULL Constraints,75,75,PASS
+Domain CHECK Constraints,36,36,PASS
+Cross-Field CHECK Constraints,10,10,PASS
+Total Constraints,144,144,PASS
+Primary Key Indexes,9,9,PASS
+Additional Indexes,16,16,PASS
+Total Indexes,25,25,PASS
+Existing Database Records,0,0,PASS

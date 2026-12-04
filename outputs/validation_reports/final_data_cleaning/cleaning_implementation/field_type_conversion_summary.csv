@@ -1,0 +1,130 @@
+Dataset Key,Column,PostgreSQL Type,Records,Missing Before,Missing After,Conversion Status,Missing Value Difference
+categories,category_id,INTEGER,32,0,0,PASS,0
+categories,category_name,TEXT,32,0,0,PASS,0
+comment_states,extraction_date,DATE,35538,0,0,PASS,0
+comment_states,last_comment_count,BIGINT,35538,95,95,PASS,0
+comment_states,last_pull_utc,TIMESTAMP WITH TIME ZONE,35538,0,0,PASS,0
+comment_states,status,TEXT,35538,0,0,PASS,0
+comment_states,video_id,TEXT,35538,0,0,PASS,0
+control_channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,889,0,0,PASS,0
+control_channels,channel_id,TEXT,889,0,0,PASS,0
+control_channels,channel_title,TEXT,889,0,0,PASS,0
+control_channels,channel_url,TEXT,889,0,0,PASS,0
+control_channels,channel_video_count,BIGINT,889,0,0,PASS,0
+control_channels,channel_view_count,BIGINT,889,0,0,PASS,0
+control_channels,country,TEXT,889,192,192,PASS,0
+control_channels,custom_url,TEXT,889,3,3,PASS,0
+control_channels,extraction_date,DATE,889,0,0,PASS,0
+control_channels,subscriber_count,BIGINT,889,0,0,PASS,0
+control_channels,subscribers_hidden,BOOLEAN,889,0,0,PASS,0
+control_comments,comment_id,TEXT,511428,0,0,PASS,0
+control_comments,comment_language,TEXT,511428,107355,107355,PASS,0
+control_comments,comment_rank,INTEGER,511428,0,0,PASS,0
+control_comments,extraction_date,DATE,511428,0,0,PASS,0
+control_comments,is_english,BOOLEAN,511428,107355,107355,PASS,0
+control_comments,like_count,BIGINT,511428,0,0,PASS,0
+control_comments,published_at_utc,TIMESTAMP WITH TIME ZONE,511428,0,0,PASS,0
+control_comments,region,TEXT,511428,511428,511428,PASS,0
+control_comments,reply_count,BIGINT,511428,0,0,PASS,0
+control_comments,sentiment_compound,DOUBLE PRECISION,511428,145490,145490,PASS,0
+control_comments,sentiment_label,TEXT,511428,145490,145490,PASS,0
+control_comments,text,TEXT,511428,0,0,PASS,0
+control_comments,video_id,TEXT,511428,0,0,PASS,0
+control_matches,candidate_pool_size,INTEGER,12636,0,0,PASS,0
+control_matches,control_channel_data_date,TIMESTAMP WITHOUT TIME ZONE,12636,0,0,PASS,0
+control_matches,control_channel_id,TEXT,12636,0,0,PASS,0
+control_matches,control_published_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,0,PASS,0
+control_matches,control_subscriber_count,BIGINT,12636,0,0,PASS,0
+control_matches,control_video_id,TEXT,12636,0,0,PASS,0
+control_matches,listed_category_id,INTEGER,12636,0,0,PASS,0
+control_matches,listed_channel_id,TEXT,12636,0,0,PASS,0
+control_matches,listed_published_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,0,PASS,0
+control_matches,listed_subscriber_count,BIGINT,12636,0,0,PASS,0
+control_matches,listed_video_id,TEXT,12636,0,0,PASS,0
+control_matches,matched_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,0,PASS,0
+control_matches,matched_date,DATE,12636,0,0,PASS,0
+control_matches,publication_gap_days,DOUBLE PRECISION,12636,0,0,PASS,0
+control_matches,search_order,TEXT,12636,0,0,PASS,0
+control_matches,search_region,TEXT,12636,12636,12636,PASS,0
+control_matches,source_channel_data_date,DATE,12636,0,0,PASS,0
+control_matches,source_data_date,DATE,12636,0,0,PASS,0
+control_matches,subscriber_ratio,DOUBLE PRECISION,12636,0,0,PASS,0
+control_matches,window_days,INTEGER,12636,0,0,PASS,0
+control_videos,age_days,DOUBLE PRECISION,3182,0,0,PASS,0
+control_videos,category_id,INTEGER,3182,0,0,PASS,0
+control_videos,channel_id,TEXT,3182,0,0,PASS,0
+control_videos,comment_count,BIGINT,3182,12,12,PASS,0
+control_videos,daily_view_gain,BIGINT,3182,2253,2253,PASS,0
+control_videos,definition,TEXT,3182,0,0,PASS,0
+control_videos,description,TEXT,3182,796,796,PASS,0
+control_videos,duration_sec,INTEGER,3182,0,0,PASS,0
+control_videos,engagement_rate,DOUBLE PRECISION,3182,25,25,PASS,0
+control_videos,extraction_date,DATE,3182,0,0,PASS,0
+control_videos,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,3182,0,0,PASS,0
+control_videos,has_caption,BOOLEAN,3182,0,0,PASS,0
+control_videos,language,TEXT,3182,0,0,PASS,0
+control_videos,like_count,BIGINT,3182,13,13,PASS,0
+control_videos,like_ratio,DOUBLE PRECISION,3182,13,13,PASS,0
+control_videos,live_broadcast,TEXT,3182,0,0,PASS,0
+control_videos,made_for_kids,BOOLEAN,3182,0,0,PASS,0
+control_videos,paid_placement,BOOLEAN,3182,0,0,PASS,0
+control_videos,published_at_utc,TIMESTAMP WITH TIME ZONE,3182,0,0,PASS,0
+control_videos,tags,TEXT,3182,1596,1596,PASS,0
+control_videos,title,TEXT,3182,0,0,PASS,0
+control_videos,video_id,TEXT,3182,0,0,PASS,0
+control_videos,video_url,TEXT,3182,0,0,PASS,0
+control_videos,view_count,BIGINT,3182,0,0,PASS,0
+control_videos,views_per_day,DOUBLE PRECISION,3182,0,0,PASS,0
+trending_channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,10255,0,0,PASS,0
+trending_channels,channel_id,TEXT,10255,0,0,PASS,0
+trending_channels,channel_title,TEXT,10255,0,0,PASS,0
+trending_channels,channel_url,TEXT,10255,0,0,PASS,0
+trending_channels,channel_video_count,BIGINT,10255,0,0,PASS,0
+trending_channels,channel_view_count,BIGINT,10255,0,0,PASS,0
+trending_channels,country,TEXT,10255,2670,2670,PASS,0
+trending_channels,custom_url,TEXT,10255,1201,1201,PASS,0
+trending_channels,extraction_date,DATE,10255,0,0,PASS,0
+trending_channels,subscriber_count,BIGINT,10255,0,0,PASS,0
+trending_channels,subscribers_hidden,BOOLEAN,10255,0,0,PASS,0
+trending_comments,comment_id,TEXT,4261190,0,0,PASS,0
+trending_comments,comment_language,TEXT,4261190,1082220,1082220,PASS,0
+trending_comments,comment_rank,INTEGER,4261190,0,0,PASS,0
+trending_comments,extraction_date,DATE,4261190,0,0,PASS,0
+trending_comments,is_english,BOOLEAN,4261190,1082220,1082220,PASS,0
+trending_comments,like_count,BIGINT,4261190,0,0,PASS,0
+trending_comments,published_at_utc,TIMESTAMP WITH TIME ZONE,4261190,0,0,PASS,0
+trending_comments,region,TEXT,4261190,0,0,PASS,0
+trending_comments,reply_count,BIGINT,4261190,0,0,PASS,0
+trending_comments,sentiment_compound,DOUBLE PRECISION,4261190,1899989,1899989,PASS,0
+trending_comments,sentiment_label,TEXT,4261190,1899989,1899989,PASS,0
+trending_comments,text,TEXT,4261190,0,0,PASS,0
+trending_comments,video_id,TEXT,4261190,0,0,PASS,0
+trending_videos,age_days,DOUBLE PRECISION,63187,0,0,PASS,0
+trending_videos,category_id,INTEGER,63187,0,0,PASS,0
+trending_videos,channel_id,TEXT,63187,0,0,PASS,0
+trending_videos,comment_count,BIGINT,63187,167,167,PASS,0
+trending_videos,daily_view_gain,BIGINT,63187,30645,30645,PASS,0
+trending_videos,definition,TEXT,63187,0,0,PASS,0
+trending_videos,description,TEXT,63187,1125,1125,PASS,0
+trending_videos,duration_sec,INTEGER,63187,0,0,PASS,0
+trending_videos,engagement_rate,DOUBLE PRECISION,63187,611,611,PASS,0
+trending_videos,extraction_date,DATE,63187,0,0,PASS,0
+trending_videos,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,63187,0,0,PASS,0
+trending_videos,has_caption,BOOLEAN,63187,0,0,PASS,0
+trending_videos,is_new_entrant,BOOLEAN,63187,4760,4760,PASS,0
+trending_videos,language,TEXT,63187,0,0,PASS,0
+trending_videos,like_count,BIGINT,63187,455,455,PASS,0
+trending_videos,like_ratio,DOUBLE PRECISION,63187,455,455,PASS,0
+trending_videos,live_broadcast,TEXT,63187,0,0,PASS,0
+trending_videos,made_for_kids,BOOLEAN,63187,0,0,PASS,0
+trending_videos,paid_placement,BOOLEAN,63187,0,0,PASS,0
+trending_videos,published_at_utc,TIMESTAMP WITH TIME ZONE,63187,0,0,PASS,0
+trending_videos,rank,INTEGER,63187,0,0,PASS,0
+trending_videos,rank_change,INTEGER,63187,32597,32597,PASS,0
+trending_videos,region,TEXT,63187,0,0,PASS,0
+trending_videos,tags,TEXT,63187,13159,13159,PASS,0
+trending_videos,title,TEXT,63187,0,0,PASS,0
+trending_videos,video_id,TEXT,63187,0,0,PASS,0
+trending_videos,video_url,TEXT,63187,0,0,PASS,0
+trending_videos,view_count,BIGINT,63187,0,0,PASS,0
+trending_videos,views_per_day,DOUBLE PRECISION,63187,0,0,PASS,0

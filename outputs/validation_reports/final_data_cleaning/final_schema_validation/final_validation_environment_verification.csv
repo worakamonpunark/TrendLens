@@ -1,0 +1,17 @@
+Validation Check,Passed,Status
+All required transformation reports available,True,PASS
+All previous schema definitions loaded,True,PASS
+All revised schema definitions loaded,True,PASS
+All target tables registered,True,PASS
+All target files verified,True,PASS
+All target file checksums matched,True,PASS
+Expected target records reconciled,True,PASS
+Expected new columns identified,True,PASS
+No existing columns removed,True,PASS
+No existing column definitions modified,True,PASS
+Expected primary key revision identified,True,PASS
+Expected foreign key additions identified,True,PASS
+No existing foreign keys removed,True,PASS
+Temporal CHECK constraint identified,True,PASS
+All required schema revisions documented,True,PASS
+Final nullable field count reconciled,True,PASS

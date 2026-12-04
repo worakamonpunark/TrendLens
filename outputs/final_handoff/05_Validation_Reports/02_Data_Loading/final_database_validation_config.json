@@ -1,0 +1,476 @@
+{
+    "database": "youtube_research",
+    "schema": "youtube",
+    "completed_stage": "8.9",
+    "loading_status": "COMPLETE",
+    "transaction_status": "COMMITTED",
+    "prepared_at_utc": "2026-11-29T15:42:16.675825+00:00",
+    "expected_tables": 9,
+    "expected_columns": 101,
+    "expected_records": 4932237,
+    "expected_null_values": 7076426,
+    "expected_primary_keys": 9,
+    "expected_foreign_keys": 16,
+    "expected_not_null_constraints": 77,
+    "expected_check_constraints": 45,
+    "expected_total_constraints": 147,
+    "expected_indexes": 27,
+    "expected_video_temporal_exceptions": 1,
+    "expected_comment_temporal_exceptions": 159,
+    "expected_total_temporal_exceptions": 160,
+    "expected_missing_temporal_exceptions": 0,
+    "expected_unexpected_temporal_exceptions": 0,
+    "source_csv_size_bytes": 960343742,
+    "database_size_bytes_at_handoff": 1551488703,
+    "loading_execution_seconds": 855.4892885999288,
+    "loading_order": [
+        "categories",
+        "channels",
+        "videos",
+        "channel_snapshots",
+        "trending_snapshots",
+        "control_snapshots",
+        "comments",
+        "comment_states",
+        "control_matches"
+    ],
+    "target_datasets": [
+        {
+            "load_order": 1,
+            "target_table": "categories",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\categories.csv",
+            "expected_records": 32,
+            "expected_columns": 2,
+            "expected_null_values": 0,
+            "expected_file_size": 526,
+            "sha256": "6166b596209b1456d39f37e0962f9f53e040ef02a97175f72fdc2b0bdf028d76",
+            "target_columns": [
+                "category_id",
+                "category_name"
+            ],
+            "primary_key": [
+                "category_id"
+            ]
+        },
+        {
+            "load_order": 2,
+            "target_table": "channels",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\channels.csv",
+            "expected_records": 11071,
+            "expected_columns": 6,
+            "expected_null_values": 4051,
+            "expected_file_size": 1546646,
+            "sha256": "a5aa60522c81010efa4251e6958a2280f66cf1b2870c0e313d08c581f5c2518c",
+            "target_columns": [
+                "channel_id",
+                "channel_url",
+                "channel_title",
+                "custom_url",
+                "channel_created_at_utc",
+                "country"
+            ],
+            "primary_key": [
+                "channel_id"
+            ]
+        },
+        {
+            "load_order": 3,
+            "target_table": "videos",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\videos.csv",
+            "expected_records": 22829,
+            "expected_columns": 15,
+            "expected_null_values": 6102,
+            "expected_file_size": 31007892,
+            "sha256": "c169ed7f72ab036d9380c647e38b881fc82b0f035dd72ba9d5fc64719faf2e46",
+            "target_columns": [
+                "video_id",
+                "title",
+                "description",
+                "tags",
+                "video_url",
+                "channel_id",
+                "category_id",
+                "published_at_utc",
+                "language",
+                "duration_sec",
+                "definition",
+                "has_caption",
+                "live_broadcast",
+                "made_for_kids",
+                "paid_placement"
+            ],
+            "primary_key": [
+                "video_id"
+            ]
+        },
+        {
+            "load_order": 4,
+            "target_table": "channel_snapshots",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\channel_snapshots.csv",
+            "expected_records": 11144,
+            "expected_columns": 7,
+            "expected_null_values": 0,
+            "expected_file_size": 800434,
+            "sha256": "64df343bc3fa4872592ee42ee951e271060c7e282fcd5ff368fa54d19411f2e2",
+            "target_columns": [
+                "channel_id",
+                "extraction_date",
+                "source",
+                "subscriber_count",
+                "channel_view_count",
+                "channel_video_count",
+                "subscribers_hidden"
+            ],
+            "primary_key": [
+                "channel_id",
+                "extraction_date",
+                "source"
+            ]
+        },
+        {
+            "load_order": 5,
+            "target_table": "trending_snapshots",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\trending_snapshots.csv",
+            "expected_records": 63187,
+            "expected_columns": 18,
+            "expected_null_values": 69690,
+            "expected_file_size": 11002251,
+            "sha256": "b616ddb2c7038565751361bb40897ea25722ac9fd70dcd0e1c82d00e85ba8389",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "region",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "rank",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "rank_change",
+                "is_new_entrant",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date",
+                "region"
+            ]
+        },
+        {
+            "load_order": 6,
+            "target_table": "control_snapshots",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\control_snapshots.csv",
+            "expected_records": 3182,
+            "expected_columns": 14,
+            "expected_null_values": 2316,
+            "expected_file_size": 510725,
+            "sha256": "ccf2c5b20d481f80b6f3b306de5bdc338f0eb2fb4cb0cb6ab51c2e6611dff1d7",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 7,
+            "target_table": "comments",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\comments.csv",
+            "expected_records": 4772618,
+            "expected_columns": 14,
+            "expected_null_values": 6981536,
+            "expected_file_size": 910174469,
+            "sha256": "546ffd486d162d79be02af85823a1b0514947c96078fd230d6ab89b092c8d988",
+            "target_columns": [
+                "comment_id",
+                "video_id",
+                "extraction_date",
+                "region",
+                "source",
+                "comment_rank",
+                "text",
+                "like_count",
+                "reply_count",
+                "published_at_utc",
+                "comment_language",
+                "is_english",
+                "sentiment_compound",
+                "sentiment_label"
+            ],
+            "primary_key": [
+                "comment_id",
+                "source",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 8,
+            "target_table": "comment_states",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\comment_states.csv",
+            "expected_records": 35538,
+            "expected_columns": 5,
+            "expected_null_values": 95,
+            "expected_file_size": 2017225,
+            "sha256": "8a18584df13d5e163ffd7cf1e1ec75af95bfe2e998d8eb8a6dcfffa117084f8a",
+            "target_columns": [
+                "video_id",
+                "extraction_date",
+                "last_pull_utc",
+                "last_comment_count",
+                "status"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        {
+            "load_order": 9,
+            "target_table": "control_matches",
+            "file_path": "C:\\TrendLens\\outputs\\transformed_data_final\\control_matches.csv",
+            "expected_records": 12636,
+            "expected_columns": 20,
+            "expected_null_values": 12636,
+            "expected_file_size": 3283574,
+            "sha256": "8513c0961febe7d2c4204865758069f3a2702c361862916478bb2d722ea38bc0",
+            "target_columns": [
+                "listed_video_id",
+                "control_video_id",
+                "matched_date",
+                "matched_at_utc",
+                "source_data_date",
+                "source_channel_data_date",
+                "listed_category_id",
+                "listed_published_at_utc",
+                "listed_channel_id",
+                "listed_subscriber_count",
+                "control_published_at_utc",
+                "control_channel_id",
+                "control_subscriber_count",
+                "control_channel_data_ts",
+                "publication_gap_days",
+                "subscriber_ratio",
+                "window_days",
+                "search_region",
+                "search_order",
+                "candidate_pool_size"
+            ],
+            "primary_key": [
+                "listed_video_id",
+                "control_video_id"
+            ]
+        }
+    ],
+    "expected_record_counts": {
+        "categories": 32,
+        "channels": 11071,
+        "videos": 22829,
+        "channel_snapshots": 11144,
+        "trending_snapshots": 63187,
+        "control_snapshots": 3182,
+        "comments": 4772618,
+        "comment_states": 35538,
+        "control_matches": 12636
+    },
+    "expected_null_counts": {
+        "categories": 0,
+        "channels": 4051,
+        "videos": 6102,
+        "channel_snapshots": 0,
+        "trending_snapshots": 69690,
+        "control_snapshots": 2316,
+        "comments": 6981536,
+        "comment_states": 95,
+        "control_matches": 12636
+    },
+    "primary_key_registry": {
+        "categories": [
+            "category_id"
+        ],
+        "channels": [
+            "channel_id"
+        ],
+        "videos": [
+            "video_id"
+        ],
+        "channel_snapshots": [
+            "channel_id",
+            "extraction_date",
+            "source"
+        ],
+        "trending_snapshots": [
+            "video_id",
+            "extraction_date",
+            "region"
+        ],
+        "control_snapshots": [
+            "video_id",
+            "extraction_date"
+        ],
+        "comments": [
+            "comment_id",
+            "source",
+            "extraction_date"
+        ],
+        "comment_states": [
+            "video_id",
+            "extraction_date"
+        ],
+        "control_matches": [
+            "listed_video_id",
+            "control_video_id"
+        ]
+    },
+    "foreign_key_registry": {
+        "categories": [],
+        "channels": [],
+        "videos": [
+            {
+                "Child Table": "videos",
+                "Foreign Key": "category_id",
+                "Parent Table": "categories",
+                "Referenced Key": "category_id"
+            },
+            {
+                "Child Table": "videos",
+                "Foreign Key": "channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            }
+        ],
+        "channel_snapshots": [
+            {
+                "Child Table": "channel_snapshots",
+                "Foreign Key": "channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            }
+        ],
+        "trending_snapshots": [
+            {
+                "Child Table": "trending_snapshots",
+                "Foreign Key": "observed_channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            },
+            {
+                "Child Table": "trending_snapshots",
+                "Foreign Key": "video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            },
+            {
+                "Child Table": "trending_snapshots",
+                "Foreign Key": "observed_category_id",
+                "Parent Table": "categories",
+                "Referenced Key": "category_id"
+            }
+        ],
+        "control_snapshots": [
+            {
+                "Child Table": "control_snapshots",
+                "Foreign Key": "observed_channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            },
+            {
+                "Child Table": "control_snapshots",
+                "Foreign Key": "video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            },
+            {
+                "Child Table": "control_snapshots",
+                "Foreign Key": "observed_category_id",
+                "Parent Table": "categories",
+                "Referenced Key": "category_id"
+            }
+        ],
+        "comments": [
+            {
+                "Child Table": "comments",
+                "Foreign Key": "video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            }
+        ],
+        "comment_states": [
+            {
+                "Child Table": "comment_states",
+                "Foreign Key": "video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            }
+        ],
+        "control_matches": [
+            {
+                "Child Table": "control_matches",
+                "Foreign Key": "control_channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            },
+            {
+                "Child Table": "control_matches",
+                "Foreign Key": "control_video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            },
+            {
+                "Child Table": "control_matches",
+                "Foreign Key": "listed_category_id",
+                "Parent Table": "categories",
+                "Referenced Key": "category_id"
+            },
+            {
+                "Child Table": "control_matches",
+                "Foreign Key": "listed_channel_id",
+                "Parent Table": "channels",
+                "Referenced Key": "channel_id"
+            },
+            {
+                "Child Table": "control_matches",
+                "Foreign Key": "listed_video_id",
+                "Parent Table": "videos",
+                "Referenced Key": "video_id"
+            }
+        ]
+    },
+    "evidence_paths": {
+        "schema_definition": "C:\\TrendLens\\outputs\\validation_reports\\final_data_cleaning\\data_transformation\\final_target_schema_definition.csv",
+        "primary_keys": "C:\\TrendLens\\outputs\\validation_reports\\final_data_cleaning\\data_transformation\\final_target_primary_keys.csv",
+        "foreign_keys": "C:\\TrendLens\\outputs\\validation_reports\\final_data_cleaning\\data_transformation\\final_target_foreign_keys.csv",
+        "completed_loading_manifest": "C:\\TrendLens\\outputs\\validation_reports\\data_loading\\loading_execution\\full_loading\\completed_loading_manifest.csv",
+        "column_null_reconciliation": "C:\\TrendLens\\outputs\\validation_reports\\data_loading\\loading_verification\\postloading_reconciliation\\postloading_null_reconciliation.csv",
+        "expected_video_temporal_exceptions": "C:\\TrendLens\\outputs\\validation_reports\\final_data_cleaning\\final_schema_validation\\constraint_business_rule_validation\\final_video_temporal_exceptions.csv",
+        "expected_comment_temporal_exceptions": "C:\\TrendLens\\outputs\\validation_reports\\final_data_cleaning\\final_schema_validation\\constraint_business_rule_validation\\final_comment_temporal_exceptions.csv",
+        "temporal_exception_reconciliation": "C:\\TrendLens\\outputs\\validation_reports\\data_loading\\loading_verification\\temporal_exception_reconciliation\\temporal_exception_reconciliation_summary.csv",
+        "final_loaded_table_inventory": "C:\\TrendLens\\outputs\\validation_reports\\data_loading\\loading_verification\\final_loading_report\\final_loaded_table_inventory.csv"
+    },
+    "research_data_loaded": true,
+    "constraints_active": true,
+    "ready_for_database_validation": true,
+    "ready_for_loading_execution": false,
+    "full_field_level_reconciliation_completed": false,
+    "query_performance_validation_completed": false,
+    "next_stage": "9 \u2014 Final Database Validation"
+}

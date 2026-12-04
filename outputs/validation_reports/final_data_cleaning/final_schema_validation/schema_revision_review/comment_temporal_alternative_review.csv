@@ -1,0 +1,6 @@
+Option,Proposed Treatment,Preserves All Observations,Preserves Original Values,Limitation,Recommendation
+A,Retain strict CHECK and remove exceptions,False,True,Loss of 159 source observations,REJECT
+B,Modify extraction dates,True,False,Changes original collection metadata,REJECT
+C,Introduce a fixed 15-minute tolerance,True,True,Arbitrary tolerance without source justification,REJECT
+D,Replace strict CHECK with diagnostic validation,True,True,Requires explicit decision on collection semantics,CONDITIONALLY RECOMMENDED
+E,Introduce actual comment retrieval timestamps,True,True,Actual retrieval timestamps unavailable,FUTURE IMPROVEMENT

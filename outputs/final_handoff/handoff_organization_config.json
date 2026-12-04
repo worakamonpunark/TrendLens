@@ -1,0 +1,348 @@
+{
+    "generated_at_utc": "2026-11-29T16:29:26.235769+00:00",
+    "database": "youtube_research",
+    "schema": "youtube",
+    "postgresql_major_version": 18,
+    "package_root": ".",
+    "database_backup": {
+        "relative_path": "01_Database_Backup\\youtube_research_20261129_161521_617050.dump",
+        "format": "PostgreSQL custom archive",
+        "sha256": "1fc54941e0d801f904dd71e3e6580cabc689c3d10cb09c563603bbb24296c434",
+        "size_bytes": 317123255,
+        "restoration_verified": true
+    },
+    "database_structure": {
+        "tables": 9,
+        "columns": 101,
+        "records": 4932237,
+        "constraints": 147,
+        "indexes": 27,
+        "fully_reconciled_field_values": 68915909,
+        "documented_temporal_exceptions": 160
+    },
+    "directories": {
+        "Database Backup": "01_Database_Backup",
+        "Database Design": "02_Database_Design",
+        "SQL Scripts": "03_SQL_Scripts",
+        "Validated Datasets": "04_Validated_Datasets",
+        "Validation Reports": "05_Validation_Reports",
+        "Implementation Notebooks": "06_Implementation_Notebooks",
+        "User Guide": "07_User_Guide"
+    },
+    "validated_datasets": [
+        {
+            "table": "categories",
+            "relative_path": "04_Validated_Datasets\\categories.csv",
+            "records": 32,
+            "columns": [
+                "category_id",
+                "category_name"
+            ],
+            "primary_key": [
+                "category_id"
+            ],
+            "sha256": "6166b596209b1456d39f37e0962f9f53e040ef02a97175f72fdc2b0bdf028d76"
+        },
+        {
+            "table": "channels",
+            "relative_path": "04_Validated_Datasets\\channels.csv",
+            "records": 11071,
+            "columns": [
+                "channel_id",
+                "channel_url",
+                "channel_title",
+                "custom_url",
+                "channel_created_at_utc",
+                "country"
+            ],
+            "primary_key": [
+                "channel_id"
+            ],
+            "sha256": "a5aa60522c81010efa4251e6958a2280f66cf1b2870c0e313d08c581f5c2518c"
+        },
+        {
+            "table": "videos",
+            "relative_path": "04_Validated_Datasets\\videos.csv",
+            "records": 22829,
+            "columns": [
+                "video_id",
+                "title",
+                "description",
+                "tags",
+                "video_url",
+                "channel_id",
+                "category_id",
+                "published_at_utc",
+                "language",
+                "duration_sec",
+                "definition",
+                "has_caption",
+                "live_broadcast",
+                "made_for_kids",
+                "paid_placement"
+            ],
+            "primary_key": [
+                "video_id"
+            ],
+            "sha256": "c169ed7f72ab036d9380c647e38b881fc82b0f035dd72ba9d5fc64719faf2e46"
+        },
+        {
+            "table": "channel_snapshots",
+            "relative_path": "04_Validated_Datasets\\channel_snapshots.csv",
+            "records": 11144,
+            "columns": [
+                "channel_id",
+                "extraction_date",
+                "source",
+                "subscriber_count",
+                "channel_view_count",
+                "channel_video_count",
+                "subscribers_hidden"
+            ],
+            "primary_key": [
+                "channel_id",
+                "extraction_date",
+                "source"
+            ],
+            "sha256": "64df343bc3fa4872592ee42ee951e271060c7e282fcd5ff368fa54d19411f2e2"
+        },
+        {
+            "table": "trending_snapshots",
+            "relative_path": "04_Validated_Datasets\\trending_snapshots.csv",
+            "records": 63187,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "region",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "rank",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "rank_change",
+                "is_new_entrant",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date",
+                "region"
+            ],
+            "sha256": "b616ddb2c7038565751361bb40897ea25722ac9fd70dcd0e1c82d00e85ba8389"
+        },
+        {
+            "table": "control_snapshots",
+            "relative_path": "04_Validated_Datasets\\control_snapshots.csv",
+            "records": 3182,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ],
+            "sha256": "ccf2c5b20d481f80b6f3b306de5bdc338f0eb2fb4cb0cb6ab51c2e6611dff1d7"
+        },
+        {
+            "table": "comments",
+            "relative_path": "04_Validated_Datasets\\comments.csv",
+            "records": 4772618,
+            "columns": [
+                "comment_id",
+                "video_id",
+                "extraction_date",
+                "region",
+                "source",
+                "comment_rank",
+                "text",
+                "like_count",
+                "reply_count",
+                "published_at_utc",
+                "comment_language",
+                "is_english",
+                "sentiment_compound",
+                "sentiment_label"
+            ],
+            "primary_key": [
+                "comment_id",
+                "source",
+                "extraction_date"
+            ],
+            "sha256": "546ffd486d162d79be02af85823a1b0514947c96078fd230d6ab89b092c8d988"
+        },
+        {
+            "table": "comment_states",
+            "relative_path": "04_Validated_Datasets\\comment_states.csv",
+            "records": 35538,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "last_pull_utc",
+                "last_comment_count",
+                "status"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ],
+            "sha256": "8a18584df13d5e163ffd7cf1e1ec75af95bfe2e998d8eb8a6dcfffa117084f8a"
+        },
+        {
+            "table": "control_matches",
+            "relative_path": "04_Validated_Datasets\\control_matches.csv",
+            "records": 12636,
+            "columns": [
+                "listed_video_id",
+                "control_video_id",
+                "matched_date",
+                "matched_at_utc",
+                "source_data_date",
+                "source_channel_data_date",
+                "listed_category_id",
+                "listed_published_at_utc",
+                "listed_channel_id",
+                "listed_subscriber_count",
+                "control_published_at_utc",
+                "control_channel_id",
+                "control_subscriber_count",
+                "control_channel_data_ts",
+                "publication_gap_days",
+                "subscriber_ratio",
+                "window_days",
+                "search_region",
+                "search_order",
+                "candidate_pool_size"
+            ],
+            "primary_key": [
+                "listed_video_id",
+                "control_video_id"
+            ],
+            "sha256": "8513c0961febe7d2c4204865758069f3a2702c361862916478bb2d722ea38bc0"
+        }
+    ],
+    "registered_deliverable_files": 167,
+    "registered_deliverable_size_bytes": 1285713932,
+    "registered_deliverable_size_mib": 1226.15,
+    "deliverable_manifest": "deliverable_manifest.csv",
+    "all_registered_files_verified": true,
+    "notebook_collection_complete": true,
+    "unregistered_files": 161,
+    "organization_checks_passed": 14,
+    "organization_checks_total": 14,
+    "organization_completed": true,
+    "user_guide_completed": true,
+    "analytical_handoff_completed": true,
+    "final_notebook_refresh_completed": false,
+    "notebook_privacy_review_completed": false,
+    "final_package_verified": true,
+    "ready_for_user_guide": true,
+    "ready_for_final_delivery": false,
+    "next_stage": "Save and refresh Notebook 08, complete manual privacy review, and finalize delivery.",
+    "implementation_notebook_count": 8,
+    "implementation_notebook_size_bytes": 7652755,
+    "notebook_privacy_screening_completed": true,
+    "potential_credential_flags": 0,
+    "local_absolute_path_flags": 1,
+    "implementation_notebooks": [
+        {
+            "relative_path": "06_Implementation_Notebooks/01_Data_Exploration.ipynb",
+            "filename": "01_Data_Exploration.ipynb",
+            "description": "Data Exploration",
+            "sha256": "eeee04bde0ccc084e43959ab749f74260fce9d295716d3102313a010c05cec19",
+            "size_bytes": 371310
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/02_Relational_Database_Design.ipynb",
+            "filename": "02_Relational_Database_Design.ipynb",
+            "description": "Relational Database Design",
+            "sha256": "0ab87ab02e78b650ea19a2876fad3f98d52838ee76f2dfeaabc0c525afaf77ef",
+            "size_bytes": 92995
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/03_Schema_Validation.ipynb",
+            "filename": "03_Schema_Validation.ipynb",
+            "description": "Schema Validation",
+            "sha256": "67bf8c99f71f438a93b478f900ae9ab6a4350202b85c16447023f17b2c94613e",
+            "size_bytes": 876987
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/04_PostgreSQL_Implementation.ipynb",
+            "filename": "04_PostgreSQL_Implementation.ipynb",
+            "description": "PostgreSQL Implementation",
+            "sha256": "003e9f0a9eb4846266e366f3998d6f408229dbd7ae187ad86f35f032293ec85b",
+            "size_bytes": 2408200
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/05_Final_Data_Cleaning.ipynb",
+            "filename": "05_Final_Data_Cleaning.ipynb",
+            "description": "Final Data Cleaning",
+            "sha256": "491e903d55a3e5d18f382dc9bee501eed7a6173f19b42c353984fa8e9607c283",
+            "size_bytes": 2816082
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/06_Data_Loading.ipynb",
+            "filename": "06_Data_Loading.ipynb",
+            "description": "Data Loading",
+            "sha256": "cab87a38becf3b157b276658c3b530b8b6c12737163d8fa9f46f9fd0160f9fae",
+            "size_bytes": 346756
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/07_Database_Validation.ipynb",
+            "filename": "07_Database_Validation.ipynb",
+            "description": "Database Validation",
+            "sha256": "912e0481ef656edba4c5e880034bd3a7cbf6d023783fada445c2fa70406011fd",
+            "size_bytes": 366111
+        },
+        {
+            "relative_path": "06_Implementation_Notebooks/08_Database_Backup_and_Handoff.ipynb",
+            "filename": "08_Database_Backup_and_Handoff.ipynb",
+            "description": "Database Backup and Handoff",
+            "sha256": "1d16697f0eaab05fa9ef7f7db2d8dffa638d13ecfa9500ce30f3af8b20ab5124",
+            "size_bytes": 374314
+        }
+    ],
+    "user_guide_deliverables": [
+        "07_User_Guide/DATABASE_RESTORATION_GUIDE.md",
+        "07_User_Guide/DATABASE_USER_GUIDE.md",
+        "07_User_Guide/ANALYTICAL_HANDOFF.md",
+        "07_User_Guide/STARTER_ANALYTICAL_QUERIES.sql",
+        "README.md",
+        "07_User_Guide/DATABASE_TABLE_GUIDE.csv"
+    ],
+    "starter_sql_query_count": 10,
+    "starter_sql_examples_executed": true,
+    "portable_restoration_instructions_provided": true,
+    "historical_notebook_paths_retained": true,
+    "ready_for_final_package_verification": true,
+    "technical_verification_completed_at_utc": "2026-11-29T16:32:06.598186+00:00",
+    "verified_deliverable_files": 167,
+    "starter_sql_queries_passed": 10,
+    "missing_registered_files": 0,
+    "unexpected_unregistered_files": 0,
+    "final_package_verification_checks": 20,
+    "passed_final_package_verification_checks": 20,
+    "database_engineering_completed": true,
+    "technical_package_verified": true,
+    "manual_privacy_review_completed": false,
+    "ready_for_downstream_analysis": true
+}

@@ -1,0 +1,10 @@
+Target Table,Expected Current Records,Actual Current Records,Expected Loading Records,Status
+categories,0,0,32,PASS
+channels,0,0,11071,PASS
+videos,0,0,22829,PASS
+channel_snapshots,0,0,11144,PASS
+trending_snapshots,0,0,63187,PASS
+control_snapshots,0,0,3182,PASS
+comments,0,0,4772618,PASS
+comment_states,0,0,35538,PASS
+control_matches,0,0,12636,PASS

@@ -1,0 +1,100 @@
+Table,Column,PostgreSQL Type,Nullable,Column Position
+categories,category_id,INTEGER,NO,1
+categories,category_name,TEXT,NO,2
+channel_snapshots,channel_id,TEXT,NO,1
+channel_snapshots,extraction_date,DATE,NO,2
+channel_snapshots,source,TEXT,NO,3
+channel_snapshots,subscriber_count,BIGINT,YES,4
+channel_snapshots,channel_view_count,BIGINT,NO,5
+channel_snapshots,channel_video_count,BIGINT,NO,6
+channel_snapshots,subscribers_hidden,BOOLEAN,NO,7
+channels,channel_id,TEXT,NO,1
+channels,channel_url,TEXT,NO,2
+channels,channel_title,TEXT,NO,3
+channels,custom_url,TEXT,YES,4
+channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,NO,5
+channels,country,TEXT,YES,6
+comment_states,video_id,TEXT,NO,1
+comment_states,extraction_date,DATE,NO,2
+comment_states,last_pull_utc,TIMESTAMP WITH TIME ZONE,NO,3
+comment_states,last_comment_count,BIGINT,YES,4
+comment_states,status,TEXT,NO,5
+comments,comment_id,TEXT,NO,1
+comments,video_id,TEXT,NO,2
+comments,extraction_date,DATE,NO,3
+comments,region,TEXT,YES,4
+comments,source,TEXT,NO,5
+comments,comment_rank,INTEGER,NO,6
+comments,text,TEXT,NO,7
+comments,like_count,BIGINT,NO,8
+comments,reply_count,BIGINT,NO,9
+comments,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,10
+comments,comment_language,TEXT,YES,11
+comments,is_english,BOOLEAN,YES,12
+comments,sentiment_compound,DOUBLE PRECISION,YES,13
+comments,sentiment_label,TEXT,YES,14
+control_matches,listed_video_id,TEXT,NO,1
+control_matches,control_video_id,TEXT,NO,2
+control_matches,matched_date,DATE,NO,3
+control_matches,matched_at_utc,TIMESTAMP WITH TIME ZONE,NO,4
+control_matches,source_data_date,DATE,NO,5
+control_matches,source_channel_data_date,DATE,NO,6
+control_matches,listed_category_id,INTEGER,NO,7
+control_matches,listed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,8
+control_matches,listed_channel_id,TEXT,NO,9
+control_matches,listed_subscriber_count,BIGINT,NO,10
+control_matches,control_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,11
+control_matches,control_channel_id,TEXT,NO,12
+control_matches,control_subscriber_count,BIGINT,NO,13
+control_matches,control_channel_data_ts,TIMESTAMP WITHOUT TIME ZONE,NO,14
+control_matches,publication_gap_days,DOUBLE PRECISION,NO,15
+control_matches,subscriber_ratio,DOUBLE PRECISION,NO,16
+control_matches,window_days,INTEGER,NO,17
+control_matches,search_region,TEXT,YES,18
+control_matches,search_order,TEXT,NO,19
+control_matches,candidate_pool_size,INTEGER,NO,20
+control_snapshots,video_id,TEXT,NO,1
+control_snapshots,extraction_date,DATE,NO,2
+control_snapshots,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,NO,3
+control_snapshots,observed_channel_id,TEXT,NO,4
+control_snapshots,observed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,5
+control_snapshots,view_count,BIGINT,NO,6
+control_snapshots,like_count,BIGINT,YES,7
+control_snapshots,comment_count,BIGINT,YES,8
+control_snapshots,age_days,DOUBLE PRECISION,NO,9
+control_snapshots,views_per_day,DOUBLE PRECISION,NO,10
+control_snapshots,engagement_rate,DOUBLE PRECISION,YES,11
+control_snapshots,like_ratio,DOUBLE PRECISION,YES,12
+control_snapshots,daily_view_gain,BIGINT,YES,13
+trending_snapshots,video_id,TEXT,NO,1
+trending_snapshots,extraction_date,DATE,NO,2
+trending_snapshots,region,TEXT,NO,3
+trending_snapshots,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,NO,4
+trending_snapshots,observed_channel_id,TEXT,NO,5
+trending_snapshots,observed_published_at_utc,TIMESTAMP WITH TIME ZONE,NO,6
+trending_snapshots,rank,INTEGER,NO,7
+trending_snapshots,view_count,BIGINT,NO,8
+trending_snapshots,like_count,BIGINT,YES,9
+trending_snapshots,comment_count,BIGINT,YES,10
+trending_snapshots,age_days,DOUBLE PRECISION,NO,11
+trending_snapshots,views_per_day,DOUBLE PRECISION,NO,12
+trending_snapshots,engagement_rate,DOUBLE PRECISION,YES,13
+trending_snapshots,like_ratio,DOUBLE PRECISION,YES,14
+trending_snapshots,daily_view_gain,BIGINT,YES,15
+trending_snapshots,rank_change,INTEGER,YES,16
+trending_snapshots,is_new_entrant,BOOLEAN,YES,17
+videos,video_id,TEXT,NO,1
+videos,title,TEXT,NO,2
+videos,description,TEXT,YES,3
+videos,tags,TEXT,YES,4
+videos,video_url,TEXT,NO,5
+videos,channel_id,TEXT,NO,6
+videos,category_id,INTEGER,NO,7
+videos,published_at_utc,TIMESTAMP WITH TIME ZONE,NO,8
+videos,language,TEXT,NO,9
+videos,duration_sec,INTEGER,NO,10
+videos,definition,TEXT,NO,11
+videos,has_caption,BOOLEAN,NO,12
+videos,live_broadcast,TEXT,NO,13
+videos,made_for_kids,BOOLEAN,NO,14
+videos,paid_placement,BOOLEAN,NO,15

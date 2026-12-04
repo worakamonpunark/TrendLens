@@ -1,0 +1,11 @@
+Validation Category,Total Checks,Passed Checks,Warning Checks,Failed Checks,Status
+Target Table Transformation,9,9,0,0,PASS
+Column Validation,9,9,0,0,PASS
+Data Type Transformation,99,99,0,0,PASS
+Data Type Validation,99,99,0,0,PASS
+Nullability Validation,99,99,0,0,PASS
+Primary Key Validation,9,9,0,0,PASS
+Foreign Key Validation,14,14,0,0,PASS
+Domain Constraint Validation,36,36,0,0,PASS
+Cross-Field Constraint Validation,11,10,1,0,PASS WITH WARNINGS
+Business Rule Validation,8,8,0,0,PASS

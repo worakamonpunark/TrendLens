@@ -1,0 +1,11 @@
+Step,Milestone,Status
+1,Data Extraction Code Review,COMPLETE
+2,Dataset Loading and Inventory,COMPLETE
+3,Data Exploration,COMPLETE
+4,Relational Database Design,COMPLETE
+5,Entity Relationship Diagram,COMPLETE
+6,Schema Validation,COMPLETE
+7,PostgreSQL Implementation,COMPLETE
+8,"Final Data Cleaning, Transformation and Loading",COMPLETE WITH DOCUMENTED WARNINGS
+9,Database Validation,COMPLETE WITH DOCUMENTED WARNINGS
+10,Database Backup and Analytical Handoff,TECHNICAL VERIFICATION COMPLETE

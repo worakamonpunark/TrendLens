@@ -1,0 +1,14 @@
+Validation Check,Status
+All nine primary datasets assessed,PASS
+All source records assessed,PASS
+Structured duplicate verification passed,PASS
+Comment duplicate verification passed,PASS
+Cross-source overlap verification passed,PASS
+Within-source duplicate observations investigated,PASS
+Cross-source overlapping observations investigated,PASS
+No conflicting video identities in within-source duplicates,PASS
+No conflicting video identities in cross-source duplicates,PASS
+All overlapping comments associated with shared videos,PASS
+Proposed composite key has no remaining conflicts,PASS
+Proposed key preserves all comment observations,PASS
+All findings have recommended actions,PASS

@@ -1,0 +1,10 @@
+Dataset Key,Original Records,Cleaned Records,New NULL Values,Cleaning Status,Expected Records,Records Removed,Record Preservation (%),Expected Missing Values,Missing Value Difference,Reconciliation Status
+categories,32,32,0,PASS,32,0,100.0,0,0,PASS
+trending_channels,10255,10255,3871,PASS,10255,0,100.0,3871,0,PASS
+trending_videos,63187,63187,83974,PASS,63187,0,100.0,83974,0,PASS
+comment_states,35538,35538,95,PASS,35538,0,100.0,95,0,PASS
+control_channels,889,889,195,PASS,889,0,100.0,195,0,PASS
+control_videos,3182,3182,14255,PASS,3182,0,100.0,14255,0,PASS
+control_matches,12636,12636,12636,PASS,12636,0,100.0,12636,0,PASS
+trending_comments,4261190,4261190,5964418,PASS,4261190,0,100.0,5964418,0,PASS
+control_comments,511428,511428,1017118,PASS,511428,0,100.0,1017118,0,PASS

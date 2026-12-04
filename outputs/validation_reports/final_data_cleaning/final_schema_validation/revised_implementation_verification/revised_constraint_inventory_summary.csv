@@ -1,0 +1,5 @@
+Constraint Type,Actual Count,Expected Count,Validation Status
+CHECK,45,45,PASS
+FOREIGN KEY,16,16,PASS
+NOT NULL,77,77,PASS
+PRIMARY KEY,9,9,PASS

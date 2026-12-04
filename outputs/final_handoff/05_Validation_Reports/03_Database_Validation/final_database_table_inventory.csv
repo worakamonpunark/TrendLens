@@ -1,0 +1,10 @@
+Target Table,Expected Records,Actual Records,Columns,Primary Key,Table Size (Bytes),Index Size (Bytes),Total Size (Bytes),Status,Table Size (MiB),Index Size (MiB),Total Size (MiB)
+categories,32,32,2,category_id,16384,16384,32768,PASS,0.0156,0.0156,0.0312
+channels,11071,11071,6,channel_id,1785856,688128,2473984,PASS,1.7031,0.6562,2.3594
+videos,22829,22829,15,video_id,28991488,2072576,31064064,PASS,27.6484,1.9766,29.625
+channel_snapshots,11144,11144,7,"channel_id, extraction_date, source",1392640,1122304,2514944,PASS,1.3281,1.0703,2.3984
+trending_snapshots,63187,63187,18,"video_id, extraction_date, region",12140544,6316032,18456576,PASS,11.5781,6.0234,17.6016
+control_snapshots,3182,3182,14,"video_id, extraction_date",638976,376832,1015808,PASS,0.6094,0.3594,0.9688
+comments,4772618,4772618,14,"comment_id, source, extraction_date",1029709824,448036864,1477746688,PASS,982.0078,427.2812,1409.2891
+comment_states,35538,35538,5,"video_id, extraction_date",2473984,1638400,4112384,PASS,2.3594,1.5625,3.9219
+control_matches,12636,12636,20,"listed_video_id, control_video_id",3194880,1490944,4685824,PASS,3.0469,1.4219,4.4688

@@ -1,0 +1,13 @@
+category_name,video_length_3,videos,xlmr_mean,xlmr_negative,vader_mean,enough_videos
+Entertainment,under 5 min,36,0.083,0.308,0.213,True
+Entertainment,5-15 min,16,-0.157,0.506,0.068,False
+Entertainment,over 15 min,31,-0.096,0.39,0.143,True
+Gaming,under 5 min,45,-0.065,0.358,0.111,True
+Gaming,5-15 min,133,-0.109,0.406,0.15,True
+Gaming,over 15 min,619,-0.038,0.358,0.166,True
+Music,under 5 min,90,0.304,0.202,0.243,True
+Music,5-15 min,13,0.315,0.208,0.402,False
+Music,over 15 min,3,0.687,0.0,0.622,False
+People & Blogs,under 5 min,14,0.145,0.286,0.264,False
+People & Blogs,5-15 min,8,-0.115,0.425,0.134,False
+People & Blogs,over 15 min,28,-0.073,0.371,0.156,False

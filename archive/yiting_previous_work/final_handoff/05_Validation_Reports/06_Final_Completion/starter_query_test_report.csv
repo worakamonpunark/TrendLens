@@ -1,0 +1,11 @@
+Query,Database,Returned Rows,Elapsed Seconds,Transaction Mode,Status
+Q01 — Database Table Inventory,youtube_research_restore_test_20261126_234713_104639,9,0.0022,READ ONLY,PASS
+Q02 — Trending Observation Coverage,youtube_research_restore_test_20261126_234713_104639,14,0.0304,READ ONLY,PASS
+Q03 — Regional Trending Observations,youtube_research_restore_test_20261126_234713_104639,24,0.037,READ ONLY,PASS
+Q04 — Historical Category Distribution,youtube_research_restore_test_20261126_234713_104639,14,0.0309,READ ONLY,PASS
+Q05 — Control Observation Coverage,youtube_research_restore_test_20261126_234713_104639,5,0.003,READ ONLY,PASS
+Q06 — Comment Observations and Unique Comments,youtube_research_restore_test_20261126_234713_104639,2,5.1556,READ ONLY,PASS
+Q07 — Sentiment Coverage by Source,youtube_research_restore_test_20261126_234713_104639,2,0.1703,READ ONLY,PASS
+Q08 — Control Matching Distribution,youtube_research_restore_test_20261126_234713_104639,5,0.0028,READ ONLY,PASS
+Q09 — Videos Observed in Both Populations,youtube_research_restore_test_20261126_234713_104639,8,0.0065,READ ONLY,PASS
+Q10 — Trending Observations with Video Metadata,youtube_research_restore_test_20261126_234713_104639,100,0.1099,READ ONLY,PASS

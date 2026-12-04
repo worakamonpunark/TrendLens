@@ -1,0 +1,9 @@
+Rule ID,Dataset Key,Rule Description,Evaluation Unit,Total Evaluations,Passed Evaluations,Violation Records,Violation Rate (%),Assessment Method,Assessment Status
+BR-01,control_matches,Each listed video has at most five matched control videos,LISTED VIDEO,2636,2636,0,0.0,IN-MEMORY ASSESSMENT,PASS
+BR-02,control_matches,Matched control videos come from distinct channels,LISTED VIDEO,2636,2636,0,0.0,IN-MEMORY ASSESSMENT,PASS
+BR-03,control_matches,Listed videos exist in trending observations,MATCH RECORD,12636,12636,0,0.0,IN-MEMORY ASSESSMENT,PASS
+BR-04,control_matches,Matched control videos exist in control observations,MATCH RECORD,12636,12636,0,0.0,IN-MEMORY ASSESSMENT,PASS
+BR-05,trending_comments,Trending comments reference trending videos,COMMENT RECORD,4261190,4261190,0,0.0,REUSE COMBINED COMMENT SCAN,PASS
+BR-06,control_comments,Control comments reference control videos,COMMENT RECORD,511428,511428,0,0.0,REUSE COMBINED COMMENT SCAN,PASS
+BR-07,comment_states,Comment states reference trending videos,COMMENT STATE RECORD,35538,35538,0,0.0,IN-MEMORY ASSESSMENT,PASS
+BR-08,trending_videos,Trending video ranks remain within 1 and 200,TRENDING OBSERVATION,63187,63187,0,0.0,IN-MEMORY ASSESSMENT,PASS

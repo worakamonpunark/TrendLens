@@ -1,0 +1,11 @@
+Rule ID,Metadata Component,Selection Rule
+CM-01,Entity Identification,Group records by the original entity identifier.
+CM-02,Observation Recency,Select the latest valid observation using comparable collection timestamps or dates.
+CM-03,Required Metadata,Select records satisfying required field and referential integrity requirements.
+CM-04,Optional Metadata,Preserve NULL values in the selected canonical record rather than combining unrelated observations.
+CM-05,Same-time Conflicts,Document conflicting values and apply a deterministic tie-breaking rule.
+CM-06,Historical Channel Identity,Preserve observed_channel_id in video snapshots.
+CM-07,Historical Publication Time,Preserve observed_published_at_utc in video snapshots.
+CM-08,Dynamic Metrics,Preserve changing metrics in observation tables.
+CM-09,Research Source,Do not assign permanent trending or control roles to unified entities.
+CM-10,Metadata Traceability,Record canonical selection provenance and preserve original source files.

@@ -1,0 +1,4 @@
+Validation Category,Expected Rules,Processing Method,Validation Status
+Domain Constraints,36,Structured / Chunk-based,PENDING
+Cross-field Rules,11,Structured / Chunk-based,PENDING
+Business Rules,8,Cross-table / Aggregation,PENDING

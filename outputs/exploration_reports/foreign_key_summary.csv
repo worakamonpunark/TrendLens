@@ -1,0 +1,12 @@
+Child Dataset,Foreign Key,Parent Dataset,Referenced Key,Total Records,Null FK Records,Orphan Records,Unique Unmatched IDs,Validation
+Trending Videos,channel_id,Trending Channels,channel_id,63187,0,0,0,PASS
+Trending Videos,category_id,Trending Categories,category_id,63187,0,0,0,PASS
+Control Videos,channel_id,Control Channels,channel_id,3182,0,0,0,PASS
+Control Videos,category_id,Trending Categories,category_id,3182,0,0,0,PASS
+Trending Comments,video_id,Trending Videos,video_id,4261190,0,0,0,PASS
+Control Comments,video_id,Control Videos,video_id,511428,0,0,0,PASS
+Trending Comment State,video_id,Trending Videos,video_id,35538,0,0,0,PASS
+Control Matches,listed_video_id,Trending Videos,video_id,12636,0,0,0,PASS
+Control Matches,control_video_id,Control Videos,video_id,12636,0,0,0,PASS
+Control Matches,listed_channel_id,Trending Channels,channel_id,12636,0,0,0,PASS
+Control Matches,control_channel_id,Control Channels,channel_id,12636,0,0,0,PASS

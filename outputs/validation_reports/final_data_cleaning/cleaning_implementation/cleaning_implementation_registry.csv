@@ -1,0 +1,10 @@
+Dataset Key,Expected Records,Processing Method,Output File,Cleaning Status
+categories,32,IN-MEMORY,categories_cleaned.csv,CLEANED - EXPORTED
+trending_channels,10255,IN-MEMORY,trending_channels_cleaned.csv,CLEANED - EXPORTED
+trending_videos,63187,IN-MEMORY,trending_videos_cleaned.csv,CLEANED - EXPORTED
+comment_states,35538,IN-MEMORY,comment_states_cleaned.csv,CLEANED - EXPORTED
+control_channels,889,IN-MEMORY,control_channels_cleaned.csv,CLEANED - EXPORTED
+control_videos,3182,IN-MEMORY,control_videos_cleaned.csv,CLEANED - EXPORTED
+control_matches,12636,IN-MEMORY,control_matches_cleaned.csv,CLEANED - EXPORTED
+trending_comments,4261190,CHUNK-BASED,trending_comments_cleaned.csv,CLEANED - EXPORTED
+control_comments,511428,CHUNK-BASED,control_comments_cleaned.csv,CLEANED - EXPORTED

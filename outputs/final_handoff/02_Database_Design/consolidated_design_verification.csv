@@ -1,0 +1,107 @@
+Stage,Validation Check,Passed,Status
+Table Overview,All nine target tables represented,True,PASS
+Table Overview,Table names are unique,True,PASS
+Table Overview,All table purposes defined,True,PASS
+Table Overview,All observational grains defined,True,PASS
+Table Overview,Final field count reconciled,True,PASS
+Table Overview,Final foreign key count reconciled,True,PASS
+Table Overview,Required field count reconciled,True,PASS
+Table Overview,Nullable field count reconciled,True,PASS
+Table Overview,Required and nullable fields reconcile per table,True,PASS
+Table Overview,Single-column primary keys reconciled,True,PASS
+Table Overview,Composite primary keys reconciled,True,PASS
+Table Overview,Final expected record count reconciled,True,PASS
+Table Overview,Functional layer record counts reconciled,True,PASS
+Table Overview,All primary key columns exist in target tables,True,PASS
+Table Overview,Revised comment primary key preserved,True,PASS
+Detailed Table Schema,All nine tables represented,True,PASS
+Detailed Table Schema,All 101 field definitions represented,True,PASS
+Detailed Table Schema,Table-column combinations are unique,True,PASS
+Detailed Table Schema,Original column definitions preserved,True,PASS
+Detailed Table Schema,All PostgreSQL data types defined,True,PASS
+Detailed Table Schema,All primary key definitions preserved,True,PASS
+Detailed Table Schema,All foreign key relationships preserved,True,PASS
+Detailed Table Schema,Expected primary key field memberships,True,PASS
+Detailed Table Schema,Expected foreign key field memberships,True,PASS
+Detailed Table Schema,Primary key fields are not nullable,True,PASS
+Detailed Table Schema,All foreign key references defined,True,PASS
+Detailed Table Schema,Revised comment primary key preserved,True,PASS
+Detailed Table Schema,Both historical category fields included,True,PASS
+Detailed Table Schema,Expected revision annotations documented,True,PASS
+Detailed Table Schema,Exactly two new fields documented,True,PASS
+Detailed Table Schema,All individual table schemas generated,True,PASS
+Detailed Table Schema,Individual schema field counts reconciled,True,PASS
+Detailed Table Schema,Individual table field counts match registry,True,PASS
+Data Dictionary,All nine relational tables documented,True,PASS
+Data Dictionary,All 101 fields documented,True,PASS
+Data Dictionary,Table-column combinations are unique,True,PASS
+Data Dictionary,Detailed structural schema preserved,True,PASS
+Data Dictionary,All business definitions available,True,PASS
+Data Dictionary,All source datasets documented,True,PASS
+Data Dictionary,All source columns documented,True,PASS
+Data Dictionary,All mapping types documented,True,PASS
+Data Dictionary,All source lineage definitions available,True,PASS
+Data Dictionary,All source mappings reconciled,True,PASS
+Data Dictionary,All fields have source mappings,True,PASS
+Data Dictionary,All missing value treatments documented,True,PASS
+Data Dictionary,No unauthorized imputation,True,PASS
+Data Dictionary,Primary key memberships preserved,True,PASS
+Data Dictionary,Foreign key memberships preserved,True,PASS
+Data Dictionary,All revision annotations preserved,True,PASS
+Data Dictionary,Comment observation limitation documented,True,PASS
+Data Dictionary,Timestamp semantics limitation documented,True,PASS
+Data Dictionary,All individual data dictionaries generated,True,PASS
+Data Dictionary,Individual dictionary field counts reconciled,True,PASS
+Relationship Design,All 16 foreign key relationships documented,True,PASS
+Relationship Design,Relationship identifiers are unique,True,PASS
+Relationship Design,Foreign key definitions are unique,True,PASS
+Relationship Design,All physical relationships are one-to-many,True,PASS
+Relationship Design,All foreign keys are non-nullable,True,PASS
+Relationship Design,All child participation is mandatory,True,PASS
+Relationship Design,All parent participation is optional,True,PASS
+Relationship Design,Six identifying relationships documented,True,PASS
+Relationship Design,Ten non-identifying relationships documented,True,PASS
+Relationship Design,All relationship references verified,True,PASS
+Relationship Design,Both historical category relationships preserved,True,PASS
+Relationship Design,Both historical channel relationships preserved,True,PASS
+Relationship Design,Logical many-to-many relationship documented,True,PASS
+Relationship Design,Matching junction primary key preserved,True,PASS
+Relationship Design,Both matching video roles represented,True,PASS
+Relationship Design,Outgoing relationship counts reconciled,True,PASS
+Relationship Design,Incoming relationship counts reconciled,True,PASS
+Relationship Design,All business relationship definitions available,True,PASS
+Entity Relationship Diagram,Overview ERD contains all nine entities,True,PASS
+Entity Relationship Diagram,Detailed ERD contains all nine entities,True,PASS
+Entity Relationship Diagram,Overview ERD contains 28 key attributes,True,PASS
+Entity Relationship Diagram,Detailed ERD contains all 101 attributes,True,PASS
+Entity Relationship Diagram,Overview attributes match key registry,True,PASS
+Entity Relationship Diagram,Detailed attributes match target schema,True,PASS
+Entity Relationship Diagram,Overview ERD contains 16 relationships,True,PASS
+Entity Relationship Diagram,Detailed ERD contains 16 relationships,True,PASS
+Entity Relationship Diagram,Overview relationships match registry,True,PASS
+Entity Relationship Diagram,Detailed relationships match registry,True,PASS
+Entity Relationship Diagram,Six identifying relationships preserved,True,PASS
+Entity Relationship Diagram,Ten non-identifying relationships preserved,True,PASS
+Entity Relationship Diagram,Revised comment primary key preserved,True,PASS
+Entity Relationship Diagram,Both historical category fields preserved,True,PASS
+Entity Relationship Diagram,Both matching video relationships preserved,True,PASS
+Entity Relationship Diagram,All four ERD files exported successfully,True,PASS
+Loading Dependency Design,All nine target tables registered,True,PASS
+Loading Dependency Design,All table dependencies represented,True,PASS
+Loading Dependency Design,Two independent tables identified,True,PASS
+Loading Dependency Design,Seven dependent tables identified,True,PASS
+Loading Dependency Design,All 16 foreign key relationships represented,True,PASS
+Loading Dependency Design,Fourteen unique table dependencies represented,True,PASS
+Loading Dependency Design,All tables resolved by topological sorting,True,PASS
+Loading Dependency Design,No unresolved or circular dependencies,True,PASS
+Loading Dependency Design,Three dependency levels established,True,PASS
+Loading Dependency Design,All target tables included in loading sequence,True,PASS
+Loading Dependency Design,Loading sequence contains no duplicate tables,True,PASS
+Loading Dependency Design,Established loading order preserved,True,PASS
+Loading Dependency Design,All foreign key loading dependencies verified,True,PASS
+Loading Dependency Design,Expected target record count reconciled,True,PASS
+Loading Dependency Design,Expected target field count reconciled,True,PASS
+Loading Dependency Design,Dependency level record counts reconciled,True,PASS
+Loading Dependency Design,Loading execution policies documented,True,PASS
+Loading Dependency Design,All loading statuses remain pending,True,PASS
+Loading Dependency Design,Outstanding loading blocker retained,True,PASS

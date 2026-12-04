@@ -1,0 +1,4 @@
+Entity,Trending Unique IDs,Control Unique IDs,Overlapping IDs,Trending Only,Control Only,Combined Unique IDs,Trending Overlap (%),Control Overlap (%)
+Videos,21843,994,8,21835,986,22829,0.04,0.8
+Channels,10255,889,73,10182,816,11071,0.71,8.21
+Comments,4260641,511428,8212,4252429,503216,4763857,0.19,1.61

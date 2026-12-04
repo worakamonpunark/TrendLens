@@ -1,0 +1,3 @@
+Exception Type,Expected Exceptions,Actual Exceptions,Matched Exceptions,Missing Exceptions,Unexpected Exceptions,Reconciliation Status,Data Quality Severity,Treatment
+Trending Video Temporal Exception,1,1,1,0,0,PASS,WARNING,PRESERVE ORIGINAL RECORDS
+Comment Temporal Exceptions,159,159,159,0,0,PASS,WARNING,PRESERVE ORIGINAL RECORDS

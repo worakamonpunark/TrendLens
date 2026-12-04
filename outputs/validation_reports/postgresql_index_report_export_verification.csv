@@ -1,0 +1,21 @@
+Report Name,Expected Rows,Actual Rows,Rows Match,Columns Match,Status
+postgresql_existing_index_inventory,9,9,True,True,PASS
+postgresql_primary_key_index_validation,9,9,True,True,PASS
+postgresql_existing_index_summary,9,9,True,True,PASS
+postgresql_initial_fk_index_coverage,14,14,True,True,PASS
+postgresql_query_pattern_registry,17,17,True,True,PASS
+postgresql_additional_index_registry,16,16,True,True,PASS
+postgresql_additional_index_design_validation,16,16,True,True,PASS
+postgresql_index_design_summary,9,9,True,True,PASS
+postgresql_index_execution_report,16,16,True,True,PASS
+postgresql_final_index_inventory,25,25,True,True,PASS
+postgresql_additional_index_implementation_validation,16,16,True,True,PASS
+postgresql_primary_key_index_preservation,9,9,True,True,PASS
+postgresql_final_fk_index_coverage,14,14,True,True,PASS
+postgresql_query_pattern_index_coverage,17,17,True,True,PASS
+postgresql_final_index_verification_summary,10,10,True,True,PASS
+postgresql_index_sql_script_validation,7,7,True,True,PASS
+postgresql_index_sql_export_summary,1,1,True,True,PASS
+postgresql_final_index_storage_summary,9,9,True,True,PASS
+postgresql_index_implementation_executive_summary,17,17,True,True,PASS
+postgresql_index_design_methodology,11,11,True,True,PASS

@@ -1,0 +1,13 @@
+{
+    "database": "youtube_research",
+    "schema": "youtube",
+    "started_at_utc": "2026-11-29T15:27:27.307281+00:00",
+    "finished_at_utc": "2026-11-29T15:41:42.796579+00:00",
+    "elapsed_seconds": 855.4892885999288,
+    "transaction_status": "COMMITTED",
+    "transaction_committed": true,
+    "transaction_rolled_back": false,
+    "commit_attempted": true,
+    "last_loading_stage": "FINAL VERIFICATION",
+    "error": ""
+}

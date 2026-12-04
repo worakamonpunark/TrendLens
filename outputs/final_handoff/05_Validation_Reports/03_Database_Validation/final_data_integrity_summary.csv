@@ -1,0 +1,20 @@
+Validation Area,Metric,Value,Status
+Record Count Validation,Records Validated,4932237,PASS
+NULL Reconciliation,NULL Values Reconciled,7076426,PASS
+Primary Key Validation,Records Evaluated,4932237,PASS
+Primary Key Validation,NULL Primary Keys,0,PASS
+Primary Key Validation,Duplicate Primary Key Groups,0,PASS
+Foreign Key Validation,Reference Checks,5127245,PASS
+Foreign Key Validation,Orphan References,0,PASS
+NOT NULL Validation,Required Field Evaluations,44467482,PASS
+NOT NULL Validation,Required Field NULL Violations,0,PASS
+CHECK Constraint Validation,Constraint Evaluations,39052624,PASS
+CHECK Constraint Validation,FALSE Results,0,PASS
+CHECK Constraint Validation,UNKNOWN Results,2047325,ACCEPTED SQL NULL SEMANTICS
+Business Rule Validation,Rules Passing,8,PASS
+Business Rule Validation,Rule Evaluations,4351628,PASS
+Business Rule Validation,Rule Violations,0,PASS
+Source Reconciliation,Fully Matched Records,4932237,PASS
+Source Reconciliation,Field Values Covered,68915909,PASS
+Source Reconciliation,Source-only Records,0,PASS
+Source Reconciliation,Database-only Records,0,PASS

@@ -1,0 +1,26 @@
+Dataset Key,Source Column,Field Category,Proposed Treatment,Target Storage,Raw Source Retention,Assessment Status
+trending_videos,extraction_ts_et,REDUNDANT TIMEZONE FIELD,Derive from extraction_ts_utc when needed.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,channel_title,REDUNDANT ENTITY METADATA,Retrieve canonical metadata from channels.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,channel_url,REDUNDANT ENTITY METADATA,Retrieve canonical metadata from channels.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,category_name,REDUNDANT ENTITY METADATA,Retrieve category metadata from categories.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,published_at_et,REDUNDANT TIMEZONE FIELD,Derive from published_at_utc when needed.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,et_publish_day,DERIVED TIME FEATURE,Derive from publication timestamp in Eastern Time.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,et_publish_hour,DERIVED TIME FEATURE,Derive from publication timestamp in Eastern Time.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,local_publish_day,DERIVED TIME FEATURE,Derive using the applicable regional timezone.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,local_publish_hour,DERIVED TIME FEATURE,Derive using the applicable regional timezone.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,duration_min,DERIVED DURATION FEATURE,Derive from duration_sec.,NOT STORED,PRESERVE,REVIEWED
+trending_videos,duration_bucket,DERIVED DURATION FEATURE,Recalculate using documented duration bucket rules.,NOT STORED,PRESERVE,REVIEWED
+control_videos,extraction_ts_et,REDUNDANT TIMEZONE FIELD,Derive from extraction_ts_utc when needed.,NOT STORED,PRESERVE,REVIEWED
+control_videos,region,STRUCTURAL MISSINGNESS,Exclude from target schema; region is unavailable.,NOT STORED,PRESERVE,REVIEWED
+control_videos,channel_title,REDUNDANT ENTITY METADATA,Retrieve canonical metadata from channels.,NOT STORED,PRESERVE,REVIEWED
+control_videos,channel_url,REDUNDANT ENTITY METADATA,Retrieve canonical metadata from channels.,NOT STORED,PRESERVE,REVIEWED
+control_videos,category_name,REDUNDANT ENTITY METADATA,Retrieve category metadata from categories.,NOT STORED,PRESERVE,REVIEWED
+control_videos,published_at_et,REDUNDANT TIMEZONE FIELD,Derive from published_at_utc when needed.,NOT STORED,PRESERVE,REVIEWED
+control_videos,et_publish_day,DERIVED TIME FEATURE,Derive from publication timestamp in Eastern Time.,NOT STORED,PRESERVE,REVIEWED
+control_videos,et_publish_hour,DERIVED TIME FEATURE,Derive from publication timestamp in Eastern Time.,NOT STORED,PRESERVE,REVIEWED
+control_videos,local_publish_day,STRUCTURAL MISSINGNESS,Exclude because regional timezone is unavailable.,NOT STORED,PRESERVE,REVIEWED
+control_videos,local_publish_hour,STRUCTURAL MISSINGNESS,Exclude because regional timezone is unavailable.,NOT STORED,PRESERVE,REVIEWED
+control_videos,duration_min,DERIVED DURATION FEATURE,Derive from duration_sec.,NOT STORED,PRESERVE,REVIEWED
+control_videos,duration_bucket,DERIVED DURATION FEATURE,Recalculate using documented duration bucket rules.,NOT STORED,PRESERVE,REVIEWED
+trending_comments,published_at_et,REDUNDANT TIMEZONE FIELD,Derive from published_at_utc when needed.,NOT STORED,PRESERVE,REVIEWED
+control_comments,published_at_et,REDUNDANT TIMEZONE FIELD,Derive from published_at_utc when needed.,NOT STORED,PRESERVE,REVIEWED

@@ -1,0 +1,10 @@
+Load Order,Target Table,Expected Records,Verified Records,Verified Columns,Original NULL Values,Restored NULL Values,Data Types Preserved,Content Preserved,Verification Method,Verification Status
+1,categories,32,32,2,0,0,True,True,FULL ROUND-TRIP,PASS
+2,channels,11071,11071,6,4051,4051,True,True,FULL ROUND-TRIP,PASS
+3,videos,22829,22829,15,6102,6102,True,True,FULL ROUND-TRIP,PASS
+4,channel_snapshots,11144,11144,7,0,0,True,True,FULL ROUND-TRIP,PASS
+5,trending_snapshots,63187,63187,18,69690,69690,True,True,FULL ROUND-TRIP,PASS
+6,control_snapshots,3182,3182,14,2316,2316,True,True,FULL ROUND-TRIP,PASS
+7,comments,4772618,4772618,14,6981536,6981536,True,True,PREVIOUS FULL ROUND-TRIP + SHA-256,PASS
+8,comment_states,35538,35538,5,95,95,True,True,FULL ROUND-TRIP,PASS
+9,control_matches,12636,12636,20,12636,12636,True,True,FULL ROUND-TRIP,PASS

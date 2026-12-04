@@ -1,0 +1,10 @@
+Target Table,Expected Records,Actual Records,Record Count Match,Expected Fields,Fields Validated,Field Count Match,Expected Data Cells,Data Cells Validated,Data Cell Count Match,Expected NULL Values,Actual NULL Values,NULL Count Match,Non-NULL Values,Valid Type Values,Invalid Type Values,Required NULL Violations,Empty Strings,Whitespace-only Values,Validation Status
+categories,32,32,True,2,2,True,64,64,True,0,0,True,64,64,0,0,0,0,PASS
+channels,11071,11071,True,6,6,True,66426,66426,True,4051,4051,True,62375,62375,0,0,0,0,PASS
+videos,22829,22829,True,15,15,True,342435,342435,True,6102,6102,True,336333,336333,0,0,0,0,PASS
+channel_snapshots,11144,11144,True,7,7,True,78008,78008,True,0,0,True,78008,78008,0,0,0,0,PASS
+trending_snapshots,63187,63187,True,18,18,True,1137366,1137366,True,69690,69690,True,1067676,1067676,0,0,0,0,PASS
+control_snapshots,3182,3182,True,14,14,True,44548,44548,True,2316,2316,True,42232,42232,0,0,0,0,PASS
+comments,4772618,4772618,True,14,14,True,66816652,66816652,True,6981536,6981536,True,59835116,59835116,0,0,0,0,PASS
+comment_states,35538,35538,True,5,5,True,177690,177690,True,95,95,True,177595,177595,0,0,0,0,PASS
+control_matches,12636,12636,True,20,20,True,252720,252720,True,12636,12636,True,240084,240084,0,0,0,0,PASS

@@ -1,0 +1,37 @@
+Table,Column,Constraint,Total Records,Non-Null Records,Missing Records,Violation Count,Status
+categories,category_id,> 0,32,32,0,0,PASS
+categories,category_name,Non-blank string,32,32,0,0,PASS
+videos,duration_sec,>= 0,22829,22829,0,0,PASS
+channel_snapshots,source,"IN ['trending', 'control']",11144,11144,0,0,PASS
+channel_snapshots,subscriber_count,>= 0,11144,11144,0,0,PASS
+channel_snapshots,channel_view_count,>= 0,11144,11144,0,0,PASS
+channel_snapshots,channel_video_count,>= 0,11144,11144,0,0,PASS
+trending_snapshots,region,Non-blank string,63187,63187,0,0,PASS
+trending_snapshots,rank,>= 1,63187,63187,0,0,PASS
+comments,source,"IN ['trending', 'control']",4763857,4763857,0,0,PASS
+comments,comment_rank,>= 1,4763857,4763857,0,0,PASS
+comments,like_count,>= 0,4763857,4763857,0,0,PASS
+comments,reply_count,>= 0,4763857,4763857,0,0,PASS
+comments,sentiment_compound,Between -1 and 1,4763857,2723125,2040732,0,PASS
+comment_states,last_comment_count,>= 0,35538,35443,95,0,PASS
+comment_states,status,Non-blank string,35538,35538,0,0,PASS
+control_matches,listed_subscriber_count,> 0,12636,12636,0,0,PASS
+control_matches,control_subscriber_count,> 0,12636,12636,0,0,PASS
+control_matches,publication_gap_days,>= 0,12636,12636,0,0,PASS
+control_matches,subscriber_ratio,Between 0.5 and 2.0,12636,12636,0,0,PASS
+control_matches,window_days,"IN [3, 7]",12636,12636,0,0,PASS
+control_matches,candidate_pool_size,>= 1,12636,12636,0,0,PASS
+trending_snapshots,view_count,>= 0,63187,63187,0,0,PASS
+trending_snapshots,like_count,>= 0,63187,62732,455,0,PASS
+trending_snapshots,comment_count,>= 0,63187,63020,167,0,PASS
+trending_snapshots,age_days,>= 0,63187,63187,0,0,PASS
+trending_snapshots,views_per_day,>= 0,63187,63187,0,0,PASS
+trending_snapshots,engagement_rate,>= 0,63187,62576,611,0,PASS
+trending_snapshots,like_ratio,>= 0,63187,62732,455,0,PASS
+control_snapshots,view_count,>= 0,3182,3182,0,0,PASS
+control_snapshots,like_count,>= 0,3182,3169,13,0,PASS
+control_snapshots,comment_count,>= 0,3182,3170,12,0,PASS
+control_snapshots,age_days,>= 0,3182,3182,0,0,PASS
+control_snapshots,views_per_day,>= 0,3182,3182,0,0,PASS
+control_snapshots,engagement_rate,>= 0,3182,3157,25,0,PASS
+control_snapshots,like_ratio,>= 0,3182,3169,13,0,PASS

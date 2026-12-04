@@ -1,0 +1,10 @@
+Target Table,File Path,File Exists,File Size Match,SHA-256 Match,Validation Status
+categories,C:\TrendLens\outputs\transformed_data_final\categories.csv,True,True,True,PASS
+channels,C:\TrendLens\outputs\transformed_data_final\channels.csv,True,True,True,PASS
+videos,C:\TrendLens\outputs\transformed_data_final\videos.csv,True,True,True,PASS
+channel_snapshots,C:\TrendLens\outputs\transformed_data_final\channel_snapshots.csv,True,True,True,PASS
+trending_snapshots,C:\TrendLens\outputs\transformed_data_final\trending_snapshots.csv,True,True,True,PASS
+control_snapshots,C:\TrendLens\outputs\transformed_data_final\control_snapshots.csv,True,True,True,PASS
+comments,C:\TrendLens\outputs\transformed_data_final\comments.csv,True,True,True,PASS
+comment_states,C:\TrendLens\outputs\transformed_data_final\comment_states.csv,True,True,True,PASS
+control_matches,C:\TrendLens\outputs\transformed_data_final\control_matches.csv,True,True,True,PASS

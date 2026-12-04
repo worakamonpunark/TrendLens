@@ -1,0 +1,11 @@
+Table,Constraint Name,Rule Name,Check Expression
+control_snapshots,ck_control_snapshots_publication_before_extraction,publication_before_extraction,observed_published_at_utc <= extraction_ts_utc
+comments,ck_comments_publication_before_collection,publication_before_collection,(published_at_utc AT TIME ZONE 'America/New_York')::date <= extraction_date + 1
+comments,ck_comments_sentiment_missingness_consistent,sentiment_missingness_consistent,(sentiment_compound IS NULL) = (sentiment_label IS NULL)
+comments,ck_comments_trending_region_required,trending_region_required,source <> 'trending' OR (region IS NOT NULL AND region ~ '[^[:space:]]')
+comments,ck_comments_control_region_null,control_region_null,source <> 'control' OR region IS NULL
+control_matches,ck_control_matches_different_videos,different_videos,listed_video_id <> control_video_id
+control_matches,ck_control_matches_different_channels,different_channels,listed_channel_id <> control_channel_id
+control_matches,ck_control_matches_publication_gap_within_window,publication_gap_within_window,publication_gap_days <= window_days
+control_matches,ck_control_matches_listed_publication_before_match,listed_publication_before_match,listed_published_at_utc <= matched_at_utc
+control_matches,ck_control_matches_control_publication_before_match,control_publication_before_match,control_published_at_utc <= matched_at_utc

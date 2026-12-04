@@ -1,0 +1,11 @@
+Verification,Expected,Actual,Status
+Loaded Target Tables,9,9,PASS
+Committed Target Tables,9,9,PASS
+Loaded Records,4376893,4932237,PASS
+Committed Records,4376893,4932237,PASS
+Loaded NULL Values,6252720,7076426,PASS
+Verified Source Files,9,9,PASS
+Processed File Size,960343742,960343742,PASS
+Active Constraints Before Commit,147,147,PASS
+Transaction Committed,True,True,PASS
+Transaction Rolled Back,False,False,PASS

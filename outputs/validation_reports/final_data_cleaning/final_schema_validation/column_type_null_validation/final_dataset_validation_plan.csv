@@ -1,0 +1,10 @@
+Load Order,Target Table,Source File,Expected Records,Expected Columns,Required Fields,Nullable Fields,Expected Cell Validations,Processing Method,Validation Status
+1,categories,C:\TrendLens\outputs\transformed_data_final\categories.csv,32,2,2,0,64,IN-MEMORY,PENDING
+2,channels,C:\TrendLens\outputs\transformed_data_final\channels.csv,11071,6,4,2,66426,IN-MEMORY,PENDING
+3,videos,C:\TrendLens\outputs\transformed_data_final\videos.csv,22829,15,13,2,342435,IN-MEMORY,PENDING
+4,channel_snapshots,C:\TrendLens\outputs\transformed_data_final\channel_snapshots.csv,11144,7,6,1,78008,IN-MEMORY,PENDING
+5,trending_snapshots,C:\TrendLens\outputs\transformed_data_final\trending_snapshots.csv,63187,18,11,7,1137366,IN-MEMORY,PENDING
+6,control_snapshots,C:\TrendLens\outputs\transformed_data_final\control_snapshots.csv,3182,14,9,5,44548,IN-MEMORY,PENDING
+7,comments,C:\TrendLens\outputs\transformed_data_final\comments.csv,4772618,14,9,5,66816652,CHUNK-BASED,PENDING
+8,comment_states,C:\TrendLens\outputs\transformed_data_final\comment_states.csv,35538,5,4,1,177690,IN-MEMORY,PENDING
+9,control_matches,C:\TrendLens\outputs\transformed_data_final\control_matches.csv,12636,20,19,1,252720,IN-MEMORY,PENDING

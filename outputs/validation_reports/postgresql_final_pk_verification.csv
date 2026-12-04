@@ -1,0 +1,10 @@
+Table,Constraint Name,Primary Key Expected,Primary Key Actual,Definition Match,Status
+categories,pk_categories,category_id,category_id,True,PASS
+channel_snapshots,pk_channel_snapshots,"channel_id, extraction_date, source","channel_id, extraction_date, source",True,PASS
+channels,pk_channels,channel_id,channel_id,True,PASS
+comment_states,pk_comment_states,"video_id, extraction_date","video_id, extraction_date",True,PASS
+comments,pk_comments,comment_id,comment_id,True,PASS
+control_matches,pk_control_matches,"listed_video_id, control_video_id","listed_video_id, control_video_id",True,PASS
+control_snapshots,pk_control_snapshots,"video_id, extraction_date","video_id, extraction_date",True,PASS
+trending_snapshots,pk_trending_snapshots,"video_id, extraction_date, region","video_id, extraction_date, region",True,PASS
+videos,pk_videos,video_id,video_id,True,PASS

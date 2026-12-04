@@ -1,0 +1,13 @@
+Check ID,Verification Check,Verification Status
+KSV-01,Previous validation completed,PASS
+KSV-02,Nine target tables registered,PASS
+KSV-03,Nine primary keys registered,PASS
+KSV-04,Sixteen foreign keys registered,PASS
+KSV-05,Three single-column primary keys,PASS
+KSV-06,Six composite primary keys,PASS
+KSV-07,Revised comments primary key registered,PASS
+KSV-08,All primary key fields exist,PASS
+KSV-09,All foreign key definitions valid,PASS
+KSV-10,All input file checksums match,PASS
+KSV-11,All input file sizes match,PASS
+KSV-12,All expected records registered,PASS

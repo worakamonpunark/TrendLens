@@ -1,0 +1,5 @@
+File Name,File Path,File Available,Content Match,File Size (Bytes),SHA-256,Export Status
+final_overview_erd.mmd,/Users/1t/Desktop/2/validation_reports/final_data_cleaning/final_schema_validation/final_relational_design/erd/final_overview_erd.mmd,True,True,1956,140deb3a3e515f0487aa1dc059560e4b4a20e89e101a7ca6eb38eabd2beb4ca7,PASS
+final_detailed_erd.mmd,/Users/1t/Desktop/2/validation_reports/final_data_cleaning/final_schema_validation/final_relational_design/erd/final_detailed_erd.mmd,True,True,4264,90fc31444209f7740e7a2b55ea138f842c0b05093b7dc19c8900fc0aa8507df3,PASS
+final_overview_erd.md,/Users/1t/Desktop/2/validation_reports/final_data_cleaning/final_schema_validation/final_relational_design/erd/final_overview_erd.md,True,True,1972,e2ea9726c802bafdfe9af117f793151fcb0ca4fdbe633699d49e58693422d77d,PASS
+final_detailed_erd.md,/Users/1t/Desktop/2/validation_reports/final_data_cleaning/final_schema_validation/final_relational_design/erd/final_detailed_erd.md,True,True,4280,ced964f48b3ec48abb909b70fc8895cf57bb6b951efb7baad5f7e0ff306df10c,PASS

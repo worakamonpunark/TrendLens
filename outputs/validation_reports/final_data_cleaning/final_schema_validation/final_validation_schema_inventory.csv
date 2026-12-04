@@ -1,0 +1,10 @@
+Target Table,Columns,Required Fields,Nullable Fields,Primary Key,Foreign Keys,Expected Records
+categories,2,2,0,category_id,0,32
+channels,6,4,2,channel_id,0,11071
+videos,15,13,2,video_id,2,22829
+channel_snapshots,7,6,1,"channel_id, extraction_date, source",1,11144
+trending_snapshots,18,11,7,"video_id, extraction_date, region",3,63187
+control_snapshots,14,9,5,"video_id, extraction_date",3,3182
+comments,14,9,5,"comment_id, source, extraction_date",1,4772618
+comment_states,5,4,1,"video_id, extraction_date",1,35538
+control_matches,20,19,1,"listed_video_id, control_video_id",5,12636

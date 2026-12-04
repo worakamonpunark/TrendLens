@@ -1,0 +1,37 @@
+Table,Constraint Name,Check Expression,Validated,Action,Status
+categories,ck_categories_category_id_positive,(category_id > 0),True,CREATED,PASS
+categories,ck_categories_category_name_nonblank,(category_name ~ '[^[:space:]]'::text),True,CREATED,PASS
+channel_snapshots,ck_channel_snapshots_channel_video_count_nonnegative,(channel_video_count >= 0),True,CREATED,PASS
+channel_snapshots,ck_channel_snapshots_channel_view_count_nonnegative,(channel_view_count >= 0),True,CREATED,PASS
+channel_snapshots,ck_channel_snapshots_source_valid,"(source = ANY (ARRAY['trending'::text, 'control'::text]))",True,CREATED,PASS
+channel_snapshots,ck_channel_snapshots_subscriber_count_nonnegative,(subscriber_count >= 0),True,CREATED,PASS
+comment_states,ck_comment_states_last_comment_count_nonnegative,(last_comment_count >= 0),True,CREATED,PASS
+comment_states,ck_comment_states_status_nonblank,(status ~ '[^[:space:]]'::text),True,CREATED,PASS
+comments,ck_comments_comment_rank_positive,(comment_rank >= 1),True,CREATED,PASS
+comments,ck_comments_like_count_nonnegative,(like_count >= 0),True,CREATED,PASS
+comments,ck_comments_reply_count_nonnegative,(reply_count >= 0),True,CREATED,PASS
+comments,ck_comments_sentiment_compound_range,((sentiment_compound >= ('-1'::integer)::double precision) AND (sentiment_compound <= (1)::double precision)),True,CREATED,PASS
+comments,ck_comments_source_valid,"(source = ANY (ARRAY['trending'::text, 'control'::text]))",True,CREATED,PASS
+control_matches,ck_control_matches_candidate_pool_size_positive,(candidate_pool_size >= 1),True,CREATED,PASS
+control_matches,ck_control_matches_control_subscriber_count_positive,(control_subscriber_count > 0),True,CREATED,PASS
+control_matches,ck_control_matches_listed_subscriber_count_positive,(listed_subscriber_count > 0),True,CREATED,PASS
+control_matches,ck_control_matches_publication_gap_days_nonnegative,((publication_gap_days >= (0)::double precision) AND (publication_gap_days < 'Infinity'::double precision)),True,CREATED,PASS
+control_matches,ck_control_matches_subscriber_ratio_range,((subscriber_ratio >= (0.5)::double precision) AND (subscriber_ratio <= (2)::double precision)),True,CREATED,PASS
+control_matches,ck_control_matches_window_days_valid,"(window_days = ANY (ARRAY[3, 7]))",True,CREATED,PASS
+control_snapshots,ck_control_snapshots_age_days_nonnegative,((age_days >= (0)::double precision) AND (age_days < 'Infinity'::double precision)),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_comment_count_nonnegative,(comment_count >= 0),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_engagement_rate_nonnegative,((engagement_rate >= (0)::double precision) AND (engagement_rate < 'Infinity'::double precision)),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_like_count_nonnegative,(like_count >= 0),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_like_ratio_nonnegative,((like_ratio >= (0)::double precision) AND (like_ratio < 'Infinity'::double precision)),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_view_count_nonnegative,(view_count >= 0),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_views_per_day_nonnegative,((views_per_day >= (0)::double precision) AND (views_per_day < 'Infinity'::double precision)),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_age_days_nonnegative,((age_days >= (0)::double precision) AND (age_days < 'Infinity'::double precision)),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_comment_count_nonnegative,(comment_count >= 0),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_engagement_rate_nonnegative,((engagement_rate >= (0)::double precision) AND (engagement_rate < 'Infinity'::double precision)),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_like_count_nonnegative,(like_count >= 0),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_like_ratio_nonnegative,((like_ratio >= (0)::double precision) AND (like_ratio < 'Infinity'::double precision)),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_rank_positive,(rank >= 1),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_region_nonblank,(region ~ '[^[:space:]]'::text),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_view_count_nonnegative,(view_count >= 0),True,CREATED,PASS
+trending_snapshots,ck_trending_snapshots_views_per_day_nonnegative,((views_per_day >= (0)::double precision) AND (views_per_day < 'Infinity'::double precision)),True,CREATED,PASS
+videos,ck_videos_duration_sec_nonnegative,(duration_sec >= 0),True,CREATED,PASS

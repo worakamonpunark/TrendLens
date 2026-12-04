@@ -1,0 +1,17 @@
+Child Table,Foreign Key,Parent Table,Referenced Key,_merge,Status
+channel_snapshots,channel_id,channels,channel_id,both,UNCHANGED
+comment_states,video_id,videos,video_id,both,UNCHANGED
+comments,video_id,videos,video_id,both,UNCHANGED
+control_matches,control_channel_id,channels,channel_id,both,UNCHANGED
+control_matches,control_video_id,videos,video_id,both,UNCHANGED
+control_matches,listed_category_id,categories,category_id,both,UNCHANGED
+control_matches,listed_channel_id,channels,channel_id,both,UNCHANGED
+control_matches,listed_video_id,videos,video_id,both,UNCHANGED
+control_snapshots,observed_category_id,categories,category_id,right_only,ADDED
+control_snapshots,observed_channel_id,channels,channel_id,both,UNCHANGED
+control_snapshots,video_id,videos,video_id,both,UNCHANGED
+trending_snapshots,observed_category_id,categories,category_id,right_only,ADDED
+trending_snapshots,observed_channel_id,channels,channel_id,both,UNCHANGED
+trending_snapshots,video_id,videos,video_id,both,UNCHANGED
+videos,category_id,categories,category_id,both,UNCHANGED
+videos,channel_id,channels,channel_id,both,UNCHANGED

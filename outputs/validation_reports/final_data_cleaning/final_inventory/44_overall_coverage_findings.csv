@@ -1,0 +1,20 @@
+Finding ID,Component,Finding,Evidence,Severity,Recommended Action
+CV-01,Trending Collection Period,Trending videos cover the full 14-day research period.,"November 12–25, 2026",INFO,Preserve all observed dates.
+CV-02,Regional Expansion,Trending collection expanded from 8 to 24 regions.,8 regions on November 12–15; 24 regions on November 16–25,LIMITATION,Confirm the intended regional collection schedule.
+CV-03,Date-Region Coverage,Observed trending coverage differs from a uniform 24-region research calendar.,272 of 336 theoretical date-region combinations,LIMITATION,Use observed collection phases for coverage comparisons.
+CV-04,Trending List Size,Not all observed date-region batches contain 200 videos.,64 batches contain 200 videos; 208 batches contain fewer than 200,LIMITATION,Preserve observed list sizes without artificial padding.
+CV-05,Raw JSON Coverage,All raw JSON date-region batches correspond to structured trending video batches.,272 matched date-region combinations,INFO,Retain raw JSON files as archival evidence.
+CV-06,Raw JSON Duplicate,One excess raw JSON observation was identified and excluded from the reconciliation view.,[computed] raw observations; [computed] reconciled observations,WARNING,Preserve the raw source and documented duplicate resolution.
+CV-07,JSON-CSV Record Reconciliation,Adjusted raw JSON video keys and ranks match the structured CSV records.,[computed] matched observations,INFO,Preserve structured CSV records.
+CV-08,Control Temporal Coverage,Control datasets cover five irregular observation dates.,November 15–23; five observed dates within a nine-day calendar span,LIMITATION,Confirm the intended control collection schedule.
+CV-09,Control Observation Intervals,Control video observations have unequal time intervals.,[computed] of [computed] intervals exceed one day,WARNING,Review growth metrics using actual elapsed time.
+CV-10,Control Cohort Evolution,The control cohort expanded during the collection period.,333 initial videos; 994 cumulative unique videos,INFO,Preserve first-observed dates and historical snapshots.
+CV-11,Control Longitudinal Coverage,Control videos have unequal observation frequencies.,266 single-observation videos; 728 multi-observation videos,LIMITATION,Define analysis-specific longitudinal eligibility criteria.
+CV-12,Trending Comment Temporal Coverage,No trending comment records have an actual extraction date of November 23.,the observed dates within the research period,LIMITATION,Preserve actual extraction dates.
+CV-13,Comment Date-Region Coverage,Trending video and comment date-region coverage aligns except on November 23.,248 of 272 combinations; 91.18% coverage,LIMITATION,Account for temporal coverage differences in analysis.
+CV-14,Comment Referential Coverage,All commented video IDs match corresponding source video records.,[computed] trending and 975 control video IDs matched,INFO,Repeat formal foreign key validation after transformation.
+CV-15,Video Comment Coverage,Some source videos have no collected comments.,[computed] trending videos; 19 control videos,LIMITATION,Preserve videos without collected comments.
+CV-16,Backfill Target Cohort,All backfill video IDs and video-region keys match the November 23 trending cohort.,[computed] matched videos; 100% match rate,INFO,Document the supported target date and preserve November 25 as the actual extraction date.
+CV-17,Backfill Completeness,The backfill file represents part of the November 23 trending cohort.,[computed] comments; 42.36% of target cohort videos,LIMITATION,Do not assume complete recovery of the original collection.
+CV-18,Regional Comment Distribution,Comment collection volumes vary across regions.,US accounts for 22.97% of trending comments,LIMITATION,Account for collection strategy and regional exposure.
+CV-19,Control Dataset Alignment,All four control datasets share identical observed dates.,Five aligned dates,INFO,Perform record-level consistency checks later.

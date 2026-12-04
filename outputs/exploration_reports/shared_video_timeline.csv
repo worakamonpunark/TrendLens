@@ -1,0 +1,9 @@
+video_id,first_trending_date,last_trending_date,trending_records,trending_regions,first_control_date,last_control_date,control_records,first_matched_date,matched_trending_videos,days_from_match_to_trending,timeline_status
+Dy09mWiYsB0,2026-11-15,2026-11-27,48,9,2026-11-15,2026-11-23,5,2026-11-15,13,0,Matched and Trending on Same Date
+Ez1fMM9_D60,2026-11-15,2026-11-15,3,3,2026-11-15,2026-11-23,5,2026-11-15,49,0,Matched and Trending on Same Date
+GtTL76wmp7U,2026-11-16,2026-11-27,13,2,2026-11-15,2026-11-23,5,2026-11-15,2,1,Matched Before First Observed Trending
+Hn0IiJlBV8Y,2026-11-16,2026-11-26,11,1,2026-11-15,2026-11-23,5,2026-11-15,1,1,Matched Before First Observed Trending
+IExipzgmKxM,2026-11-16,2026-11-24,10,2,2026-11-15,2026-11-23,5,2026-11-15,2,1,Matched Before First Observed Trending
+YIoySGItwKw,2026-11-16,2026-11-27,15,2,2026-11-15,2026-11-23,5,2026-11-15,1,1,Matched Before First Observed Trending
+ZeR10J585SE,2026-11-21,2026-11-24,4,1,2026-11-19,2026-11-23,2,2026-11-19,1,2,Matched Before First Observed Trending
+fugC03XcS0o,2026-11-15,2026-11-16,4,4,2026-11-15,2026-11-23,5,2026-11-15,58,0,Matched and Trending on Same Date

@@ -1,0 +1,10 @@
+Load Order,Target Table,Expected Records,Expected Fields,Processing Method,Validation Status
+1,categories,32,2,IN-MEMORY,PENDING
+2,channels,11071,6,IN-MEMORY,PENDING
+3,videos,22829,15,IN-MEMORY,PENDING
+4,channel_snapshots,11144,7,IN-MEMORY,PENDING
+5,trending_snapshots,63187,18,IN-MEMORY,PENDING
+6,control_snapshots,3182,14,IN-MEMORY,PENDING
+7,comments,4772618,14,CHUNK-BASED,PENDING
+8,comment_states,35538,5,IN-MEMORY,PENDING
+9,control_matches,12636,20,IN-MEMORY,PENDING

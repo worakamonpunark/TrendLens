@@ -1,0 +1,18 @@
+Metric,Value
+Target Tables,9
+Target Records,4932237
+Domain Rules,36
+Cross-field Rules,11
+Business Rules,8
+Total Validation Rules,55
+Passed Rules,53
+Warning Rules,2
+Failed Rules,0
+Total Rule Evaluations,48790316
+NULL Rule Results,2047325
+Mandatory Rule Violations,0
+Diagnostic Exceptions,160
+Video Temporal Exceptions,1
+Comment Temporal Exceptions,159
+Comments Chunks Processed,48
+Database Loading Blockers,1

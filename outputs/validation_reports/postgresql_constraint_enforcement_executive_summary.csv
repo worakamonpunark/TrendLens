@@ -1,0 +1,19 @@
+Metric,Result
+Database Tables,9
+Database Columns,99
+Required Columns,75
+Nullable Columns,24
+Primary Key Constraints,9
+Foreign Key Constraints,14
+Domain CHECK Constraints,36
+Cross-Field CHECK Constraints,10
+Total Database Constraints,144
+Tested Database Constraints,144
+Total Enforcement Tests,270
+Passed Enforcement Tests,270
+Failed Enforcement Tests,0
+Constraint Coverage (%),100.0
+Test Pass Rate (%),100.0
+Final Integrity Checks Passed,7
+Remaining Synthetic Records,0
+Overall Status,PASS

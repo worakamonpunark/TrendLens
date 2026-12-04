@@ -1,0 +1,39 @@
+Metric Category,Metric,Value
+Coverage,Target Tables,9.0
+Coverage,Structured Tables,8.0
+Coverage,Chunk-processed Tables,1.0
+Coverage,Total Records,4932237.0
+Coverage,Total Fields,101.0
+Coverage,PostgreSQL Data Types,8.0
+Coverage,Data Cells Validated,68915909.0
+Nullability,Required Fields,77.0
+Nullability,Nullable Fields,24.0
+Nullability,Fields Containing NULL,23.0
+Nullability,Fields Without NULL,78.0
+Nullability,Partially NULL Fields,22.0
+Nullability,Fully NULL Fields,1.0
+Nullability,SQL NULL Values,7076426.0
+Nullability,Non-NULL Values,61839483.0
+Nullability,Overall NULL Rate (%),10.2682
+Nullability,Required NULL Violations,0.0
+Data Type,Valid Type Values,61839483.0
+Data Type,Invalid Type Values,0.0
+Data Type,Valid Type Rate (%),100.0
+Text Quality,Empty Strings,0.0
+Text Quality,Whitespace-only Values,0.0
+Schema Alignment,Field Coverage Matches,101.0
+Schema Alignment,Data Type Matches,101.0
+Schema Alignment,Nullability Matches,101.0
+Schema Alignment,Record Coverage Matches,101.0
+Key Fields,Primary Key Field Memberships,18.0
+Key Fields,Foreign Key Field Memberships,16.0
+Key Fields,Distinct Key Fields,28.0
+Key Fields,Primary Key NULL Values,0.0
+Validation Results,Passed Table Validations,9.0
+Validation Results,Passed Field Validations,101.0
+Validation Results,Passed Type Validations,8.0
+Validation Results,Failed Table Validations,0.0
+Validation Results,Failed Field Validations,0.0
+Validation Results,Failed Type Validations,0.0
+Reconciliation,Table-field Reconciliation Checks,81.0
+Reconciliation,Type-field Reconciliation Checks,8.0

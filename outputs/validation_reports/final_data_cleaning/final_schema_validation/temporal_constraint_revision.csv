@@ -1,0 +1,2 @@
+Table,Constraint Name,Check Expression,Validated,Revision ID,Affected Records,Proposed Treatment,Revision Status
+comments,ck_comments_publication_before_collection,(((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1)),True,SR-02,159,"Replace strict calendar-date enforcement with documented temporal diagnostic validation, subject to source semantics confirmation.",PENDING SOURCE CONFIRMATION

@@ -1,0 +1,28 @@
+Validation Check,Status
+All nine primary datasets assessed,PASS
+All 154 source field definitions assessed,PASS
+Expected and observed field identities match,PASS
+No duplicate field-level assessment records,PASS
+Every field covers its expected source record count,PASS
+Total source record count reconciled,PASS
+Total assessed cell count reconciled,PASS
+Confirmed missing count decomposition is consistent,PASS
+Confirmed missing and non-missing counts reconcile,PASS
+Potential placeholder counts do not exceed non-missing counts,PASS
+Missingness percentages are within valid bounds,PASS
+Total confirmed missing cells reconciled,PASS
+Total potential placeholder cells reconciled,PASS
+All source key fields assessed,PASS
+No confirmed missing source key cells,PASS
+No potential placeholder source key cells,PASS
+All potential placeholder cells investigated,PASS
+All observed live broadcast categories valid,PASS
+Comment text placeholder count reconciled,PASS
+All identified issue fields have interpretations,PASS
+No unmapped interpretation fields,PASS
+All missing cells classified by category,PASS
+All placeholder cells classified by category,PASS
+All missing cells covered by proposed treatments,PASS
+All placeholder cells covered by proposed treatments,PASS
+All warning and limitation fields registered for follow-up,PASS
+All treatment recommendations remain unimplemented,PASS

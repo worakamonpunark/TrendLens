@@ -1,0 +1,5 @@
+region,comparison_days,unique_videos,video_observations,new_entrants,new_entrant_pct,returning_observations,avg_absolute_rank_change,avg_signed_rank_change,pct_moving_up,pct_moving_down,pct_unchanged,first_comparison_day,last_comparison_day
+GB,15,2582,2931,2562,87.41,369,51.69,-47.79,8.13,89.43,2.44,2026-11-13,2026-11-27
+CA,15,2373,2951,2345,79.46,606,45.30,-41.62,8.25,90.10,1.65,2026-11-13,2026-11-27
+US,15,2219,2910,2188,75.19,722,42.98,-36.40,12.88,85.18,1.94,2026-11-13,2026-11-27
+AU,15,1498,2965,1424,48.03,1541,31.45,-16.34,24.79,70.86,4.35,2026-11-13,2026-11-27

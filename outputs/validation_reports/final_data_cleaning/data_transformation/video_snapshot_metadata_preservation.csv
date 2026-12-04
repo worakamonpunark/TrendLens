@@ -1,0 +1,7 @@
+Target Table,Source Column,Target Column,Observations Verified,Content Preserved,Verification Status
+trending_snapshots,channel_id,observed_channel_id,63187,True,PASS
+trending_snapshots,published_at_utc,observed_published_at_utc,63187,True,PASS
+trending_snapshots,category_id,observed_category_id,63187,True,PASS
+control_snapshots,channel_id,observed_channel_id,3182,True,PASS
+control_snapshots,published_at_utc,observed_published_at_utc,3182,True,PASS
+control_snapshots,category_id,observed_category_id,3182,True,PASS

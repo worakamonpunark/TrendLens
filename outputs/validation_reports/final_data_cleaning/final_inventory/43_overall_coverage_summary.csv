@@ -1,0 +1,9 @@
+Dataset Key,Dataset,Date Field,Total Records,First Observed Date,Last Observed Date,Observed Days,Calendar Span (Days),Unobserved Days Within Span,Observed Regions
+trending_videos,Trending Videos,extraction_date,63187,2026-11-12,2026-11-27,16,16,0,24
+trending_channels,Trending Channels,extraction_date,10255,2026-11-12,2026-11-27,16,16,0,
+comment_states,Comment States,extraction_date,35538,2026-11-12,2026-11-27,15,16,1,
+control_videos,Control Videos,extraction_date,3182,2026-11-15,2026-11-23,5,9,4,0
+control_channels,Control Channels,extraction_date,889,2026-11-15,2026-11-23,5,9,4,
+control_matches,Control Matches,matched_date,12636,2026-11-15,2026-11-23,5,9,4,
+trending_comments,Trending Comments,extraction_date,4261190,2026-11-12,2026-11-27,15,16,1,24
+control_comments,Control Comments,extraction_date,511428,2026-11-15,2026-11-23,5,9,4,0

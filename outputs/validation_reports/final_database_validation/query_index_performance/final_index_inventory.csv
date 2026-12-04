@@ -1,0 +1,28 @@
+Target Table,Index Name,Index Method,Primary,Unique,Valid,Ready,Live,Index Size (Bytes),Index Definition,Index Size (MiB),Status
+categories,pk_categories,btree,True,True,True,True,True,16384,CREATE UNIQUE INDEX pk_categories ON youtube.categories USING btree (category_id),0.0156,PASS
+channel_snapshots,idx_channel_snapshots_date,btree,False,False,True,True,True,122880,CREATE INDEX idx_channel_snapshots_date ON youtube.channel_snapshots USING btree (extraction_date),0.1172,PASS
+channel_snapshots,pk_channel_snapshots,btree,True,True,True,True,True,999424,"CREATE UNIQUE INDEX pk_channel_snapshots ON youtube.channel_snapshots USING btree (channel_id, extraction_date, source)",0.9531,PASS
+channels,pk_channels,btree,True,True,True,True,True,688128,CREATE UNIQUE INDEX pk_channels ON youtube.channels USING btree (channel_id),0.6562,PASS
+comment_states,idx_comment_states_date,btree,False,False,True,True,True,319488,CREATE INDEX idx_comment_states_date ON youtube.comment_states USING btree (extraction_date),0.3047,PASS
+comment_states,pk_comment_states,btree,True,True,True,True,True,1318912,"CREATE UNIQUE INDEX pk_comment_states ON youtube.comment_states USING btree (video_id, extraction_date)",1.2578,PASS
+comments,idx_comments_date_source,btree,False,False,True,True,True,34570240,"CREATE INDEX idx_comments_date_source ON youtube.comments USING btree (extraction_date, source)",32.9688,PASS
+comments,idx_comments_video_date,btree,False,False,True,True,True,48431104,"CREATE INDEX idx_comments_video_date ON youtube.comments USING btree (video_id, extraction_date)",46.1875,PASS
+comments,pk_comments,btree,True,True,True,True,True,365035520,"CREATE UNIQUE INDEX pk_comments ON youtube.comments USING btree (comment_id, source, extraction_date)",348.125,PASS
+control_matches,idx_matches_control_channel,btree,False,False,True,True,True,188416,CREATE INDEX idx_matches_control_channel ON youtube.control_matches USING btree (control_channel_id),0.1797,PASS
+control_matches,idx_matches_control_video,btree,False,False,True,True,True,172032,CREATE INDEX idx_matches_control_video ON youtube.control_matches USING btree (control_video_id),0.1641,PASS
+control_matches,idx_matches_date,btree,False,False,True,True,True,106496,CREATE INDEX idx_matches_date ON youtube.control_matches USING btree (matched_date),0.1016,PASS
+control_matches,idx_matches_listed_category,btree,False,False,True,True,True,122880,CREATE INDEX idx_matches_listed_category ON youtube.control_matches USING btree (listed_category_id),0.1172,PASS
+control_matches,idx_matches_listed_channel,btree,False,False,True,True,True,229376,CREATE INDEX idx_matches_listed_channel ON youtube.control_matches USING btree (listed_channel_id),0.2188,PASS
+control_matches,pk_control_matches,btree,True,True,True,True,True,671744,"CREATE UNIQUE INDEX pk_control_matches ON youtube.control_matches USING btree (listed_video_id, control_video_id)",0.6406,PASS
+control_snapshots,idx_control_date,btree,False,False,True,True,True,49152,CREATE INDEX idx_control_date ON youtube.control_snapshots USING btree (extraction_date),0.0469,PASS
+control_snapshots,idx_control_observed_channel,btree,False,False,True,True,True,90112,CREATE INDEX idx_control_observed_channel ON youtube.control_snapshots USING btree (observed_channel_id),0.0859,PASS
+control_snapshots,idx_control_snapshots_observed_category_id,btree,False,False,True,True,True,49152,CREATE INDEX idx_control_snapshots_observed_category_id ON youtube.control_snapshots USING btree (observed_category_id),0.0469,PASS
+control_snapshots,pk_control_snapshots,btree,True,True,True,True,True,188416,"CREATE UNIQUE INDEX pk_control_snapshots ON youtube.control_snapshots USING btree (video_id, extraction_date)",0.1797,PASS
+trending_snapshots,idx_trending_date_region,btree,False,False,True,True,True,614400,"CREATE INDEX idx_trending_date_region ON youtube.trending_snapshots USING btree (extraction_date, region)",0.5859,PASS
+trending_snapshots,idx_trending_observed_channel,btree,False,False,True,True,True,1196032,CREATE INDEX idx_trending_observed_channel ON youtube.trending_snapshots USING btree (observed_channel_id),1.1406,PASS
+trending_snapshots,idx_trending_region_date,btree,False,False,True,True,True,589824,"CREATE INDEX idx_trending_region_date ON youtube.trending_snapshots USING btree (region, extraction_date)",0.5625,PASS
+trending_snapshots,idx_trending_snapshots_observed_category_id,btree,False,False,True,True,True,475136,CREATE INDEX idx_trending_snapshots_observed_category_id ON youtube.trending_snapshots USING btree (observed_category_id),0.4531,PASS
+trending_snapshots,pk_trending_snapshots,btree,True,True,True,True,True,3440640,"CREATE UNIQUE INDEX pk_trending_snapshots ON youtube.trending_snapshots USING btree (video_id, extraction_date, region)",3.2812,PASS
+videos,idx_videos_category_id,btree,False,False,True,True,True,262144,CREATE INDEX idx_videos_category_id ON youtube.videos USING btree (category_id),0.25,PASS
+videos,idx_videos_channel_id,btree,False,False,True,True,True,843776,CREATE INDEX idx_videos_channel_id ON youtube.videos USING btree (channel_id),0.8047,PASS
+videos,pk_videos,btree,True,True,True,True,True,966656,CREATE UNIQUE INDEX pk_videos ON youtube.videos USING btree (video_id),0.9219,PASS

@@ -1,0 +1,6 @@
+Utility,Executable Path,Version,Client Major Version,Server Major Version,Status
+pg_dump,C:\Program Files\PostgreSQL\18\bin\pg_dump.exe,pg_dump (PostgreSQL) 18.6,18,18,PASS
+pg_restore,C:\Program Files\PostgreSQL\18\bin\pg_restore.exe,pg_restore (PostgreSQL) 18.6,18,18,PASS
+psql,C:\Program Files\PostgreSQL\18\bin\psql.exe,psql (PostgreSQL) 18.6,18,18,PASS
+createdb,C:\Program Files\PostgreSQL\18\bin\createdb.exe,createdb (PostgreSQL) 18.6,18,18,PASS
+dropdb,C:\Program Files\PostgreSQL\18\bin\dropdb.exe,dropdb (PostgreSQL) 18.6,18,18,PASS

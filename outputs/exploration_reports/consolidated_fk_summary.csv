@@ -1,0 +1,13 @@
+Source Dataset,Foreign Key,Target Table,Total Records,Null FK Records,Orphan Records,Validation
+Trending Videos,channel_id,channels,63187,0,0,PASS
+Control Videos,channel_id,channels,3182,0,0,PASS
+Trending Videos,category_id,categories,63187,0,0,PASS
+Control Videos,category_id,categories,3182,0,0,PASS
+Trending Comments,video_id,videos,4261190,0,0,PASS
+Control Comments,video_id,videos,511428,0,0,PASS
+Trending Comment State,video_id,videos,35538,0,0,PASS
+Control Matches,listed_video_id,videos,12636,0,0,PASS
+Control Matches,control_video_id,videos,12636,0,0,PASS
+Control Matches,listed_channel_id,channels,12636,0,0,PASS
+Control Matches,control_channel_id,channels,12636,0,0,PASS
+Control Matches,listed_category_id,categories,12636,0,0,PASS

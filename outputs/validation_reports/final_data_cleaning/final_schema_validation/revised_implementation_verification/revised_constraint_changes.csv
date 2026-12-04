@@ -1,0 +1,7 @@
+Table,Constraint Name,Constraint Type,Constraint Definition_Before,Constraint Definition_After,_merge,Change Status
+comments,ck_comments_publication_before_collection,CHECK,CHECK ((((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1))),,left_only,REMOVED
+comments,pk_comments,PRIMARY KEY,PRIMARY KEY (comment_id),"PRIMARY KEY (comment_id, source, extraction_date)",both,MODIFIED
+control_snapshots,control_snapshots_observed_category_id_not_null,NOT NULL,,NOT NULL observed_category_id,right_only,ADDED
+control_snapshots,fk_control_snapshots_observed_category_id,FOREIGN KEY,,FOREIGN KEY (observed_category_id) REFERENCES youtube.categories(category_id),right_only,ADDED
+trending_snapshots,fk_trending_snapshots_observed_category_id,FOREIGN KEY,,FOREIGN KEY (observed_category_id) REFERENCES youtube.categories(category_id),right_only,ADDED
+trending_snapshots,trending_snapshots_observed_category_id_not_null,NOT NULL,,NOT NULL observed_category_id,right_only,ADDED

@@ -1,0 +1,7 @@
+Target Table,Observation Key,Expected Records,Preservation Policy
+channel_snapshots,"channel_id, extraction_date, source",11144,PRESERVE ALL VALID SOURCE OBSERVATIONS
+trending_snapshots,"video_id, extraction_date, region",63187,PRESERVE ALL VALID SOURCE OBSERVATIONS
+control_snapshots,"video_id, extraction_date",3182,PRESERVE ALL VALID SOURCE OBSERVATIONS
+comments,"comment_id, source, extraction_date",4237654,PRESERVE ALL VALID SOURCE OBSERVATIONS
+comment_states,"video_id, extraction_date",35538,PRESERVE ALL VALID SOURCE OBSERVATIONS
+control_matches,"listed_video_id, control_video_id",12636,PRESERVE ALL VALID SOURCE OBSERVATIONS

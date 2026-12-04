@@ -1,0 +1,3 @@
+method,pairs,trending_videos,control_videos,mean_trending,mean_control,mean_difference,ci_low,ci_high,share_pairs_trending_more_positive,clear_difference,enough_pairs
+xlmr,4540,1104,422,-0.031,-0.151,0.12,0.058,0.18,0.658,True,True
+vader,4540,1104,422,0.169,0.106,0.063,0.006,0.114,0.606,True,True

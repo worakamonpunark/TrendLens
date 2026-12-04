@@ -1,0 +1,6 @@
+Validation Type,Total Checks,Passed Checks,Warning Checks,Failed Checks,Warning Violations,Blocking Violations,Status
+Primary Key Validation,9,9,0,0,0,0,PASS
+Foreign Key Validation,14,14,0,0,0,0,PASS
+Domain Constraint Validation,36,36,0,0,0,0,PASS
+Cross-Field Constraint Validation,11,10,1,0,1,0,PASS WITH WARNINGS
+Business Rule Validation,8,8,0,0,0,0,PASS

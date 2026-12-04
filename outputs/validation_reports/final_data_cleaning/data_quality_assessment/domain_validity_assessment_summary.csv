@@ -1,0 +1,17 @@
+Metric,Value
+Datasets Assessed,9
+Target Domain Constraints,36
+Source-level Domain Rules,46
+Total Rule Evaluations,24711948
+Missing Values,2047325
+Valid Values,22664623
+Domain Violations,0
+Rules with Violations,0
+Non-Missing Value Compliance (%),100.0
+Additional Comment Temporal Violations,159
+Domain Findings,6
+Verification Checks Passed,14
+Verification Checks Failed,0
+Domain Value Correction Required,NO
+Raw Source Data Modified,NO
+Final Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP

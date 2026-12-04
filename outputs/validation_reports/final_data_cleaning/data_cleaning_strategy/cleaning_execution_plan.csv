@@ -1,0 +1,7 @@
+Step,Implementation Stage,Primary Task,Expected Deliverable,Status
+8.4,Data Cleaning Implementation,"Apply missing value, placeholder and type conversion policies.",Cleaned source datasets and cleaning audit reports.,PENDING
+8.5,Data Transformation & Integration,Integrate entities and generate nine target tables.,Integrated relational datasets and metadata provenance.,PENDING
+8.6,Final Schema Validation,Finalize schema decisions and validate transformed datasets.,Validated target datasets and validation reports.,PENDING
+8.7,Final Loading Preparation,Apply approved schema revisions and prepare loading files.,Revised database schema and final loading manifest.,PENDING
+8.8,PostgreSQL Full Data Loading,Load target tables in foreign key dependency order.,Populated PostgreSQL database.,PENDING
+8.9,Data Loading Verification & Report,Verify loaded record counts and reconcile loading results.,Data loading verification report.,PENDING

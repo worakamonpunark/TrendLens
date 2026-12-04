@@ -1,0 +1,10 @@
+Table,Dependency Level,Parent Tables,Topological Position,Expected Records
+categories,1,,1,32
+channels,1,,2,11071
+videos,2,"categories, channels",3,22829
+channel_snapshots,2,channels,4,11144
+trending_snapshots,3,"categories, channels, videos",5,63187
+control_snapshots,3,"categories, channels, videos",6,3182
+comments,3,videos,7,4772618
+comment_states,3,videos,8,35538
+control_matches,3,"categories, channels, videos",9,12636

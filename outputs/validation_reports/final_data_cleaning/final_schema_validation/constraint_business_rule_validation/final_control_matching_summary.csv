@@ -1,0 +1,10 @@
+Metric,Value
+Total Match Records,12636.0
+Distinct Matched Listed Videos,2636.0
+Distinct Matched Control Videos,994.0
+Average Controls per Listed Video,4.7936
+Minimum Controls per Listed Video,1.0
+Maximum Controls per Listed Video,5.0
+Listed Videos with Five Controls,2397.0
+Listed Videos with Repeated Control Channels,0.0
+Trending and Control Video Role Overlap,8.0

@@ -1,0 +1,130 @@
+Dataset Key,Source Column,PostgreSQL Type,Total Records,Missing Values,Non-Missing Values,Valid Values,Invalid Values,Invalid Rate (%),Assessment Status
+categories,category_id,INTEGER,32,0,32,32,0,0.0,PASS
+categories,category_name,TEXT,32,0,32,32,0,0.0,PASS
+trending_channels,channel_id,TEXT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,channel_url,TEXT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,channel_title,TEXT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,custom_url,TEXT,10255,1201,9054,9054,0,0.0,PASS
+trending_channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,10255,0,10255,10255,0,0.0,PASS
+trending_channels,country,TEXT,10255,2670,7585,7585,0,0.0,PASS
+trending_channels,extraction_date,DATE,10255,0,10255,10255,0,0.0,PASS
+trending_channels,subscriber_count,BIGINT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,channel_view_count,BIGINT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,channel_video_count,BIGINT,10255,0,10255,10255,0,0.0,PASS
+trending_channels,subscribers_hidden,BOOLEAN,10255,0,10255,10255,0,0.0,PASS
+control_channels,channel_id,TEXT,889,0,889,889,0,0.0,PASS
+control_channels,channel_url,TEXT,889,0,889,889,0,0.0,PASS
+control_channels,channel_title,TEXT,889,0,889,889,0,0.0,PASS
+control_channels,custom_url,TEXT,889,3,886,886,0,0.0,PASS
+control_channels,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,889,0,889,889,0,0.0,PASS
+control_channels,country,TEXT,889,192,697,697,0,0.0,PASS
+control_channels,extraction_date,DATE,889,0,889,889,0,0.0,PASS
+control_channels,subscriber_count,BIGINT,889,0,889,889,0,0.0,PASS
+control_channels,channel_view_count,BIGINT,889,0,889,889,0,0.0,PASS
+control_channels,channel_video_count,BIGINT,889,0,889,889,0,0.0,PASS
+control_channels,subscribers_hidden,BOOLEAN,889,0,889,889,0,0.0,PASS
+trending_videos,video_id,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,title,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,description,TEXT,63187,1125,62062,62062,0,0.0,PASS
+trending_videos,tags,TEXT,63187,13159,50028,50028,0,0.0,PASS
+trending_videos,video_url,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,channel_id,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,category_id,INTEGER,63187,0,63187,63187,0,0.0,PASS
+trending_videos,published_at_utc,TIMESTAMP WITH TIME ZONE,63187,0,63187,63187,0,0.0,PASS
+trending_videos,language,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,duration_sec,INTEGER,63187,0,63187,63187,0,0.0,PASS
+trending_videos,definition,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,has_caption,BOOLEAN,63187,0,63187,63187,0,0.0,PASS
+trending_videos,live_broadcast,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,made_for_kids,BOOLEAN,63187,0,63187,63187,0,0.0,PASS
+trending_videos,paid_placement,BOOLEAN,63187,0,63187,63187,0,0.0,PASS
+trending_videos,extraction_date,DATE,63187,0,63187,63187,0,0.0,PASS
+trending_videos,region,TEXT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,63187,0,63187,63187,0,0.0,PASS
+trending_videos,rank,INTEGER,63187,0,63187,63187,0,0.0,PASS
+trending_videos,view_count,BIGINT,63187,0,63187,63187,0,0.0,PASS
+trending_videos,like_count,BIGINT,63187,455,62732,62732,0,0.0,PASS
+trending_videos,comment_count,BIGINT,63187,167,63020,63020,0,0.0,PASS
+trending_videos,age_days,DOUBLE PRECISION,63187,0,63187,63187,0,0.0,PASS
+trending_videos,views_per_day,DOUBLE PRECISION,63187,0,63187,63187,0,0.0,PASS
+trending_videos,engagement_rate,DOUBLE PRECISION,63187,611,62576,62576,0,0.0,PASS
+trending_videos,like_ratio,DOUBLE PRECISION,63187,455,62732,62732,0,0.0,PASS
+trending_videos,daily_view_gain,BIGINT,63187,30645,32542,32542,0,0.0,PASS
+trending_videos,rank_change,INTEGER,63187,32597,30590,30590,0,0.0,PASS
+trending_videos,is_new_entrant,BOOLEAN,63187,4760,58427,58427,0,0.0,PASS
+control_videos,video_id,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,title,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,description,TEXT,3182,796,2386,2386,0,0.0,PASS
+control_videos,tags,TEXT,3182,1596,1586,1586,0,0.0,PASS
+control_videos,video_url,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,channel_id,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,category_id,INTEGER,3182,0,3182,3182,0,0.0,PASS
+control_videos,published_at_utc,TIMESTAMP WITH TIME ZONE,3182,0,3182,3182,0,0.0,PASS
+control_videos,language,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,duration_sec,INTEGER,3182,0,3182,3182,0,0.0,PASS
+control_videos,definition,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,has_caption,BOOLEAN,3182,0,3182,3182,0,0.0,PASS
+control_videos,live_broadcast,TEXT,3182,0,3182,3182,0,0.0,PASS
+control_videos,made_for_kids,BOOLEAN,3182,0,3182,3182,0,0.0,PASS
+control_videos,paid_placement,BOOLEAN,3182,0,3182,3182,0,0.0,PASS
+control_videos,extraction_date,DATE,3182,0,3182,3182,0,0.0,PASS
+control_videos,extraction_ts_utc,TIMESTAMP WITH TIME ZONE,3182,0,3182,3182,0,0.0,PASS
+control_videos,view_count,BIGINT,3182,0,3182,3182,0,0.0,PASS
+control_videos,like_count,BIGINT,3182,13,3169,3169,0,0.0,PASS
+control_videos,comment_count,BIGINT,3182,12,3170,3170,0,0.0,PASS
+control_videos,age_days,DOUBLE PRECISION,3182,0,3182,3182,0,0.0,PASS
+control_videos,views_per_day,DOUBLE PRECISION,3182,0,3182,3182,0,0.0,PASS
+control_videos,engagement_rate,DOUBLE PRECISION,3182,25,3157,3157,0,0.0,PASS
+control_videos,like_ratio,DOUBLE PRECISION,3182,13,3169,3169,0,0.0,PASS
+control_videos,daily_view_gain,BIGINT,3182,2253,929,929,0,0.0,PASS
+comment_states,video_id,TEXT,35538,0,35538,35538,0,0.0,PASS
+comment_states,extraction_date,DATE,35538,0,35538,35538,0,0.0,PASS
+comment_states,last_pull_utc,TIMESTAMP WITH TIME ZONE,35538,0,35538,35538,0,0.0,PASS
+comment_states,last_comment_count,BIGINT,35538,95,35443,35443,0,0.0,PASS
+comment_states,status,TEXT,35538,0,35538,35538,0,0.0,PASS
+control_matches,listed_video_id,TEXT,12636,0,12636,12636,0,0.0,PASS
+control_matches,control_video_id,TEXT,12636,0,12636,12636,0,0.0,PASS
+control_matches,matched_date,DATE,12636,0,12636,12636,0,0.0,PASS
+control_matches,matched_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,12636,12636,0,0.0,PASS
+control_matches,source_data_date,DATE,12636,0,12636,12636,0,0.0,PASS
+control_matches,source_channel_data_date,DATE,12636,0,12636,12636,0,0.0,PASS
+control_matches,listed_category_id,INTEGER,12636,0,12636,12636,0,0.0,PASS
+control_matches,listed_published_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,12636,12636,0,0.0,PASS
+control_matches,listed_channel_id,TEXT,12636,0,12636,12636,0,0.0,PASS
+control_matches,listed_subscriber_count,BIGINT,12636,0,12636,12636,0,0.0,PASS
+control_matches,control_published_at_utc,TIMESTAMP WITH TIME ZONE,12636,0,12636,12636,0,0.0,PASS
+control_matches,control_channel_id,TEXT,12636,0,12636,12636,0,0.0,PASS
+control_matches,control_subscriber_count,BIGINT,12636,0,12636,12636,0,0.0,PASS
+control_matches,control_channel_data_date,TIMESTAMP WITHOUT TIME ZONE,12636,0,12636,12636,0,0.0,PASS
+control_matches,publication_gap_days,DOUBLE PRECISION,12636,0,12636,12636,0,0.0,PASS
+control_matches,subscriber_ratio,DOUBLE PRECISION,12636,0,12636,12636,0,0.0,PASS
+control_matches,window_days,INTEGER,12636,0,12636,12636,0,0.0,PASS
+control_matches,search_region,TEXT,12636,12636,0,0,0,0.0,ALL VALUES MISSING
+control_matches,search_order,TEXT,12636,0,12636,12636,0,0.0,PASS
+control_matches,candidate_pool_size,INTEGER,12636,0,12636,12636,0,0.0,PASS
+trending_comments,comment_id,TEXT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,video_id,TEXT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,extraction_date,DATE,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,region,TEXT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,comment_rank,INTEGER,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,text,TEXT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,like_count,BIGINT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,reply_count,BIGINT,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,published_at_utc,TIMESTAMP WITH TIME ZONE,4261190,0,4261190,4261190,0,0.0,PASS
+trending_comments,comment_language,TEXT,4261190,1082220,3178970,3178970,0,0.0,PASS
+trending_comments,is_english,BOOLEAN,4261190,1082220,3178970,3178970,0,0.0,PASS
+trending_comments,sentiment_compound,DOUBLE PRECISION,4261190,1899989,2361201,2361201,0,0.0,PASS
+trending_comments,sentiment_label,TEXT,4261190,1899989,2361201,2361201,0,0.0,PASS
+control_comments,comment_id,TEXT,511428,0,511428,511428,0,0.0,PASS
+control_comments,video_id,TEXT,511428,0,511428,511428,0,0.0,PASS
+control_comments,extraction_date,DATE,511428,0,511428,511428,0,0.0,PASS
+control_comments,region,TEXT,511428,511428,0,0,0,0.0,ALL VALUES MISSING
+control_comments,comment_rank,INTEGER,511428,0,511428,511428,0,0.0,PASS
+control_comments,text,TEXT,511428,0,511428,511428,0,0.0,PASS
+control_comments,like_count,BIGINT,511428,0,511428,511428,0,0.0,PASS
+control_comments,reply_count,BIGINT,511428,0,511428,511428,0,0.0,PASS
+control_comments,published_at_utc,TIMESTAMP WITH TIME ZONE,511428,0,511428,511428,0,0.0,PASS
+control_comments,comment_language,TEXT,511428,107355,404073,404073,0,0.0,PASS
+control_comments,is_english,BOOLEAN,511428,107355,404073,404073,0,0.0,PASS
+control_comments,sentiment_compound,DOUBLE PRECISION,511428,145490,365938,365938,0,0.0,PASS
+control_comments,sentiment_label,TEXT,511428,145490,365938,365938,0,0.0,PASS

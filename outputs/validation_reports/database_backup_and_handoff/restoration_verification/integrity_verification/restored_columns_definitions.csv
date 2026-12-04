@@ -1,0 +1,102 @@
+Table,Column Position,Column,Data Type,NOT NULL,Identity,Generated,Default Expression,Collation Schema,Collation Name
+categories,1,category_id,integer,True,,,,,
+categories,2,category_name,text,True,,,,pg_catalog,default
+channel_snapshots,1,channel_id,text,True,,,,pg_catalog,default
+channel_snapshots,2,extraction_date,date,True,,,,,
+channel_snapshots,3,source,text,True,,,,pg_catalog,default
+channel_snapshots,4,subscriber_count,bigint,False,,,,,
+channel_snapshots,5,channel_view_count,bigint,True,,,,,
+channel_snapshots,6,channel_video_count,bigint,True,,,,,
+channel_snapshots,7,subscribers_hidden,boolean,True,,,,,
+channels,1,channel_id,text,True,,,,pg_catalog,default
+channels,2,channel_url,text,True,,,,pg_catalog,default
+channels,3,channel_title,text,True,,,,pg_catalog,default
+channels,4,custom_url,text,False,,,,pg_catalog,default
+channels,5,channel_created_at_utc,timestamp with time zone,True,,,,,
+channels,6,country,text,False,,,,pg_catalog,default
+comment_states,1,video_id,text,True,,,,pg_catalog,default
+comment_states,2,extraction_date,date,True,,,,,
+comment_states,3,last_pull_utc,timestamp with time zone,True,,,,,
+comment_states,4,last_comment_count,bigint,False,,,,,
+comment_states,5,status,text,True,,,,pg_catalog,default
+comments,1,comment_id,text,True,,,,pg_catalog,default
+comments,2,video_id,text,True,,,,pg_catalog,default
+comments,3,extraction_date,date,True,,,,,
+comments,4,region,text,False,,,,pg_catalog,default
+comments,5,source,text,True,,,,pg_catalog,default
+comments,6,comment_rank,integer,True,,,,,
+comments,7,text,text,True,,,,pg_catalog,default
+comments,8,like_count,bigint,True,,,,,
+comments,9,reply_count,bigint,True,,,,,
+comments,10,published_at_utc,timestamp with time zone,True,,,,,
+comments,11,comment_language,text,False,,,,pg_catalog,default
+comments,12,is_english,boolean,False,,,,,
+comments,13,sentiment_compound,double precision,False,,,,,
+comments,14,sentiment_label,text,False,,,,pg_catalog,default
+control_matches,1,listed_video_id,text,True,,,,pg_catalog,default
+control_matches,2,control_video_id,text,True,,,,pg_catalog,default
+control_matches,3,matched_date,date,True,,,,,
+control_matches,4,matched_at_utc,timestamp with time zone,True,,,,,
+control_matches,5,source_data_date,date,True,,,,,
+control_matches,6,source_channel_data_date,date,True,,,,,
+control_matches,7,listed_category_id,integer,True,,,,,
+control_matches,8,listed_published_at_utc,timestamp with time zone,True,,,,,
+control_matches,9,listed_channel_id,text,True,,,,pg_catalog,default
+control_matches,10,listed_subscriber_count,bigint,True,,,,,
+control_matches,11,control_published_at_utc,timestamp with time zone,True,,,,,
+control_matches,12,control_channel_id,text,True,,,,pg_catalog,default
+control_matches,13,control_subscriber_count,bigint,True,,,,,
+control_matches,14,control_channel_data_ts,timestamp without time zone,True,,,,,
+control_matches,15,publication_gap_days,double precision,True,,,,,
+control_matches,16,subscriber_ratio,double precision,True,,,,,
+control_matches,17,window_days,integer,True,,,,,
+control_matches,18,search_region,text,False,,,,pg_catalog,default
+control_matches,19,search_order,text,True,,,,pg_catalog,default
+control_matches,20,candidate_pool_size,integer,True,,,,,
+control_snapshots,1,video_id,text,True,,,,pg_catalog,default
+control_snapshots,2,extraction_date,date,True,,,,,
+control_snapshots,3,extraction_ts_utc,timestamp with time zone,True,,,,,
+control_snapshots,4,observed_channel_id,text,True,,,,pg_catalog,default
+control_snapshots,5,observed_published_at_utc,timestamp with time zone,True,,,,,
+control_snapshots,6,view_count,bigint,True,,,,,
+control_snapshots,7,like_count,bigint,False,,,,,
+control_snapshots,8,comment_count,bigint,False,,,,,
+control_snapshots,9,age_days,double precision,True,,,,,
+control_snapshots,10,views_per_day,double precision,True,,,,,
+control_snapshots,11,engagement_rate,double precision,False,,,,,
+control_snapshots,12,like_ratio,double precision,False,,,,,
+control_snapshots,13,daily_view_gain,bigint,False,,,,,
+control_snapshots,14,observed_category_id,integer,True,,,,,
+trending_snapshots,1,video_id,text,True,,,,pg_catalog,default
+trending_snapshots,2,extraction_date,date,True,,,,,
+trending_snapshots,3,region,text,True,,,,pg_catalog,default
+trending_snapshots,4,extraction_ts_utc,timestamp with time zone,True,,,,,
+trending_snapshots,5,observed_channel_id,text,True,,,,pg_catalog,default
+trending_snapshots,6,observed_published_at_utc,timestamp with time zone,True,,,,,
+trending_snapshots,7,rank,integer,True,,,,,
+trending_snapshots,8,view_count,bigint,True,,,,,
+trending_snapshots,9,like_count,bigint,False,,,,,
+trending_snapshots,10,comment_count,bigint,False,,,,,
+trending_snapshots,11,age_days,double precision,True,,,,,
+trending_snapshots,12,views_per_day,double precision,True,,,,,
+trending_snapshots,13,engagement_rate,double precision,False,,,,,
+trending_snapshots,14,like_ratio,double precision,False,,,,,
+trending_snapshots,15,daily_view_gain,bigint,False,,,,,
+trending_snapshots,16,rank_change,integer,False,,,,,
+trending_snapshots,17,is_new_entrant,boolean,False,,,,,
+trending_snapshots,18,observed_category_id,integer,True,,,,,
+videos,1,video_id,text,True,,,,pg_catalog,default
+videos,2,title,text,True,,,,pg_catalog,default
+videos,3,description,text,False,,,,pg_catalog,default
+videos,4,tags,text,False,,,,pg_catalog,default
+videos,5,video_url,text,True,,,,pg_catalog,default
+videos,6,channel_id,text,True,,,,pg_catalog,default
+videos,7,category_id,integer,True,,,,,
+videos,8,published_at_utc,timestamp with time zone,True,,,,,
+videos,9,language,text,True,,,,pg_catalog,default
+videos,10,duration_sec,integer,True,,,,,
+videos,11,definition,text,True,,,,pg_catalog,default
+videos,12,has_caption,boolean,True,,,,,
+videos,13,live_broadcast,text,True,,,,pg_catalog,default
+videos,14,made_for_kids,boolean,True,,,,,
+videos,15,paid_placement,boolean,True,,,,,

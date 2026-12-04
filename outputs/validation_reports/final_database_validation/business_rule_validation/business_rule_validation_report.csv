@@ -1,0 +1,9 @@
+Rule ID,Business Rule,Affected Table,Evaluation Unit,Description,Expected Evaluations,Actual Evaluations,Valid Evaluations,Violations,Evaluation Count Match,Status
+BR-01,Maximum Control Matches,control_matches,Listed Video Group,Each listed video has at most five control matches.,2636,2636,2636,0,True,PASS
+BR-02,Distinct Control Channels,control_matches,Listed Video Group,Control channels are unique within each listed video group.,2636,2636,2636,0,True,PASS
+BR-03,Listed Video Membership,control_matches,Match Record,Every listed video appears in trending snapshots.,12636,12636,12636,0,True,PASS
+BR-04,Control Video Membership,control_matches,Match Record,Every matched control video appears in control snapshots.,12636,12636,12636,0,True,PASS
+BR-05,Trending Comment Membership,comments,Comment Observation,Trending comments reference videos observed in trending snapshots.,3726226,4261190,4261190,0,True,PASS
+BR-06,Control Comment Membership,comments,Comment Observation,Control comments reference videos observed in control snapshots.,511428,511428,511428,0,True,PASS
+BR-07,Comment State Membership,comment_states,Comment State Record,Every comment state references an observed trending video.,35538,35538,35538,0,True,PASS
+BR-08,Trending Rank Limit,trending_snapshots,Trending Observation,Trending ranks are between 1 and 200.,63187,63187,63187,0,True,PASS

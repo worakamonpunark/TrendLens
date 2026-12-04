@@ -1,0 +1,145 @@
+Schema,Table,Constraint Name,Constraint Type,Constraint Definition,Validated,Enforced,Deferrable,Initially Deferred
+youtube,categories,categories_category_id_not_null,NOT NULL,NOT NULL category_id,True,True,False,False
+youtube,categories,categories_category_name_not_null,NOT NULL,NOT NULL category_name,True,True,False,False
+youtube,categories,ck_categories_category_id_positive,CHECK,CHECK ((category_id > 0)),True,True,False,False
+youtube,categories,ck_categories_category_name_nonblank,CHECK,CHECK ((category_name ~ '[^[:space:]]'::text)),True,True,False,False
+youtube,categories,pk_categories,PRIMARY KEY,PRIMARY KEY (category_id),True,True,False,False
+youtube,channel_snapshots,channel_snapshots_channel_id_not_null,NOT NULL,NOT NULL channel_id,True,True,False,False
+youtube,channel_snapshots,channel_snapshots_channel_video_count_not_null,NOT NULL,NOT NULL channel_video_count,True,True,False,False
+youtube,channel_snapshots,channel_snapshots_channel_view_count_not_null,NOT NULL,NOT NULL channel_view_count,True,True,False,False
+youtube,channel_snapshots,channel_snapshots_extraction_date_not_null,NOT NULL,NOT NULL extraction_date,True,True,False,False
+youtube,channel_snapshots,channel_snapshots_source_not_null,NOT NULL,NOT NULL source,True,True,False,False
+youtube,channel_snapshots,channel_snapshots_subscribers_hidden_not_null,NOT NULL,NOT NULL subscribers_hidden,True,True,False,False
+youtube,channel_snapshots,ck_channel_snapshots_channel_video_count_nonnegative,CHECK,CHECK ((channel_video_count >= 0)),True,True,False,False
+youtube,channel_snapshots,ck_channel_snapshots_channel_view_count_nonnegative,CHECK,CHECK ((channel_view_count >= 0)),True,True,False,False
+youtube,channel_snapshots,ck_channel_snapshots_source_valid,CHECK,"CHECK ((source = ANY (ARRAY['trending'::text, 'control'::text])))",True,True,False,False
+youtube,channel_snapshots,ck_channel_snapshots_subscriber_count_nonnegative,CHECK,CHECK ((subscriber_count >= 0)),True,True,False,False
+youtube,channel_snapshots,fk_channel_snapshots_channel_id,FOREIGN KEY,FOREIGN KEY (channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,channel_snapshots,pk_channel_snapshots,PRIMARY KEY,"PRIMARY KEY (channel_id, extraction_date, source)",True,True,False,False
+youtube,channels,channels_channel_created_at_utc_not_null,NOT NULL,NOT NULL channel_created_at_utc,True,True,False,False
+youtube,channels,channels_channel_id_not_null,NOT NULL,NOT NULL channel_id,True,True,False,False
+youtube,channels,channels_channel_title_not_null,NOT NULL,NOT NULL channel_title,True,True,False,False
+youtube,channels,channels_channel_url_not_null,NOT NULL,NOT NULL channel_url,True,True,False,False
+youtube,channels,pk_channels,PRIMARY KEY,PRIMARY KEY (channel_id),True,True,False,False
+youtube,comment_states,ck_comment_states_last_comment_count_nonnegative,CHECK,CHECK ((last_comment_count >= 0)),True,True,False,False
+youtube,comment_states,ck_comment_states_status_nonblank,CHECK,CHECK ((status ~ '[^[:space:]]'::text)),True,True,False,False
+youtube,comment_states,comment_states_extraction_date_not_null,NOT NULL,NOT NULL extraction_date,True,True,False,False
+youtube,comment_states,comment_states_last_pull_utc_not_null,NOT NULL,NOT NULL last_pull_utc,True,True,False,False
+youtube,comment_states,comment_states_status_not_null,NOT NULL,NOT NULL status,True,True,False,False
+youtube,comment_states,comment_states_video_id_not_null,NOT NULL,NOT NULL video_id,True,True,False,False
+youtube,comment_states,fk_comment_states_video_id,FOREIGN KEY,FOREIGN KEY (video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,comment_states,pk_comment_states,PRIMARY KEY,"PRIMARY KEY (video_id, extraction_date)",True,True,False,False
+youtube,comments,ck_comments_comment_rank_positive,CHECK,CHECK ((comment_rank >= 1)),True,True,False,False
+youtube,comments,ck_comments_control_region_null,CHECK,CHECK (((source <> 'control'::text) OR (region IS NULL))),True,True,False,False
+youtube,comments,ck_comments_like_count_nonnegative,CHECK,CHECK ((like_count >= 0)),True,True,False,False
+youtube,comments,ck_comments_publication_before_collection,CHECK,CHECK ((((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1))),True,True,False,False
+youtube,comments,ck_comments_reply_count_nonnegative,CHECK,CHECK ((reply_count >= 0)),True,True,False,False
+youtube,comments,ck_comments_sentiment_compound_range,CHECK,CHECK (((sentiment_compound >= ('-1'::integer)::double precision) AND (sentiment_compound <= (1)::double precision))),True,True,False,False
+youtube,comments,ck_comments_sentiment_missingness_consistent,CHECK,CHECK (((sentiment_compound IS NULL) = (sentiment_label IS NULL))),True,True,False,False
+youtube,comments,ck_comments_source_valid,CHECK,"CHECK ((source = ANY (ARRAY['trending'::text, 'control'::text])))",True,True,False,False
+youtube,comments,ck_comments_trending_region_required,CHECK,CHECK (((source <> 'trending'::text) OR ((region IS NOT NULL) AND (region ~ '[^[:space:]]'::text)))),True,True,False,False
+youtube,comments,comments_comment_id_not_null,NOT NULL,NOT NULL comment_id,True,True,False,False
+youtube,comments,comments_comment_rank_not_null,NOT NULL,NOT NULL comment_rank,True,True,False,False
+youtube,comments,comments_extraction_date_not_null,NOT NULL,NOT NULL extraction_date,True,True,False,False
+youtube,comments,comments_like_count_not_null,NOT NULL,NOT NULL like_count,True,True,False,False
+youtube,comments,comments_published_at_utc_not_null,NOT NULL,NOT NULL published_at_utc,True,True,False,False
+youtube,comments,comments_reply_count_not_null,NOT NULL,NOT NULL reply_count,True,True,False,False
+youtube,comments,comments_source_not_null,NOT NULL,NOT NULL source,True,True,False,False
+youtube,comments,comments_text_not_null,NOT NULL,NOT NULL text,True,True,False,False
+youtube,comments,comments_video_id_not_null,NOT NULL,NOT NULL video_id,True,True,False,False
+youtube,comments,fk_comments_video_id,FOREIGN KEY,FOREIGN KEY (video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,comments,pk_comments,PRIMARY KEY,PRIMARY KEY (comment_id),True,True,False,False
+youtube,control_matches,ck_control_matches_candidate_pool_size_positive,CHECK,CHECK ((candidate_pool_size >= 1)),True,True,False,False
+youtube,control_matches,ck_control_matches_control_publication_before_match,CHECK,CHECK ((control_published_at_utc <= matched_at_utc)),True,True,False,False
+youtube,control_matches,ck_control_matches_control_subscriber_count_positive,CHECK,CHECK ((control_subscriber_count > 0)),True,True,False,False
+youtube,control_matches,ck_control_matches_different_channels,CHECK,CHECK ((listed_channel_id <> control_channel_id)),True,True,False,False
+youtube,control_matches,ck_control_matches_different_videos,CHECK,CHECK ((listed_video_id <> control_video_id)),True,True,False,False
+youtube,control_matches,ck_control_matches_listed_publication_before_match,CHECK,CHECK ((listed_published_at_utc <= matched_at_utc)),True,True,False,False
+youtube,control_matches,ck_control_matches_listed_subscriber_count_positive,CHECK,CHECK ((listed_subscriber_count > 0)),True,True,False,False
+youtube,control_matches,ck_control_matches_publication_gap_days_nonnegative,CHECK,CHECK (((publication_gap_days >= (0)::double precision) AND (publication_gap_days < 'Infinity'::double precision))),True,True,False,False
+youtube,control_matches,ck_control_matches_publication_gap_within_window,CHECK,CHECK ((publication_gap_days <= (window_days)::double precision)),True,True,False,False
+youtube,control_matches,ck_control_matches_subscriber_ratio_range,CHECK,CHECK (((subscriber_ratio >= (0.5)::double precision) AND (subscriber_ratio <= (2)::double precision))),True,True,False,False
+youtube,control_matches,ck_control_matches_window_days_valid,CHECK,"CHECK ((window_days = ANY (ARRAY[3, 7])))",True,True,False,False
+youtube,control_matches,control_matches_candidate_pool_size_not_null,NOT NULL,NOT NULL candidate_pool_size,True,True,False,False
+youtube,control_matches,control_matches_control_channel_data_ts_not_null,NOT NULL,NOT NULL control_channel_data_ts,True,True,False,False
+youtube,control_matches,control_matches_control_channel_id_not_null,NOT NULL,NOT NULL control_channel_id,True,True,False,False
+youtube,control_matches,control_matches_control_published_at_utc_not_null,NOT NULL,NOT NULL control_published_at_utc,True,True,False,False
+youtube,control_matches,control_matches_control_subscriber_count_not_null,NOT NULL,NOT NULL control_subscriber_count,True,True,False,False
+youtube,control_matches,control_matches_control_video_id_not_null,NOT NULL,NOT NULL control_video_id,True,True,False,False
+youtube,control_matches,control_matches_listed_category_id_not_null,NOT NULL,NOT NULL listed_category_id,True,True,False,False
+youtube,control_matches,control_matches_listed_channel_id_not_null,NOT NULL,NOT NULL listed_channel_id,True,True,False,False
+youtube,control_matches,control_matches_listed_published_at_utc_not_null,NOT NULL,NOT NULL listed_published_at_utc,True,True,False,False
+youtube,control_matches,control_matches_listed_subscriber_count_not_null,NOT NULL,NOT NULL listed_subscriber_count,True,True,False,False
+youtube,control_matches,control_matches_listed_video_id_not_null,NOT NULL,NOT NULL listed_video_id,True,True,False,False
+youtube,control_matches,control_matches_matched_at_utc_not_null,NOT NULL,NOT NULL matched_at_utc,True,True,False,False
+youtube,control_matches,control_matches_matched_date_not_null,NOT NULL,NOT NULL matched_date,True,True,False,False
+youtube,control_matches,control_matches_publication_gap_days_not_null,NOT NULL,NOT NULL publication_gap_days,True,True,False,False
+youtube,control_matches,control_matches_search_order_not_null,NOT NULL,NOT NULL search_order,True,True,False,False
+youtube,control_matches,control_matches_source_channel_data_date_not_null,NOT NULL,NOT NULL source_channel_data_date,True,True,False,False
+youtube,control_matches,control_matches_source_data_date_not_null,NOT NULL,NOT NULL source_data_date,True,True,False,False
+youtube,control_matches,control_matches_subscriber_ratio_not_null,NOT NULL,NOT NULL subscriber_ratio,True,True,False,False
+youtube,control_matches,control_matches_window_days_not_null,NOT NULL,NOT NULL window_days,True,True,False,False
+youtube,control_matches,fk_control_matches_control_channel_id,FOREIGN KEY,FOREIGN KEY (control_channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,control_matches,fk_control_matches_control_video_id,FOREIGN KEY,FOREIGN KEY (control_video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,control_matches,fk_control_matches_listed_category_id,FOREIGN KEY,FOREIGN KEY (listed_category_id) REFERENCES youtube.categories(category_id),True,True,False,False
+youtube,control_matches,fk_control_matches_listed_channel_id,FOREIGN KEY,FOREIGN KEY (listed_channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,control_matches,fk_control_matches_listed_video_id,FOREIGN KEY,FOREIGN KEY (listed_video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,control_matches,pk_control_matches,PRIMARY KEY,"PRIMARY KEY (listed_video_id, control_video_id)",True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_age_days_nonnegative,CHECK,CHECK (((age_days >= (0)::double precision) AND (age_days < 'Infinity'::double precision))),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_comment_count_nonnegative,CHECK,CHECK ((comment_count >= 0)),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_engagement_rate_nonnegative,CHECK,CHECK (((engagement_rate >= (0)::double precision) AND (engagement_rate < 'Infinity'::double precision))),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_like_count_nonnegative,CHECK,CHECK ((like_count >= 0)),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_like_ratio_nonnegative,CHECK,CHECK (((like_ratio >= (0)::double precision) AND (like_ratio < 'Infinity'::double precision))),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_publication_before_extraction,CHECK,CHECK ((observed_published_at_utc <= extraction_ts_utc)),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_view_count_nonnegative,CHECK,CHECK ((view_count >= 0)),True,True,False,False
+youtube,control_snapshots,ck_control_snapshots_views_per_day_nonnegative,CHECK,CHECK (((views_per_day >= (0)::double precision) AND (views_per_day < 'Infinity'::double precision))),True,True,False,False
+youtube,control_snapshots,control_snapshots_age_days_not_null,NOT NULL,NOT NULL age_days,True,True,False,False
+youtube,control_snapshots,control_snapshots_extraction_date_not_null,NOT NULL,NOT NULL extraction_date,True,True,False,False
+youtube,control_snapshots,control_snapshots_extraction_ts_utc_not_null,NOT NULL,NOT NULL extraction_ts_utc,True,True,False,False
+youtube,control_snapshots,control_snapshots_observed_channel_id_not_null,NOT NULL,NOT NULL observed_channel_id,True,True,False,False
+youtube,control_snapshots,control_snapshots_observed_published_at_utc_not_null,NOT NULL,NOT NULL observed_published_at_utc,True,True,False,False
+youtube,control_snapshots,control_snapshots_video_id_not_null,NOT NULL,NOT NULL video_id,True,True,False,False
+youtube,control_snapshots,control_snapshots_view_count_not_null,NOT NULL,NOT NULL view_count,True,True,False,False
+youtube,control_snapshots,control_snapshots_views_per_day_not_null,NOT NULL,NOT NULL views_per_day,True,True,False,False
+youtube,control_snapshots,fk_control_snapshots_observed_channel_id,FOREIGN KEY,FOREIGN KEY (observed_channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,control_snapshots,fk_control_snapshots_video_id,FOREIGN KEY,FOREIGN KEY (video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,control_snapshots,pk_control_snapshots,PRIMARY KEY,"PRIMARY KEY (video_id, extraction_date)",True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_age_days_nonnegative,CHECK,CHECK (((age_days >= (0)::double precision) AND (age_days < 'Infinity'::double precision))),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_comment_count_nonnegative,CHECK,CHECK ((comment_count >= 0)),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_engagement_rate_nonnegative,CHECK,CHECK (((engagement_rate >= (0)::double precision) AND (engagement_rate < 'Infinity'::double precision))),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_like_count_nonnegative,CHECK,CHECK ((like_count >= 0)),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_like_ratio_nonnegative,CHECK,CHECK (((like_ratio >= (0)::double precision) AND (like_ratio < 'Infinity'::double precision))),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_rank_positive,CHECK,CHECK ((rank >= 1)),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_region_nonblank,CHECK,CHECK ((region ~ '[^[:space:]]'::text)),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_view_count_nonnegative,CHECK,CHECK ((view_count >= 0)),True,True,False,False
+youtube,trending_snapshots,ck_trending_snapshots_views_per_day_nonnegative,CHECK,CHECK (((views_per_day >= (0)::double precision) AND (views_per_day < 'Infinity'::double precision))),True,True,False,False
+youtube,trending_snapshots,fk_trending_snapshots_observed_channel_id,FOREIGN KEY,FOREIGN KEY (observed_channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,trending_snapshots,fk_trending_snapshots_video_id,FOREIGN KEY,FOREIGN KEY (video_id) REFERENCES youtube.videos(video_id),True,True,False,False
+youtube,trending_snapshots,pk_trending_snapshots,PRIMARY KEY,"PRIMARY KEY (video_id, extraction_date, region)",True,True,False,False
+youtube,trending_snapshots,trending_snapshots_age_days_not_null,NOT NULL,NOT NULL age_days,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_extraction_date_not_null,NOT NULL,NOT NULL extraction_date,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_extraction_ts_utc_not_null,NOT NULL,NOT NULL extraction_ts_utc,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_observed_channel_id_not_null,NOT NULL,NOT NULL observed_channel_id,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_observed_published_at_utc_not_null,NOT NULL,NOT NULL observed_published_at_utc,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_rank_not_null,NOT NULL,NOT NULL rank,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_region_not_null,NOT NULL,NOT NULL region,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_video_id_not_null,NOT NULL,NOT NULL video_id,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_view_count_not_null,NOT NULL,NOT NULL view_count,True,True,False,False
+youtube,trending_snapshots,trending_snapshots_views_per_day_not_null,NOT NULL,NOT NULL views_per_day,True,True,False,False
+youtube,videos,ck_videos_duration_sec_nonnegative,CHECK,CHECK ((duration_sec >= 0)),True,True,False,False
+youtube,videos,fk_videos_category_id,FOREIGN KEY,FOREIGN KEY (category_id) REFERENCES youtube.categories(category_id),True,True,False,False
+youtube,videos,fk_videos_channel_id,FOREIGN KEY,FOREIGN KEY (channel_id) REFERENCES youtube.channels(channel_id),True,True,False,False
+youtube,videos,pk_videos,PRIMARY KEY,PRIMARY KEY (video_id),True,True,False,False
+youtube,videos,videos_category_id_not_null,NOT NULL,NOT NULL category_id,True,True,False,False
+youtube,videos,videos_channel_id_not_null,NOT NULL,NOT NULL channel_id,True,True,False,False
+youtube,videos,videos_definition_not_null,NOT NULL,NOT NULL definition,True,True,False,False
+youtube,videos,videos_duration_sec_not_null,NOT NULL,NOT NULL duration_sec,True,True,False,False
+youtube,videos,videos_has_caption_not_null,NOT NULL,NOT NULL has_caption,True,True,False,False
+youtube,videos,videos_language_not_null,NOT NULL,NOT NULL language,True,True,False,False
+youtube,videos,videos_live_broadcast_not_null,NOT NULL,NOT NULL live_broadcast,True,True,False,False
+youtube,videos,videos_made_for_kids_not_null,NOT NULL,NOT NULL made_for_kids,True,True,False,False
+youtube,videos,videos_paid_placement_not_null,NOT NULL,NOT NULL paid_placement,True,True,False,False
+youtube,videos,videos_published_at_utc_not_null,NOT NULL,NOT NULL published_at_utc,True,True,False,False
+youtube,videos,videos_title_not_null,NOT NULL,NOT NULL title,True,True,False,False
+youtube,videos,videos_video_id_not_null,NOT NULL,NOT NULL video_id,True,True,False,False
+youtube,videos,videos_video_url_not_null,NOT NULL,NOT NULL video_url,True,True,False,False

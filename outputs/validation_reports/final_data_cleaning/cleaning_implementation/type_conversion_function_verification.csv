@@ -1,0 +1,9 @@
+PostgreSQL Type,Converted Dtype,Dtype Match,Missing Values Preserved,Record Count Preserved,Value Check,Status
+TEXT,string,True,True,True,True,PASS
+INTEGER,Int32,True,True,True,True,PASS
+BIGINT,Int64,True,True,True,True,PASS
+DOUBLE PRECISION,Float64,True,True,True,True,PASS
+BOOLEAN,boolean,True,True,True,True,PASS
+DATE,object,True,True,True,True,PASS
+TIMESTAMPTZ,"datetime64[us, UTC]",True,True,True,True,PASS
+TIMESTAMP,datetime64[us],True,True,True,True,PASS

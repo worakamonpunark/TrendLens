@@ -1,0 +1,2 @@
+Dataset Key,Source Column,Target Table,Target Column,PostgreSQL Type,Nullable,Mapping Type,Generated Value,Strategy Status
+control_matches,control_channel_data_date,control_matches,control_channel_data_ts,TIMESTAMP WITHOUT TIME ZONE,NO,RENAMED,,DEFINED - PENDING IMPLEMENTATION

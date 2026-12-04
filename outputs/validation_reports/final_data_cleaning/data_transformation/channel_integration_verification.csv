@@ -1,0 +1,13 @@
+Validation Check,Status
+Canonical channel record count,PASS
+Channel snapshot record count,PASS
+Unique channel entities,PASS
+All source channel IDs preserved,PASS
+Channel entity schema validation,PASS
+Channel snapshot schema validation,PASS
+No orphan channel snapshots,PASS
+All channels have observations,PASS
+All source observations preserved,PASS
+Canonical metadata provenance recorded,PASS
+Shared channel observations preserved,PASS
+No unresolved channel metadata conflicts,PASS

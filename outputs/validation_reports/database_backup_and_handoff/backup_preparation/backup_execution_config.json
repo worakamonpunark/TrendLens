@@ -1,0 +1,225 @@
+{
+    "prepared_at_utc": "2026-11-29T16:15:21.792604+00:00",
+    "database": "youtube_research",
+    "schema": "youtube",
+    "host": "localhost",
+    "port": 5432,
+    "user": "postgres",
+    "server_version": "18.6",
+    "utilities": {
+        "pg_dump": "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_dump.exe",
+        "pg_restore": "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_restore.exe",
+        "psql": "C:\\Program Files\\PostgreSQL\\18\\bin\\psql.exe",
+        "createdb": "C:\\Program Files\\PostgreSQL\\18\\bin\\createdb.exe",
+        "dropdb": "C:\\Program Files\\PostgreSQL\\18\\bin\\dropdb.exe"
+    },
+    "backup_file": "C:\\TrendLens\\outputs\\database_backup\\youtube_research_20261129_161521_617050.dump",
+    "backup_format": "custom",
+    "compression": "gzip:6",
+    "restore_test_database": "youtube_research_restore_test_20261129_161521_617050",
+    "expected_tables": 9,
+    "expected_columns": 101,
+    "expected_records": 4932237,
+    "expected_constraints": 147,
+    "expected_indexes": 27,
+    "source_database_size_bytes": 1551226559,
+    "table_registry": {
+        "categories": {
+            "records": 32,
+            "columns": [
+                "category_id",
+                "category_name"
+            ],
+            "primary_key": [
+                "category_id"
+            ]
+        },
+        "channels": {
+            "records": 11071,
+            "columns": [
+                "channel_id",
+                "channel_url",
+                "channel_title",
+                "custom_url",
+                "channel_created_at_utc",
+                "country"
+            ],
+            "primary_key": [
+                "channel_id"
+            ]
+        },
+        "videos": {
+            "records": 22829,
+            "columns": [
+                "video_id",
+                "title",
+                "description",
+                "tags",
+                "video_url",
+                "channel_id",
+                "category_id",
+                "published_at_utc",
+                "language",
+                "duration_sec",
+                "definition",
+                "has_caption",
+                "live_broadcast",
+                "made_for_kids",
+                "paid_placement"
+            ],
+            "primary_key": [
+                "video_id"
+            ]
+        },
+        "channel_snapshots": {
+            "records": 11144,
+            "columns": [
+                "channel_id",
+                "extraction_date",
+                "source",
+                "subscriber_count",
+                "channel_view_count",
+                "channel_video_count",
+                "subscribers_hidden"
+            ],
+            "primary_key": [
+                "channel_id",
+                "extraction_date",
+                "source"
+            ]
+        },
+        "trending_snapshots": {
+            "records": 63187,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "region",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "rank",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "rank_change",
+                "is_new_entrant",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date",
+                "region"
+            ]
+        },
+        "control_snapshots": {
+            "records": 3182,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "extraction_ts_utc",
+                "observed_channel_id",
+                "observed_published_at_utc",
+                "view_count",
+                "like_count",
+                "comment_count",
+                "age_days",
+                "views_per_day",
+                "engagement_rate",
+                "like_ratio",
+                "daily_view_gain",
+                "observed_category_id"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        "comments": {
+            "records": 4772618,
+            "columns": [
+                "comment_id",
+                "video_id",
+                "extraction_date",
+                "region",
+                "source",
+                "comment_rank",
+                "text",
+                "like_count",
+                "reply_count",
+                "published_at_utc",
+                "comment_language",
+                "is_english",
+                "sentiment_compound",
+                "sentiment_label"
+            ],
+            "primary_key": [
+                "comment_id",
+                "source",
+                "extraction_date"
+            ]
+        },
+        "comment_states": {
+            "records": 35538,
+            "columns": [
+                "video_id",
+                "extraction_date",
+                "last_pull_utc",
+                "last_comment_count",
+                "status"
+            ],
+            "primary_key": [
+                "video_id",
+                "extraction_date"
+            ]
+        },
+        "control_matches": {
+            "records": 12636,
+            "columns": [
+                "listed_video_id",
+                "control_video_id",
+                "matched_date",
+                "matched_at_utc",
+                "source_data_date",
+                "source_channel_data_date",
+                "listed_category_id",
+                "listed_published_at_utc",
+                "listed_channel_id",
+                "listed_subscriber_count",
+                "control_published_at_utc",
+                "control_channel_id",
+                "control_subscriber_count",
+                "control_channel_data_ts",
+                "publication_gap_days",
+                "subscriber_ratio",
+                "window_days",
+                "search_region",
+                "search_order",
+                "candidate_pool_size"
+            ],
+            "primary_key": [
+                "listed_video_id",
+                "control_video_id"
+            ]
+        }
+    },
+    "original_database_modification_allowed": false,
+    "backup_environment_passed": true,
+    "ready_for_backup": false,
+    "backup_completed": true,
+    "restoration_verified": true,
+    "backup_file_size_bytes": 317123255,
+    "backup_sha256": "1fc54941e0d801f904dd71e3e6580cabc689c3d10cb09c563603bbb24296c434",
+    "backup_manifest_file": "C:\\TrendLens\\outputs\\validation_reports\\database_backup_and_handoff\\backup_execution\\database_backup_manifest.json",
+    "ready_for_restoration_test": false,
+    "restoration_execution_completed": true,
+    "ready_for_full_integrity_verification": false,
+    "restoration_execution_manifest_file": "C:\\TrendLens\\outputs\\validation_reports\\database_backup_and_handoff\\restoration_verification\\restoration_execution_manifest.json",
+    "full_archive_data_verified": true,
+    "ready_for_final_handoff": true,
+    "final_restoration_manifest_file": "C:\\TrendLens\\outputs\\validation_reports\\database_backup_and_handoff\\restoration_verification\\integrity_verification\\final_restoration_verification_manifest.json"
+}

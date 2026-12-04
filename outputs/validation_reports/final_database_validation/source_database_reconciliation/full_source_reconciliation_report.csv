@@ -1,0 +1,10 @@
+Target Table,Expected Records,Source Records,Database Records,Columns Compared,Field Values Compared,Matched Records,Source-only Records,Database-only Records,Source Bytes Processed,SHA-256 Match,COPY Seconds,Comparison Seconds,Total Seconds,Status
+categories,32,32,32,2,64,32,0,0,526,True,0.001,0.002,0.021,PASS
+channels,11071,11071,11071,6,66426,11071,0,0,1546646,True,0.02,0.014,0.043,PASS
+videos,22829,22829,22829,15,342435,22829,0,0,31007892,True,0.307,0.295,0.635,PASS
+channel_snapshots,11144,11144,11144,7,78008,11144,0,0,800434,True,0.013,0.011,0.036,PASS
+trending_snapshots,63187,63187,63187,18,1137366,63187,0,0,11002251,True,0.266,0.112,0.402,PASS
+control_snapshots,3182,3182,3182,14,44548,3182,0,0,510725,True,0.013,0.013,0.035,PASS
+comments,4772618,4772618,4772618,14,66816652,4772618,0,0,910174469,True,80.031,511.147,597.892,PASS
+comment_states,35538,35538,35538,5,177690,35538,0,0,2017225,True,0.212,0.088,0.34,PASS
+control_matches,12636,12636,12636,20,252720,12636,0,0,3283574,True,0.277,0.109,0.412,PASS

@@ -1,0 +1,27 @@
+Component,Metric,Value
+Assessment Coverage,Primary Datasets Assessed,9
+Assessment Coverage,Source Records Assessed,4898337
+Assessment Coverage,Source Field Definitions Assessed,154
+Assessment Coverage,Total Cells Assessed,70014924
+Missingness Results,Fields Without Confirmed Missing Values,119
+Missingness Results,Partially Missing Fields,30
+Missingness Results,Completely Missing Fields,5
+Missingness Results,Confirmed Missing Cells,7096562
+Missingness Results,Overall Missing Cell Rate (%),10.1358
+Source Key Assessment,Source Key Fields Assessed,14
+Source Key Assessment,Source Key Fields Passed,14
+Source Key Assessment,Missing Source Key Cells,0
+Placeholder Investigation,Potential Placeholder Cells,66399
+Placeholder Investigation,Potential Placeholder Cells Reviewed,66399
+Placeholder Investigation,Valid Live Broadcast Category Cells,66368
+Placeholder Investigation,Literal Comment Text Cells Retained Conservatively,31
+Interpretation,Fields Requiring Interpretation,39
+Interpretation,Fields With Documented Interpretations,39
+Interpretation,Missingness Categories,7
+Interpretation,Proposed Treatment Categories,4
+Interpretation,Fields Requiring Follow-up,18
+Interpretation,Unmapped Fields,0
+Final Verification,Verification Checks,27
+Final Verification,Passed Checks,27
+Final Verification,Failed Checks,0
+Final Verification,Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP

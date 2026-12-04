@@ -1,0 +1,9 @@
+Metric,Result
+Total Records,12636
+Missing Timestamp Values,0
+Invalid Timestamp Values,0
+Explicit Timezone Indicators,0
+Distinct Timestamp Values,152
+Earliest Recorded Timestamp,2026-11-16 01:52:32
+Latest Recorded Timestamp,2026-11-23 15:14:22
+Timezone-Naive Representation,True

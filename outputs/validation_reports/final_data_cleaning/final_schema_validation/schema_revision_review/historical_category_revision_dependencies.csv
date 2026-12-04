@@ -1,0 +1,11 @@
+Affected Deliverable,Required Update
+Relational Database Design,Add observed_category_id to both snapshot tables
+Entity Relationship Diagram,Add two category foreign key relationships
+Data Dictionary,Distinguish canonical and observed categories
+Schema Validation,Validate both required INTEGER fields
+Foreign Key Validation,Validate historical category references
+PostgreSQL Table Definitions,Add two required INTEGER columns
+PostgreSQL Constraints,Add two category foreign key constraints
+PostgreSQL Indexes,Add supporting indexes for category foreign keys
+Analytical SQL Queries,Use observed categories for historical analysis
+Deployment Documentation,Update final schema and implementation guide

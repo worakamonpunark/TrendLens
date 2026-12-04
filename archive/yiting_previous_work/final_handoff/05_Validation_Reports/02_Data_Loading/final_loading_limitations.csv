@@ -1,0 +1,8 @@
+Limitation ID,Area,Description,Treatment,Follow-up,Status
+LOAD-L01,Temporal Data Quality,One trending video publication timestamp exceeds the recorded batch extraction timestamp by 22 seconds.,Original timestamps preserved.,Confirm extraction timestamp semantics.,OPEN WARNING
+LOAD-L02,Temporal Data Quality,159 comments were published after the recorded extraction date in Eastern Time.,Original records and timestamps preserved.,Confirm cross-midnight collection semantics.,OPEN WARNING
+LOAD-L03,Timestamp Semantics,The timezone of control_channel_data_ts remains unconfirmed.,Stored as TIMESTAMP WITHOUT TIME ZONE.,Confirm timezone with the extraction team.,OPEN WARNING
+LOAD-L04,Source-to-Database Reconciliation,"Record counts, NULL counts and source file hashes have been reconciled, but full field-level database comparison is pending.",Retain validated source files and manifests.,Step 9.5 — Source-to-DB Reconciliation.,PENDING STEP 9
+LOAD-L05,Database Integrity,"Database constraints are active, but independent data-level integrity queries remain pending.",All constraints retained during loading.,Step 9.2–9.4 — Integrity and business rules.,PENDING STEP 9
+LOAD-L06,Database Performance,"All 27 indexes are valid, ready and live, but actual query performance is untested.",Retain all implemented indexes.,Step 9.6 — Query and Index Performance.,PENDING STEP 9
+LOAD-L07,Deployment Reproducibility,Fresh deployment using the revised SQL scripts has not been independently tested.,Final deployment scripts retained.,Test separately if required for delivery.,OPEN LIMITATION

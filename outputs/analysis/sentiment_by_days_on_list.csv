@@ -1,0 +1,5 @@
+days_group,videos,xlmr_mean,xlmr_negative,vader_mean,enough_videos
+1 day,620,-0.02,0.348,0.176,True
+2-3 days,375,-0.019,0.363,0.162,True
+4-7 days,112,0.025,0.344,0.194,True
+8 days or more,5,0.34,0.18,0.215,False

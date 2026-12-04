@@ -1,0 +1,9 @@
+Rule ID,PostgreSQL Type,Validation Rule,Validation Policy,Target Fields
+DT-01,TEXT,Validate text representation and reject NUL characters.,Preserve original text values.,37
+DT-02,INTEGER,Validate integer syntax and signed 32-bit range.,Reject decimal and out-of-range values.,11
+DT-03,BIGINT,Validate integer syntax and signed 64-bit range.,Avoid floating-point conversion.,16
+DT-04,DOUBLE PRECISION,Validate numeric syntax and finite floating-point values.,Reject NaN and positive or negative infinity.,11
+DT-05,BOOLEAN,Validate canonical Boolean values.,Reject ambiguous or unsupported values.,6
+DT-06,DATE,Validate YYYY-MM-DD format and calendar validity.,Reject invalid calendar dates.,8
+DT-07,TIMESTAMP WITH TIME ZONE,Validate timestamp syntax and explicit timezone information.,Do not assume a timezone for naive timestamps.,11
+DT-08,TIMESTAMP WITHOUT TIME ZONE,Validate timestamp syntax without timezone information.,Preserve timezone-naive values.,1

@@ -1,0 +1,11 @@
+Parameter,Value
+Utility,C:\Program Files\PostgreSQL\18\bin\pg_dump.exe
+Database,youtube_research
+Host,localhost
+Port,5432
+Format,custom
+Compression,gzip:6
+Backup Scope,Complete database
+Temporary Output,C:\TrendLens\outputs\database_backup\youtube_research_20261129_161521_617050.dump.partial
+Final Output,C:\TrendLens\outputs\database_backup\youtube_research_20261129_161521_617050.dump
+Lock Wait Timeout,30 seconds

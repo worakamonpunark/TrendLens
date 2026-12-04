@@ -1,0 +1,17 @@
+Table,Index Name,Indexed Columns,Index Category,Purpose,Index Method,Unique Index
+videos,idx_videos_category_id,['category_id'],Foreign Key Support,Category joins and category-based analysis,btree,False
+videos,idx_videos_channel_id,['channel_id'],Foreign Key Support,Channel joins and video retrieval,btree,False
+trending_snapshots,idx_trending_observed_channel,['observed_channel_id'],Foreign Key Support,Historical trending channel joins,btree,False
+control_snapshots,idx_control_observed_channel,['observed_channel_id'],Foreign Key Support,Historical control channel joins,btree,False
+comments,idx_comments_video_date,"['video_id', 'extraction_date']",Foreign Key Support,Video comment retrieval and temporal analysis,btree,False
+control_matches,idx_matches_control_video,['control_video_id'],Foreign Key Support,Reverse control video matching lookup,btree,False
+control_matches,idx_matches_listed_channel,['listed_channel_id'],Foreign Key Support,Trending channel joins,btree,False
+control_matches,idx_matches_control_channel,['control_channel_id'],Foreign Key Support,Control channel joins,btree,False
+control_matches,idx_matches_listed_category,['listed_category_id'],Foreign Key Support,Matched video category joins,btree,False
+trending_snapshots,idx_trending_date_region,"['extraction_date', 'region']",Analytical and Loading,Daily regional batch retrieval and replacement,btree,False
+trending_snapshots,idx_trending_region_date,"['region', 'extraction_date']",Analytical and Loading,Regional time-series analysis,btree,False
+control_snapshots,idx_control_date,['extraction_date'],Analytical and Loading,Daily control snapshot retrieval,btree,False
+channel_snapshots,idx_channel_snapshots_date,['extraction_date'],Analytical and Loading,Daily channel snapshot retrieval,btree,False
+comments,idx_comments_date_source,"['extraction_date', 'source']",Analytical and Loading,Daily comments by collection source,btree,False
+comment_states,idx_comment_states_date,['extraction_date'],Analytical and Loading,Daily comment collection monitoring,btree,False
+control_matches,idx_matches_date,['matched_date'],Analytical and Loading,Date-based matching retrieval,btree,False

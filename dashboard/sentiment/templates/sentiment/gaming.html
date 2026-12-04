@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "sentiment/_macros.html" import chart, select, ai, bullets, video_card, ticks, scope %}
+{% block title %}Gaming deep dive{% endblock %}
+{% block content %}
+<h1>Gaming deep dive</h1>
+<p class="lead">Gaming is the largest category, and a large part of it is GTA 6. What separates the best-received Gaming videos from the worst-received ones?</p>
+{{ scope("Trending Gaming videos of the US, Canada, the UK and Australia that have comment scores (797 videos). The most positive quarter (about 200 videos) is compared with the least positive quarter (about 200 videos); all of it falls in the GTA 6 launch window.") }}
+
+<div class="grid g2">
+  <div>
+    <div class="controls">
+      {{ select("Best vs worst by", "g-feat", "kind", [("sentiment", "Sentiment (top and bottom quarter)"), ("engagement", "Engagement rate")], "sentiment") }}
+    </div>
+    <div class="card flush">{{ chart("g-feat", "gaming_features") }}</div>
+  </div>
+  <div>
+    <div class="controls" style="visibility:hidden"><label>.<select></select></label></div>
+    <div class="card flush">{{ chart("g-games", "gaming_games") }}</div>
+  </div>
+</div>
+
+{% if factors %}
+<h2>What makes a Gaming video well received {{ ai("Gemini read the comments of " ~ factors.videos ~ " videos") }}</h2>
+<div class="grid g3">
+  <div class="card"><h3>Well received</h3>{{ ticks(factors.well, "love") }}</div>
+  <div class="card"><h3>Poorly received</h3>{{ ticks(factors.poor, "no") }}</div>
+  <div class="card"><h3>Ideas for creators</h3><p class="small muted">Ideas from the data, not tested advice.</p>{{ ticks(factors.ideas, "idea") }}</div>
+</div>
+{% if factors.caution %}<p class="note warn" style="margin-top:12px"><b>Caution.</b> {{ factors.caution }} Both groups are mostly GTA 6 streams from the launch window, so this shows what was well received now.</p>{% endif %}
+{% endif %}
+
+<h2>The videos behind it {{ ai("Gemini read the comments of these videos") }}</h2>
+<div class="chips">
+  <button class="chip active" data-rows="g-list" data-attr="group" data-value="all">All</button>
+  {% for g in groups %}<button class="chip" data-rows="g-list" data-attr="group" data-value="{{ g }}">{{ g }}</button>{% endfor %}
+</div>
+<div id="g-list">
+  {% for v in videos %}{{ video_card(v, ("group", v.group)) }}{% endfor %}
+  {% if not videos %}<div class="note warn">gaming_best_vs_worst_reading.csv was not found. Run cell 7.6l.</div>{% endif %}
+</div>
+{% endblock %}

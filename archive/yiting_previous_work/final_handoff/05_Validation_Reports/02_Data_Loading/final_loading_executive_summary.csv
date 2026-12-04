@@ -1,0 +1,25 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+Target Tables,9
+Physical Columns,101
+Committed Records,4376893
+Committed NULL Values,6252720
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Active Constraints,147
+Valid Indexes,27
+Verified Source Files,9
+Processed CSV Size (MiB),813.57
+Database Size (MiB),1315.39
+Index Storage Percentage,29.92
+Loading Execution Time (Seconds),39.66
+Loading Throughput (Records/Second),110347.22
+Documented Temporal Exceptions,160
+Matched Temporal Exceptions,160
+Missing Temporal Exceptions,0
+Unexpected Temporal Exceptions,0
+Transaction Status,COMMITTED
+Final Loading Status,COMPLETE

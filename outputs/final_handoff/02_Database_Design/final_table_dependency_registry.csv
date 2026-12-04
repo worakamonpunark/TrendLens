@@ -1,0 +1,10 @@
+Table,Parent Tables,Parent Table Count,Foreign Key Count,Independent Table,Expected Records
+categories,,0,0,True,32
+channels,,0,0,True,11071
+videos,"categories, channels",2,2,False,22829
+channel_snapshots,channels,1,1,False,11144
+trending_snapshots,"categories, channels, videos",3,3,False,63187
+control_snapshots,"categories, channels, videos",3,3,False,3182
+comments,videos,1,1,False,4772618
+comment_states,videos,1,1,False,35538
+control_matches,"categories, channels, videos",3,5,False,12636

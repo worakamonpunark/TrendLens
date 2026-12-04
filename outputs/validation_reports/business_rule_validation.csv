@@ -1,0 +1,9 @@
+Table,Business Rule,Validation Unit,Total Units,Valid Units,Violation Count,Status
+control_matches,Maximum five control videos per listed video,Listed video,2636,2636,0,PASS
+control_matches,Distinct control channels per listed video,Listed video,2636,2636,0,PASS
+control_matches,Listed video exists in trending observations,Match record,12636,12636,0,PASS
+control_matches,Control video exists in control observations,Match record,12636,12636,0,PASS
+comments,Trending comments reference trending videos,Comment record,4257758,4257758,0,PASS
+comments,Control comments reference control videos,Comment record,506099,506099,0,PASS
+comment_states,Comment states reference trending videos,State record,35538,35538,0,PASS
+trending_snapshots,Trending rank does not exceed 200,Snapshot record,63187,63187,0,PASS

@@ -1,0 +1,39 @@
+Rule ID,Target Table,Rule Category,Rule Description,Severity,Records Evaluated,NULL Rule Results,Valid Records,Violations,Validation Status
+DM-01,categories,DOMAIN,category_id > 0,ERROR,32,0,32,0,PASS
+DM-02,categories,DOMAIN,category_name is not blank,ERROR,32,0,32,0,PASS
+DM-03,videos,DOMAIN,duration_sec >= 0,ERROR,22829,0,22829,0,PASS
+DM-04,channel_snapshots,DOMAIN,source belongs to trending or control,ERROR,11144,0,11144,0,PASS
+DM-05,channel_snapshots,DOMAIN,subscriber_count >= 0,ERROR,11144,0,11144,0,PASS
+DM-06,channel_snapshots,DOMAIN,channel_view_count >= 0,ERROR,11144,0,11144,0,PASS
+DM-07,channel_snapshots,DOMAIN,channel_video_count >= 0,ERROR,11144,0,11144,0,PASS
+DM-08,trending_snapshots,DOMAIN,region is not blank,ERROR,63187,0,63187,0,PASS
+DM-09,trending_snapshots,DOMAIN,rank >= 1,ERROR,63187,0,63187,0,PASS
+DM-10,trending_snapshots,DOMAIN,view_count >= 0,ERROR,63187,0,63187,0,PASS
+DM-11,trending_snapshots,DOMAIN,like_count >= 0,ERROR,63187,455,62732,0,PASS
+DM-12,trending_snapshots,DOMAIN,comment_count >= 0,ERROR,63187,167,63020,0,PASS
+DM-13,trending_snapshots,DOMAIN,age_days is finite and >= 0,ERROR,63187,0,63187,0,PASS
+DM-14,trending_snapshots,DOMAIN,views_per_day is finite and >= 0,ERROR,63187,0,63187,0,PASS
+DM-15,trending_snapshots,DOMAIN,engagement_rate is finite and >= 0,ERROR,63187,611,62576,0,PASS
+DM-16,trending_snapshots,DOMAIN,like_ratio is finite and >= 0,ERROR,63187,455,62732,0,PASS
+DM-17,control_snapshots,DOMAIN,view_count >= 0,ERROR,3182,0,3182,0,PASS
+DM-18,control_snapshots,DOMAIN,like_count >= 0,ERROR,3182,13,3169,0,PASS
+DM-19,control_snapshots,DOMAIN,comment_count >= 0,ERROR,3182,12,3170,0,PASS
+DM-20,control_snapshots,DOMAIN,age_days is finite and >= 0,ERROR,3182,0,3182,0,PASS
+DM-21,control_snapshots,DOMAIN,views_per_day is finite and >= 0,ERROR,3182,0,3182,0,PASS
+DM-22,control_snapshots,DOMAIN,engagement_rate is finite and >= 0,ERROR,3182,25,3157,0,PASS
+DM-23,control_snapshots,DOMAIN,like_ratio is finite and >= 0,ERROR,3182,13,3169,0,PASS
+DM-24,comment_states,DOMAIN,last_comment_count >= 0,ERROR,35538,95,35443,0,PASS
+DM-25,comment_states,DOMAIN,status is not blank,ERROR,35538,0,35538,0,PASS
+DM-26,control_matches,DOMAIN,listed_subscriber_count > 0,ERROR,12636,0,12636,0,PASS
+DM-27,control_matches,DOMAIN,control_subscriber_count > 0,ERROR,12636,0,12636,0,PASS
+DM-28,control_matches,DOMAIN,publication_gap_days is finite and >= 0,ERROR,12636,0,12636,0,PASS
+DM-29,control_matches,DOMAIN,subscriber_ratio between 0.5 and 2,ERROR,12636,0,12636,0,PASS
+DM-30,control_matches,DOMAIN,window_days belongs to 3 or 7,ERROR,12636,0,12636,0,PASS
+DM-31,control_matches,DOMAIN,candidate_pool_size >= 1,ERROR,12636,0,12636,0,PASS
+CF-01,trending_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,DIAGNOSTIC,63187,0,63186,1,WARNING
+CF-02,control_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,ERROR,3182,0,3182,0,PASS
+CF-03,control_matches,CROSS-FIELD,listed_video_id differs from control_video_id,ERROR,12636,0,12636,0,PASS
+CF-04,control_matches,CROSS-FIELD,listed_channel_id differs from control_channel_id,ERROR,12636,0,12636,0,PASS
+CF-05,control_matches,CROSS-FIELD,publication_gap_days <= window_days,ERROR,12636,0,12636,0,PASS
+CF-06,control_matches,CROSS-FIELD,listed_published_at_utc <= matched_at_utc,ERROR,12636,0,12636,0,PASS
+CF-07,control_matches,CROSS-FIELD,control_published_at_utc <= matched_at_utc,ERROR,12636,0,12636,0,PASS

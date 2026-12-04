@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+TCV-01,Input table report structures compatible,PASS
+TCV-02,All nine target tables represented,PASS
+TCV-03,No missing target tables,PASS
+TCV-04,No unexpected target tables,PASS
+TCV-05,No duplicate table validation results,PASS
+TCV-06,Tables follow final loading order,PASS
+TCV-07,Total record count matches,PASS
+TCV-08,All table record counts match,PASS
+TCV-09,Total field count matches,PASS
+TCV-10,All table field counts match,PASS
+TCV-11,Total data cell count matches,PASS
+TCV-12,All table data cell counts match,PASS
+TCV-13,Total SQL NULL count matches,PASS
+TCV-14,All table NULL counts match,PASS
+TCV-15,NULL and non-NULL counts reconcile,PASS
+TCV-16,Valid and invalid type counts reconcile,PASS
+TCV-17,No invalid data type values,PASS
+TCV-18,No required NULL violations,PASS
+TCV-19,All table-field reconciliation checks passed,PASS
+TCV-20,All table-level validations passed,PASS

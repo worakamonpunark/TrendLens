@@ -1,0 +1,17 @@
+Child Table,Foreign Key,Parent Table,Referenced Key,Parent Load Order,Child Load Order,Verification Status
+channel_snapshots,channel_id,channels,channel_id,2,4,PASS
+comment_states,video_id,videos,video_id,3,8,PASS
+comments,video_id,videos,video_id,3,7,PASS
+control_matches,control_channel_id,channels,channel_id,2,9,PASS
+control_matches,control_video_id,videos,video_id,3,9,PASS
+control_matches,listed_category_id,categories,category_id,1,9,PASS
+control_matches,listed_channel_id,channels,channel_id,2,9,PASS
+control_matches,listed_video_id,videos,video_id,3,9,PASS
+control_snapshots,observed_category_id,categories,category_id,1,6,PASS
+control_snapshots,observed_channel_id,channels,channel_id,2,6,PASS
+control_snapshots,video_id,videos,video_id,3,6,PASS
+trending_snapshots,observed_category_id,categories,category_id,1,5,PASS
+trending_snapshots,observed_channel_id,channels,channel_id,2,5,PASS
+trending_snapshots,video_id,videos,video_id,3,5,PASS
+videos,category_id,categories,category_id,1,3,PASS
+videos,channel_id,channels,channel_id,2,3,PASS

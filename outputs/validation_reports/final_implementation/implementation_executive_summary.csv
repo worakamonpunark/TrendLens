@@ -1,0 +1,34 @@
+Metric,Result
+Database Name,youtube_research
+Database Schema,youtube
+PostgreSQL Version,18.6
+Database Encoding,UTF8
+Database Time Zone,America/New_York
+Database Tables,9
+Database Columns,99
+Primary Key Constraints,9
+Foreign Key Constraints,14
+NOT NULL Constraints,75
+Domain CHECK Constraints,36
+Cross-Field CHECK Constraints,10
+Total Database Constraints,144
+Constraint Enforcement Tests,270
+Passed Enforcement Tests,270
+Constraint Enforcement Coverage,144/144
+Primary Key Indexes,9
+Additional Indexes,16
+Total Database Indexes,25
+Foreign Key Index Coverage,14/14
+Expected Query Pattern Coverage,17/17
+SQL Deployment Scripts,3
+Verified DDL Statements,94
+Validated Historical CSV Files,9
+Expected Historical Records,4923476
+Validated Dataset Size (MiB),909.42
+Existing Database Records,0
+Final Verification Checks,73
+Passed Final Verification Checks,73
+Actual Historical Data Loading,PENDING
+Independent SQL Deployment Test,NOT TESTED
+Query Performance Evaluation,PENDING
+Pre-loading Readiness,PASS

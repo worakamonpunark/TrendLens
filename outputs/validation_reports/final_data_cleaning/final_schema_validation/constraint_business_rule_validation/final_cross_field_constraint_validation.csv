@@ -1,0 +1,12 @@
+Rule ID,Target Table,Rule Category,Rule Description,Severity,Records Evaluated,NULL Rule Results,Valid Records,Violations,Validation Status
+CF-01,trending_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,DIAGNOSTIC,63187,0,63186,1,WARNING
+CF-02,control_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,ERROR,3182,0,3182,0,PASS
+CF-03,control_matches,CROSS-FIELD,listed_video_id differs from control_video_id,ERROR,12636,0,12636,0,PASS
+CF-04,control_matches,CROSS-FIELD,listed_channel_id differs from control_channel_id,ERROR,12636,0,12636,0,PASS
+CF-05,control_matches,CROSS-FIELD,publication_gap_days <= window_days,ERROR,12636,0,12636,0,PASS
+CF-06,control_matches,CROSS-FIELD,listed_published_at_utc <= matched_at_utc,ERROR,12636,0,12636,0,PASS
+CF-07,control_matches,CROSS-FIELD,control_published_at_utc <= matched_at_utc,ERROR,12636,0,12636,0,PASS
+CF-08,comments,CROSS-FIELD,Publication date in Eastern Time <= extraction_date,DIAGNOSTIC,4772618,0,4772459,159,WARNING
+CF-09,comments,CROSS-FIELD,Sentiment score and label have consistent NULL status,ERROR,4772618,0,4772618,0,PASS
+CF-10,comments,CROSS-FIELD,Trending comments require a nonblank region,ERROR,4772618,0,4772618,0,PASS
+CF-11,comments,CROSS-FIELD,Control comments require NULL region,ERROR,4772618,0,4772618,0,PASS

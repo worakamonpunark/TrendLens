@@ -1,0 +1,10 @@
+Target Table,Table Purpose,Record Granularity,Downstream Application
+categories,Category reference dimension,category_id,Category-based grouping and metadata joins
+channels,Canonical channel metadata,channel_id,Channel-level descriptive analysis
+videos,Canonical video metadata,video_id,Video-level metadata and feature construction
+channel_snapshots,Source-specific channel observations,"channel_id, extraction_date, source",Channel size and historical channel metrics
+trending_snapshots,Regional trending video observations,"video_id, extraction_date, region","Trending rank, growth and regional analysis"
+control_snapshots,Control video observations,"video_id, extraction_date",Control group growth and engagement analysis
+comments,Source-specific comment observations,"comment_id, source, extraction_date",Comment activity and sentiment analysis
+comment_states,Trending comment collection states,"video_id, extraction_date",Comment collection coverage and status
+control_matches,Listed-to-control matching relationships,"listed_video_id, control_video_id",Matched comparisons and control-group analysis

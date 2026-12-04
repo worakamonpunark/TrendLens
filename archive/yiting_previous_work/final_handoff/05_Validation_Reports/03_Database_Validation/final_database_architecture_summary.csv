@@ -1,0 +1,22 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+PostgreSQL Version,18.6 (Postgres.app)
+Encoding,UTF8
+Database Time Zone,America/New_York
+Physical Tables,9
+Physical Columns,101
+Research Records,4376893
+NULL Values,6252720
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Total Constraints,147
+Validated and Enforced Constraints,147
+Physical Indexes,27
+Primary Indexes,9
+Secondary Indexes,18
+Active Indexes,27
+Database Size (MiB),1315.37
+Index Storage (MiB),391.1

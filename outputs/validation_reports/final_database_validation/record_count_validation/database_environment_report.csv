@@ -1,0 +1,8 @@
+Metric,Actual Value
+Database,youtube_research
+Database User,postgres
+PostgreSQL Version,18.6
+Session Timezone,America/New_York
+Server Encoding,UTF8
+Read-only Transaction,on
+Replication Role,origin

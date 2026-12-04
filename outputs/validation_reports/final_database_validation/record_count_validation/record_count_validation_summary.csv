@@ -1,0 +1,10 @@
+Verification,Expected,Actual,Status
+Database Identity,youtube_research,youtube_research,PASS
+Read-only Transaction,on,on,PASS
+Replication Role,origin,origin,PASS
+Physical Tables,9,9,PASS
+Physical Columns,101,101,PASS
+Total Records,4932237,4932237,PASS
+Total NULL Values,7076426,7076426,PASS
+Table-level Reconciliation,9,9,PASS
+Column-level NULL Reconciliation,101,101,PASS

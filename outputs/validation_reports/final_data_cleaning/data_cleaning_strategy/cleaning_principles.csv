@@ -1,0 +1,9 @@
+Principle ID,Principle,Description
+PR-01,Raw Data Preservation,Preserve all original source files without modification.
+PR-02,Minimal Intervention,Modify source values only when a justified cleaning or transformation rule requires it.
+PR-03,Observation Preservation,Preserve valid temporal and source-specific observations.
+PR-04,Semantic Consistency,Interpret missing values and source fields according to their original meaning.
+PR-05,Deterministic Transformation,Ensure identical inputs and rules produce identical outputs.
+PR-06,Schema Compatibility,Ensure transformed datasets comply with the revised PostgreSQL schema.
+PR-07,Traceability,"Document cleaning rules, transformations, exceptions and record reconciliation."
+PR-08,No Artificial Imputation,Do not fabricate missing observations or replace unknown values with unjustified defaults.

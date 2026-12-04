@@ -1,0 +1,9 @@
+Validation Metric,Type-level Total,Field-level Total,Difference,Validation Status
+Data Cells Validated,68915909,68915909,0,PASS
+NULL Values,7076426,7076426,0,PASS
+Non-NULL Values,61839483,61839483,0,PASS
+Valid Type Values,61839483,61839483,0,PASS
+Invalid Type Values,0,0,0,PASS
+Required NULL Violations,0,0,0,PASS
+Empty Strings,0,0,0,PASS
+Whitespace-only Values,0,0,0,PASS

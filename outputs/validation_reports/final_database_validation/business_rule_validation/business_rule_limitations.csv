@@ -1,0 +1,6 @@
+Limitation ID,Area,Description,Treatment,Status
+BR-L01,Historical Control Eligibility,Current population overlap does not establish whether a control video was eligible at matching time.,Compare matching timestamps with first observed trending timestamps as a diagnostic.,OPEN LIMITATION
+BR-L02,Historical Category Matching,The control category at the exact matching time is not independently stored in control_matches.,Do not substitute current canonical categories for historical matching evidence.,NOT INDEPENDENTLY VERIFIED
+BR-L03,Matching Feature Recalculation,"Stored publication gaps and subscriber ratios have passed range checks, but exact source calculation conventions require confirmation.",Preserve original matching features.,NOT INDEPENDENTLY VERIFIED
+BR-L04,Comment Observation Granularity,A comment may appear in multiple sources or extraction dates.,Distinguish comment observations from unique comment IDs in downstream analysis.,DOCUMENTED DESIGN DECISION
+BR-L05,Temporal Membership,"Source membership checks establish whether a video appears in the corresponding population, not necessarily on the same extraction date.",Preserve backfill records and original collection dates.,DOCUMENTED VALIDATION SCOPE

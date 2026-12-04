@@ -1,0 +1,16 @@
+Validation Check,Status
+All raw JSON files inspected,PASS
+All raw JSON files successfully parsed,PASS
+All raw JSON video IDs valid,PASS
+All raw JSON list positions present,PASS
+All date-region combinations matched,PASS
+Known duplicate fully documented,PASS
+All raw duplicate records accounted for,PASS
+Original raw record count preserved,PASS
+Adjusted JSON observation keys unique,PASS
+CSV observation keys unique,PASS
+Adjusted date-region record counts matched,PASS
+Adjusted video observation keys matched,PASS
+Adjusted total record counts reconciled,PASS
+All retained video ranks matched,PASS
+One duplicate observation in original raw JSON,WARNING

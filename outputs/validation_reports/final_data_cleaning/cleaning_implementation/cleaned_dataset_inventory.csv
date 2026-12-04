@@ -1,0 +1,10 @@
+Dataset Key,Output File,File Path,Records,Columns,NULL Values,File Size (Bytes),File Size (MiB),Encoding,NULL Marker,SHA-256,Verification Status
+categories,categories_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\categories_cleaned.csv,32,2,0,493,0.0,utf-8,\N,5ef6cbf07371bb5b430da9afeb2226f859261fd3f5cb855ffe6ae4823c48331f,PASS
+trending_channels,trending_channels_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\trending_channels_cleaned.csv,10255,11,3871,1798909,1.72,utf-8,\N,8ba3ed876d7bddfcca7fa75360991e4e288f5c1b66dc5827caffe09edced8430,PASS
+trending_videos,trending_videos_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\trending_videos_cleaned.csv,63187,40,83974,106184759,101.27,utf-8,\N,b08867e31a7e0f7f89a536217b29edaad1f5ba5968ffa8c5618c50b733dba347,PASS
+comment_states,comment_states_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\comment_states_cleaned.csv,35538,5,95,1981686,1.89,utf-8,\N,03a8e8ce5d4134e9d5cde2e1f5e250e7c3ba0fb6efe6d953cbdce042795844a0,PASS
+control_channels,control_channels_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\control_channels_cleaned.csv,889,11,195,158429,0.15,utf-8,\N,68f80d1f3bc297152464db4a6e6f8785301f3a434f509628796abbd97a815bcd,PASS
+control_videos,control_videos_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\control_videos_cleaned.csv,3182,37,14255,4365653,4.16,utf-8,\N,7e09988784092e56d9d9f9b6ad43d86bf86f87b07edaf82df51a5ad082de2f38,PASS
+control_matches,control_matches_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\control_matches_cleaned.csv,12636,20,12636,3270939,3.12,utf-8,\N,c283ed597dd2db7ae25f897961f8e3326dffe3c48876b40d4667abcc3a98d07c,PASS
+trending_comments,trending_comments_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\trending_comments_cleaned.csv,4261190,14,5964418,853300388,813.77,utf-8,\N,8ea3b3d50ff0dc5e4b01d6bbf06bf5b33e1962523f2aea6563a9eb032deed070,PASS
+control_comments,control_comments_cleaned.csv,C:\TrendLens\outputs\cleaned_data_final\control_comments_cleaned.csv,511428,14,1017118,105111877,100.24,utf-8,\N,7c79d936be755c91941bce7faf0d42c77c9c12f6a725021bebf0b8eae9413f35,PASS

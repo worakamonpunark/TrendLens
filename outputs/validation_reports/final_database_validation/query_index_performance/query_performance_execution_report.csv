@@ -1,0 +1,43 @@
+Query ID,Query Name,Query Type,Repetition,Planning Time (ms),Execution Time (ms),Returned Rows,Shared Hit Blocks,Shared Read Blocks,Temp Read Blocks,Temp Written Blocks,Index Used,Indexes Used,Scan Types,Status
+Q01,Video Primary Key Lookup,Point Lookup,1,3.779,0.809,1.0,0,3,0,0,True,pk_videos,Index Scan,PASS
+Q01,Video Primary Key Lookup,Point Lookup,2,0.067,0.03,1.0,3,0,0,0,True,pk_videos,Index Scan,PASS
+Q01,Video Primary Key Lookup,Point Lookup,3,0.053,0.023,1.0,3,0,0,0,True,pk_videos,Index Scan,PASS
+Q02,Channel Primary Key Lookup,Point Lookup,1,1.804,0.035,1.0,3,0,0,0,True,pk_channels,Index Scan,PASS
+Q02,Channel Primary Key Lookup,Point Lookup,2,0.05,0.068,1.0,3,0,0,0,True,pk_channels,Index Scan,PASS
+Q02,Channel Primary Key Lookup,Point Lookup,3,0.054,0.031,1.0,3,0,0,0,True,pk_channels,Index Scan,PASS
+Q03,Trending Video History,Filtered Retrieval,1,2.655,1.043,117.0,4,4,0,0,True,pk_trending_snapshots,Index Scan,PASS
+Q03,Trending Video History,Filtered Retrieval,2,0.092,0.054,117.0,8,0,0,0,True,pk_trending_snapshots,Index Scan,PASS
+Q03,Trending Video History,Filtered Retrieval,3,0.08,0.051,117.0,8,0,0,0,True,pk_trending_snapshots,Index Scan,PASS
+Q04,Daily Regional Trending List,Filtered Retrieval,1,0.1,0.593,192.0,190,0,0,0,True,idx_trending_region_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q04,Daily Regional Trending List,Filtered Retrieval,2,0.099,0.226,192.0,187,0,0,0,True,idx_trending_region_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q04,Daily Regional Trending List,Filtered Retrieval,3,0.076,0.199,192.0,187,0,0,0,True,idx_trending_region_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q05,Trending Video Metadata Join,Multi-table JOIN,1,2.649,37.756,192.0,492,285,0,0,True,"idx_trending_region_date, pk_categories, pk_videos","Bitmap Heap Scan, Bitmap Index Scan, Index Scan",PASS
+Q05,Trending Video Metadata Join,Multi-table JOIN,2,0.297,1.046,192.0,777,0,0,0,True,"idx_trending_region_date, pk_categories, pk_videos","Bitmap Heap Scan, Bitmap Index Scan, Index Scan",PASS
+Q05,Trending Video Metadata Join,Multi-table JOIN,3,0.268,1.062,192.0,777,0,0,0,True,"idx_trending_region_date, pk_categories, pk_videos","Bitmap Heap Scan, Bitmap Index Scan, Index Scan",PASS
+Q06,Video Comment Retrieval,Filtered Retrieval,1,3.33,7.588,11259.0,24,380,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q06,Video Comment Retrieval,Filtered Retrieval,2,0.077,3.36,11259.0,401,0,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q06,Video Comment Retrieval,Filtered Retrieval,3,0.084,4.464,11259.0,401,0,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q07,Video Sentiment Aggregation,Filtered Aggregation,1,0.596,2.538,1.0,401,0,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q07,Video Sentiment Aggregation,Filtered Aggregation,2,0.154,2.85,1.0,401,0,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q07,Video Sentiment Aggregation,Filtered Aggregation,3,0.104,2.811,1.0,401,0,0,0,True,idx_comments_video_date,"Bitmap Heap Scan, Bitmap Index Scan",PASS
+Q08,Source-level Sentiment Aggregation,Full-table Aggregation,1,0.083,600.186,2.0,2703,122378,0,0,False,,Seq Scan,PASS
+Q08,Source-level Sentiment Aggregation,Full-table Aggregation,2,0.079,642.419,2.0,2985,122096,0,0,False,,Seq Scan,PASS
+Q08,Source-level Sentiment Aggregation,Full-table Aggregation,3,0.086,608.322,2.0,3267,121814,0,0,False,,Seq Scan,PASS
+Q09,Control Match Retrieval,Filtered Retrieval,1,2.93,0.071,5.0,1,2,0,0,True,pk_control_matches,Index Scan,PASS
+Q09,Control Match Retrieval,Filtered Retrieval,2,0.068,0.029,5.0,3,0,0,0,True,pk_control_matches,Index Scan,PASS
+Q09,Control Match Retrieval,Filtered Retrieval,3,0.055,0.018,5.0,3,0,0,0,True,pk_control_matches,Index Scan,PASS
+Q10,Matched Control Metadata Join,Multi-table JOIN,1,1.709,0.914,5.0,12,6,0,0,True,"pk_control_matches, pk_videos",Index Scan,PASS
+Q10,Matched Control Metadata Join,Multi-table JOIN,2,0.255,0.05,5.0,18,0,0,0,True,"pk_control_matches, pk_videos",Index Scan,PASS
+Q10,Matched Control Metadata Join,Multi-table JOIN,3,0.225,0.04,5.0,18,0,0,0,True,"pk_control_matches, pk_videos",Index Scan,PASS
+Q11,Regional Daily Trending Aggregation,Grouped Aggregation,1,0.906,16.793,320.0,1477,0,0,0,False,,Seq Scan,PASS
+Q11,Regional Daily Trending Aggregation,Grouped Aggregation,2,0.092,15.329,320.0,1477,0,0,0,False,,Seq Scan,PASS
+Q11,Regional Daily Trending Aggregation,Grouped Aggregation,3,0.095,15.081,320.0,1477,0,0,0,False,,Seq Scan,PASS
+Q12,Trending Category Aggregation,JOIN and Aggregation,1,0.147,127.046,14.0,1481,0,0,0,False,,Seq Scan,PASS
+Q12,Trending Category Aggregation,JOIN and Aggregation,2,0.137,132.321,14.0,1478,0,0,0,False,,Seq Scan,PASS
+Q12,Trending Category Aggregation,JOIN and Aggregation,3,0.134,129.526,14.0,1478,0,0,0,False,,Seq Scan,PASS
+Q13,Channel Snapshot History,Filtered Retrieval,1,2.19,1.695,1.0,0,3,0,0,True,pk_channel_snapshots,Index Scan,PASS
+Q13,Channel Snapshot History,Filtered Retrieval,2,0.051,0.021,1.0,3,0,0,0,True,pk_channel_snapshots,Index Scan,PASS
+Q13,Channel Snapshot History,Filtered Retrieval,3,0.043,0.018,1.0,3,0,0,0,True,pk_channel_snapshots,Index Scan,PASS
+Q14,Trending and Control Population Summary,Multi-table Aggregation,1,3.374,57.731,2.0,8,435,0,0,True,"pk_control_snapshots, pk_trending_snapshots",Index Only Scan,PASS
+Q14,Trending and Control Population Summary,Multi-table Aggregation,2,0.114,7.094,2.0,443,0,0,0,True,"pk_control_snapshots, pk_trending_snapshots",Index Only Scan,PASS
+Q14,Trending and Control Population Summary,Multi-table Aggregation,3,0.118,8.312,2.0,443,0,0,0,True,"pk_control_snapshots, pk_trending_snapshots",Index Only Scan,PASS

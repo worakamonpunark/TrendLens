@@ -1,0 +1,101 @@
+Validation Stage,Check ID,Verification Check,Verification Status
+254.2 - Field-level Consolidation,FCV-01,Input report structures are compatible,PASS
+254.2 - Field-level Consolidation,FCV-02,All nine target tables represented,PASS
+254.2 - Field-level Consolidation,FCV-03,All 101 target fields represented,PASS
+254.2 - Field-level Consolidation,FCV-04,No missing target fields,PASS
+254.2 - Field-level Consolidation,FCV-05,No unexpected target fields,PASS
+254.2 - Field-level Consolidation,FCV-06,No duplicate field validation results,PASS
+254.2 - Field-level Consolidation,FCV-07,Required field count matches,PASS
+254.2 - Field-level Consolidation,FCV-08,Nullable field count matches,PASS
+254.2 - Field-level Consolidation,FCV-09,Required and nullable fields reconcile,PASS
+254.2 - Field-level Consolidation,FCV-10,Total data cell count matches,PASS
+254.2 - Field-level Consolidation,FCV-11,Total SQL NULL count matches,PASS
+254.2 - Field-level Consolidation,FCV-12,Total non-NULL count matches,PASS
+254.2 - Field-level Consolidation,FCV-13,NULL and non-NULL counts reconcile,PASS
+254.2 - Field-level Consolidation,FCV-14,Valid and invalid type counts reconcile,PASS
+254.2 - Field-level Consolidation,FCV-15,No invalid data type values,PASS
+254.2 - Field-level Consolidation,FCV-16,No required NULL violations,PASS
+254.2 - Field-level Consolidation,FCV-17,All data type validations passed,PASS
+254.2 - Field-level Consolidation,FCV-18,All NULL validations passed,PASS
+254.2 - Field-level Consolidation,FCV-19,All field-level validations passed,PASS
+254.2 - Field-level Consolidation,FCV-20,Final report follows target schema order,PASS
+254.3 - Table-level Consolidation,TCV-01,Input table report structures compatible,PASS
+254.3 - Table-level Consolidation,TCV-02,All nine target tables represented,PASS
+254.3 - Table-level Consolidation,TCV-03,No missing target tables,PASS
+254.3 - Table-level Consolidation,TCV-04,No unexpected target tables,PASS
+254.3 - Table-level Consolidation,TCV-05,No duplicate table validation results,PASS
+254.3 - Table-level Consolidation,TCV-06,Tables follow final loading order,PASS
+254.3 - Table-level Consolidation,TCV-07,Total record count matches,PASS
+254.3 - Table-level Consolidation,TCV-08,All table record counts match,PASS
+254.3 - Table-level Consolidation,TCV-09,Total field count matches,PASS
+254.3 - Table-level Consolidation,TCV-10,All table field counts match,PASS
+254.3 - Table-level Consolidation,TCV-11,Total data cell count matches,PASS
+254.3 - Table-level Consolidation,TCV-12,All table data cell counts match,PASS
+254.3 - Table-level Consolidation,TCV-13,Total SQL NULL count matches,PASS
+254.3 - Table-level Consolidation,TCV-14,All table NULL counts match,PASS
+254.3 - Table-level Consolidation,TCV-15,NULL and non-NULL counts reconcile,PASS
+254.3 - Table-level Consolidation,TCV-16,Valid and invalid type counts reconcile,PASS
+254.3 - Table-level Consolidation,TCV-17,No invalid data type values,PASS
+254.3 - Table-level Consolidation,TCV-18,No required NULL violations,PASS
+254.3 - Table-level Consolidation,TCV-19,All table-field reconciliation checks passed,PASS
+254.3 - Table-level Consolidation,TCV-20,All table-level validations passed,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-01,All expected schema fields represented,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-02,All nine target tables represented,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-03,All field identities match,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-04,No duplicate schema fields,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-05,All PostgreSQL data types match,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-06,All nullability definitions match,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-07,All record coverage counts match,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-08,All fields comply with NULL policy,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-09,Required field count matches,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-10,Nullable field count matches,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-11,Required and nullable fields reconcile,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-12,Required fields contain no SQL NULL values,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-13,All SQL NULL values occur in nullable fields,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-14,Nullability data cell totals reconcile,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-15,Primary key field membership count matches,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-16,Foreign key field membership count matches,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-17,All primary key fields are NOT NULL,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-18,Primary key fields contain no NULL values,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-19,All table schema coverage validations passed,PASS
+254.4 - Schema and Nullability Reconciliation,SNV-20,All field schema reconciliation checks passed,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-01,All expected PostgreSQL data types represented,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-02,Expected data type count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-03,No duplicate PostgreSQL type results,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-04,All type-level field counts match,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-05,Total validated field count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-06,Required field count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-07,Nullable field count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-08,Field nullability counts reconcile,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-09,Total data cell count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-10,Total SQL NULL count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-11,Total non-NULL count matches,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-12,NULL and non-NULL counts reconcile by type,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-13,Valid and invalid type counts reconcile,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-14,All non-NULL values passed type validation,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-15,No invalid PostgreSQL type values,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-16,No required NULL violations,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-17,Field distribution percentages reconcile,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-18,Data cell distribution percentages reconcile,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-19,All type-field reconciliation checks passed,PASS
+254.5 - PostgreSQL Type-level Summary,PTV-20,All PostgreSQL type-level validations passed,PASS
+254.6 - Metrics and Findings,MFV-01,All nine target tables represented,PASS
+254.6 - Metrics and Findings,MFV-02,All 101 target fields represented,PASS
+254.6 - Metrics and Findings,MFV-03,Total record count matches,PASS
+254.6 - Metrics and Findings,MFV-04,Total data cell count matches,PASS
+254.6 - Metrics and Findings,MFV-05,Total SQL NULL count matches,PASS
+254.6 - Metrics and Findings,MFV-06,NULL and non-NULL values reconcile,PASS
+254.6 - Metrics and Findings,MFV-07,Valid and invalid type values reconcile,PASS
+254.6 - Metrics and Findings,MFV-08,No invalid data type values,PASS
+254.6 - Metrics and Findings,MFV-09,No required NULL violations,PASS
+254.6 - Metrics and Findings,MFV-10,Missingness profile covers all fields,PASS
+254.6 - Metrics and Findings,MFV-11,Missingness classifications reconcile,PASS
+254.6 - Metrics and Findings,MFV-12,Fields containing NULL reconcile,PASS
+254.6 - Metrics and Findings,MFV-13,All fully NULL fields permit NULL,PASS
+254.6 - Metrics and Findings,MFV-14,No duplicate consolidated metric definitions,PASS
+254.6 - Metrics and Findings,MFV-15,No duplicate finding identifiers,PASS
+254.6 - Metrics and Findings,MFV-16,All finding classifications are recognized,PASS
+254.6 - Metrics and Findings,MFV-17,All findings contain follow-up information,PASS
+254.6 - Metrics and Findings,MFV-18,Finding classification counts reconcile,PASS
+254.6 - Metrics and Findings,MFV-19,All fully NULL field limitations documented,PASS
+254.6 - Metrics and Findings,MFV-20,All preceding consolidation stages passed,PASS

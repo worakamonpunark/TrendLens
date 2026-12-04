@@ -1,0 +1,17 @@
+Foreign Key ID,Child Table,Foreign Key,Expected References,Validated References,Accounted References,Validation Status
+FK-01,channel_snapshots,channel_id,11144,11144,11144,PASS
+FK-02,comment_states,video_id,35538,35538,35538,PASS
+FK-03,comments,video_id,4772618,4772618,4772618,PASS
+FK-04,control_matches,control_channel_id,12636,12636,12636,PASS
+FK-05,control_matches,control_video_id,12636,12636,12636,PASS
+FK-06,control_matches,listed_category_id,12636,12636,12636,PASS
+FK-07,control_matches,listed_channel_id,12636,12636,12636,PASS
+FK-08,control_matches,listed_video_id,12636,12636,12636,PASS
+FK-09,control_snapshots,observed_channel_id,3182,3182,3182,PASS
+FK-10,control_snapshots,video_id,3182,3182,3182,PASS
+FK-11,trending_snapshots,observed_channel_id,63187,63187,63187,PASS
+FK-12,trending_snapshots,video_id,63187,63187,63187,PASS
+FK-13,videos,category_id,22829,22829,22829,PASS
+FK-14,videos,channel_id,22829,22829,22829,PASS
+FK-15,trending_snapshots,observed_category_id,63187,63187,63187,PASS
+FK-16,control_snapshots,observed_category_id,3182,3182,3182,PASS

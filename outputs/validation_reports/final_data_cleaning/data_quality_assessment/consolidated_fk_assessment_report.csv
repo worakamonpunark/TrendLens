@@ -1,0 +1,19 @@
+Dataset Key,Constraint Name,Child Table,Foreign Key,Source Column,Parent Table,Referenced Key,Total References,Missing References,Matched References,Orphan References,Assessment Method,Assessment Status
+trending_channels,fk_channel_snapshots_channel_id,channel_snapshots,channel_id,channel_id,channels,channel_id,10255,0,10255,0,IN-MEMORY ASSESSMENT,PASS
+control_channels,fk_channel_snapshots_channel_id,channel_snapshots,channel_id,channel_id,channels,channel_id,889,0,889,0,IN-MEMORY ASSESSMENT,PASS
+comment_states,fk_comment_states_video_id,comment_states,video_id,video_id,videos,video_id,35538,0,35538,0,IN-MEMORY ASSESSMENT,PASS
+control_matches,fk_control_matches_control_channel_id,control_matches,control_channel_id,control_channel_id,channels,channel_id,12636,0,12636,0,IN-MEMORY ASSESSMENT,PASS
+control_matches,fk_control_matches_control_video_id,control_matches,control_video_id,control_video_id,videos,video_id,12636,0,12636,0,IN-MEMORY ASSESSMENT,PASS
+control_matches,fk_control_matches_listed_category_id,control_matches,listed_category_id,listed_category_id,categories,category_id,12636,0,12636,0,IN-MEMORY ASSESSMENT,PASS
+control_matches,fk_control_matches_listed_channel_id,control_matches,listed_channel_id,listed_channel_id,channels,channel_id,12636,0,12636,0,IN-MEMORY ASSESSMENT,PASS
+control_matches,fk_control_matches_listed_video_id,control_matches,listed_video_id,listed_video_id,videos,video_id,12636,0,12636,0,IN-MEMORY ASSESSMENT,PASS
+control_videos,fk_control_snapshots_observed_channel_id,control_snapshots,observed_channel_id,channel_id,channels,channel_id,3182,0,3182,0,IN-MEMORY ASSESSMENT,PASS
+control_videos,fk_control_snapshots_video_id,control_snapshots,video_id,video_id,videos,video_id,3182,0,3182,0,IN-MEMORY ASSESSMENT,PASS
+trending_videos,fk_trending_snapshots_observed_channel_id,trending_snapshots,observed_channel_id,channel_id,channels,channel_id,63187,0,63187,0,IN-MEMORY ASSESSMENT,PASS
+trending_videos,fk_trending_snapshots_video_id,trending_snapshots,video_id,video_id,videos,video_id,63187,0,63187,0,IN-MEMORY ASSESSMENT,PASS
+trending_videos,fk_videos_category_id,videos,category_id,category_id,categories,category_id,63187,0,63187,0,IN-MEMORY ASSESSMENT,PASS
+control_videos,fk_videos_category_id,videos,category_id,category_id,categories,category_id,3182,0,3182,0,IN-MEMORY ASSESSMENT,PASS
+trending_videos,fk_videos_channel_id,videos,channel_id,channel_id,channels,channel_id,63187,0,63187,0,IN-MEMORY ASSESSMENT,PASS
+control_videos,fk_videos_channel_id,videos,channel_id,channel_id,channels,channel_id,3182,0,3182,0,IN-MEMORY ASSESSMENT,PASS
+trending_comments,fk_comments_video_id,comments,video_id,video_id,videos,video_id,4261190,0,4261190,0,REUSE COMBINED COMMENT SCAN,PASS
+control_comments,fk_comments_video_id,comments,video_id,video_id,videos,video_id,511428,0,511428,0,REUSE COMBINED COMMENT SCAN,PASS

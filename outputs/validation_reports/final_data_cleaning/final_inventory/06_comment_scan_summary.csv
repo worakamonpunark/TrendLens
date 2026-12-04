@@ -1,0 +1,18 @@
+Dataset,File Path,File Name,Records,Chunks,Column Count,Status
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-12.csv,youtube_comments_2026-11-12.csv,224102,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-13.csv,youtube_comments_2026-11-13.csv,93988,1,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-14.csv,youtube_comments_2026-11-14.csv,99493,1,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-15.csv,youtube_comments_2026-11-15.csv,134910,2,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-16.csv,youtube_comments_2026-11-16.csv,507946,6,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-17.csv,youtube_comments_2026-11-17.csv,286040,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-18.csv,youtube_comments_2026-11-18.csv,295116,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-19.csv,youtube_comments_2026-11-19.csv,332180,4,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-20.csv,youtube_comments_2026-11-20.csv,362196,4,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-21.csv,youtube_comments_2026-11-21.csv,291654,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-22.csv,youtube_comments_2026-11-22.csv,279726,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-23_backfill.csv,youtube_comments_2026-11-23_backfill.csv,249509,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-24.csv,youtube_comments_2026-11-24.csv,308002,4,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-25.csv,youtube_comments_2026-11-25.csv,261364,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-26.csv,youtube_comments_2026-11-26.csv,255411,3,14,PASS
+trending_comments,C:\TrendLens\data\comments\youtube_comments_2026-11-27.csv,youtube_comments_2026-11-27.csv,279553,3,14,PASS
+control_comments,C:\TrendLens\data\control\control_comments.csv,control_comments.csv,511428,6,14,PASS

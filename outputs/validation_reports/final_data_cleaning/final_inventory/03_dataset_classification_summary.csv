@@ -1,0 +1,12 @@
+Dataset,Research Role,Dataset Structure,Source Role,Processing Strategy,Number of Files,Total Size (Bytes),Total Size (MiB)
+Categories,Shared,Reference,Primary Source,Read and Validate,1,529,0.0
+Comment States,Trending,Cumulative,Primary Source,Read and Transform,1,1803810,1.72
+Control Channels,Control,Cumulative,Primary Source,Read and Transform,1,153598,0.15
+Control Comments,Control,Cumulative,Primary Source,Read and Transform,1,100520505,95.86
+Control Matches,Control,Cumulative,Primary Source,Read and Transform,1,3030859,2.89
+Control Videos,Control,Cumulative,Primary Source,Read and Transform,1,4302145,4.1
+Raw Video JSON,Trending,Daily Regional,Archive Source,Preserve for Auditing,320,257665763,245.73
+Trending Channels,Trending,Cumulative,Primary Source,Read and Transform,1,1739896,1.66
+Trending Comments,Trending,Backfill,Primary Source,Combine and Validate - Preserve Extraction Date,1,51993887,49.59
+Trending Comments,Trending,Daily,Primary Source,Combine and Validate,15,768074498,732.49
+Trending Videos,Trending,Cumulative,Primary Source,Read and Transform,1,105321758,100.44

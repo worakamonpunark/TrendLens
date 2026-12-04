@@ -1,0 +1,3 @@
+Table,Column,PostgreSQL Type_Previous,Nullable_Previous,Column Position_Previous,PostgreSQL Type_Revised,Nullable_Revised,Column Position_Revised,_merge
+control_snapshots,observed_category_id,,,,INTEGER,NO,14,right_only
+trending_snapshots,observed_category_id,,,,INTEGER,NO,18,right_only

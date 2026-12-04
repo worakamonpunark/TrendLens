@@ -1,0 +1,22 @@
+Metric,Value
+Target Foreign Key Constraints,14
+Source-level Foreign Key Rules,18
+Applicable Source Datasets,8
+Parent Tables,3
+Category Parent Keys,32
+Unified Channel Parent Keys,11071
+Unified Video Parent Keys,22829
+Structured Foreign Key References,375338
+Comment Foreign Key References,4772618
+Total Foreign Key References,5147956
+Missing References,0
+Matched References,5147956
+Orphan References,0
+Foreign Key Match Rate (%),100.0
+Foreign Key Rules with Issues,0
+Assessment Findings,6
+Verification Checks Passed,14
+Verification Checks Failed,0
+Foreign Key Correction Required,NO
+Raw Source Data Modified,NO
+Final Assessment Status,COMPLETE

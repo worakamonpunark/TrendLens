@@ -1,0 +1,17 @@
+Child Table,Foreign Key,Parent Table,Referenced Key,Parent Schema
+channel_snapshots,channel_id,channels,channel_id,youtube
+comment_states,video_id,videos,video_id,youtube
+comments,video_id,videos,video_id,youtube
+control_matches,control_channel_id,channels,channel_id,youtube
+control_matches,control_video_id,videos,video_id,youtube
+control_matches,listed_category_id,categories,category_id,youtube
+control_matches,listed_channel_id,channels,channel_id,youtube
+control_matches,listed_video_id,videos,video_id,youtube
+control_snapshots,observed_category_id,categories,category_id,youtube
+control_snapshots,observed_channel_id,channels,channel_id,youtube
+control_snapshots,video_id,videos,video_id,youtube
+trending_snapshots,observed_category_id,categories,category_id,youtube
+trending_snapshots,observed_channel_id,channels,channel_id,youtube
+trending_snapshots,video_id,videos,video_id,youtube
+videos,category_id,categories,category_id,youtube
+videos,channel_id,channels,channel_id,youtube

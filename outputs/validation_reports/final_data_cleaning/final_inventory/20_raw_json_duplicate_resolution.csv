@@ -1,0 +1,2 @@
+Source File,extraction_date,region,video_id,Original Occurrences,Original List Positions,Retained Position,Excluded Position,Differing Fields,Metadata Identical,Performance Metrics Identical,CSV Duplicate Records,Resolution,Raw Source Modified,CSV Source Modified,Severity,Status
+2026-11-20_MX_videos.json,2026-11-20,MX,c7-i4tiq1C8,2,"149, 150",149,150,list_position,True,True,0,Retain rank 149 for reconciliation,False,False,WARNING,RESOLVED FOR RECONCILIATION

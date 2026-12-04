@@ -1,0 +1,16 @@
+Verification,Expected,Actual,Status
+Physical Tables,9,9,PASS
+Physical Columns,101,101,PASS
+Matching Physical Columns,101,101,PASS
+Primary Keys,9,9,PASS
+Foreign Keys,16,16,PASS
+NOT NULL Constraints,77,77,PASS
+CHECK Constraints,45,45,PASS
+Total Constraints,147,147,PASS
+Validated Constraints,147,147,PASS
+Enforced Constraints,147,147,PASS
+Indexes,27,27,PASS
+"Valid, Ready and Live Indexes",27,27,PASS
+Primary Key Definitions Match,True,True,PASS
+Foreign Key Relationships Match,True,True,PASS
+Session Replication Role,origin,origin,PASS

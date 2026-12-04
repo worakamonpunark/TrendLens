@@ -1,0 +1,13 @@
+Verification,Expected,Actual,Status
+Required Directories,5,5,PASS
+Required Handoff Artifacts,6,6,PASS
+Target Tables,9,9,PASS
+Target Columns,101,101,PASS
+Primary Keys,9,9,PASS
+Foreign Keys,16,16,PASS
+Expected Records,4932237,4932237,PASS
+Expected NULL Values,7076426,7076426,PASS
+Located Source Files,9,9,PASS
+Database Target Tables,9,9,PASS
+Table Permission Checks,9,9,PASS
+Column Permission Checks,101,101,PASS

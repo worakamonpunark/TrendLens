@@ -1,0 +1,10 @@
+Verification,Expected,Actual,Status
+Primary Key Definitions,9,9,PASS
+Foreign Key Definitions,16,16,PASS
+Primary Key Records Validated,4932237,4932237,PASS
+NULL Primary Key Records,0,0,PASS
+Duplicate Primary Key Groups,0,0,PASS
+Foreign Key Reference Checks,4550881,5127245,PASS
+Orphan Foreign Key References,0,0,PASS
+Primary Key Validation Checks Passed,7,7,PASS
+Foreign Key Validation Checks Passed,8,8,PASS

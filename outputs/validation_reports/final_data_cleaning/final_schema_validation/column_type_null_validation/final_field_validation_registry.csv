@@ -1,0 +1,102 @@
+Table,Column,Column Position,PostgreSQL Type,Nullable,Load Order,Allows NULL,Primary Key,Foreign Key,Expected Records,Type Validation Required,NULL Validation Required,Imputation Allowed,Validation Status
+categories,category_id,1,INTEGER,NO,1,False,True,False,32,True,True,False,PENDING
+categories,category_name,2,TEXT,NO,1,False,False,False,32,True,True,False,PENDING
+channels,channel_id,1,TEXT,NO,2,False,True,False,11071,True,True,False,PENDING
+channels,channel_url,2,TEXT,NO,2,False,False,False,11071,True,True,False,PENDING
+channels,channel_title,3,TEXT,NO,2,False,False,False,11071,True,True,False,PENDING
+channels,custom_url,4,TEXT,YES,2,True,False,False,11071,True,True,False,PENDING
+channels,channel_created_at_utc,5,TIMESTAMP WITH TIME ZONE,NO,2,False,False,False,11071,True,True,False,PENDING
+channels,country,6,TEXT,YES,2,True,False,False,11071,True,True,False,PENDING
+videos,video_id,1,TEXT,NO,3,False,True,False,22829,True,True,False,PENDING
+videos,title,2,TEXT,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,description,3,TEXT,YES,3,True,False,False,22829,True,True,False,PENDING
+videos,tags,4,TEXT,YES,3,True,False,False,22829,True,True,False,PENDING
+videos,video_url,5,TEXT,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,channel_id,6,TEXT,NO,3,False,False,True,22829,True,True,False,PENDING
+videos,category_id,7,INTEGER,NO,3,False,False,True,22829,True,True,False,PENDING
+videos,published_at_utc,8,TIMESTAMP WITH TIME ZONE,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,language,9,TEXT,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,duration_sec,10,INTEGER,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,definition,11,TEXT,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,has_caption,12,BOOLEAN,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,live_broadcast,13,TEXT,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,made_for_kids,14,BOOLEAN,NO,3,False,False,False,22829,True,True,False,PENDING
+videos,paid_placement,15,BOOLEAN,NO,3,False,False,False,22829,True,True,False,PENDING
+channel_snapshots,channel_id,1,TEXT,NO,4,False,True,True,11144,True,True,False,PENDING
+channel_snapshots,extraction_date,2,DATE,NO,4,False,True,False,11144,True,True,False,PENDING
+channel_snapshots,source,3,TEXT,NO,4,False,True,False,11144,True,True,False,PENDING
+channel_snapshots,subscriber_count,4,BIGINT,YES,4,True,False,False,11144,True,True,False,PENDING
+channel_snapshots,channel_view_count,5,BIGINT,NO,4,False,False,False,11144,True,True,False,PENDING
+channel_snapshots,channel_video_count,6,BIGINT,NO,4,False,False,False,11144,True,True,False,PENDING
+channel_snapshots,subscribers_hidden,7,BOOLEAN,NO,4,False,False,False,11144,True,True,False,PENDING
+trending_snapshots,video_id,1,TEXT,NO,5,False,True,True,63187,True,True,False,PENDING
+trending_snapshots,extraction_date,2,DATE,NO,5,False,True,False,63187,True,True,False,PENDING
+trending_snapshots,region,3,TEXT,NO,5,False,True,False,63187,True,True,False,PENDING
+trending_snapshots,extraction_ts_utc,4,TIMESTAMP WITH TIME ZONE,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,observed_channel_id,5,TEXT,NO,5,False,False,True,63187,True,True,False,PENDING
+trending_snapshots,observed_published_at_utc,6,TIMESTAMP WITH TIME ZONE,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,rank,7,INTEGER,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,view_count,8,BIGINT,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,like_count,9,BIGINT,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,comment_count,10,BIGINT,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,age_days,11,DOUBLE PRECISION,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,views_per_day,12,DOUBLE PRECISION,NO,5,False,False,False,63187,True,True,False,PENDING
+trending_snapshots,engagement_rate,13,DOUBLE PRECISION,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,like_ratio,14,DOUBLE PRECISION,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,daily_view_gain,15,BIGINT,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,rank_change,16,INTEGER,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,is_new_entrant,17,BOOLEAN,YES,5,True,False,False,63187,True,True,False,PENDING
+trending_snapshots,observed_category_id,18,INTEGER,NO,5,False,False,True,63187,True,True,False,PENDING
+control_snapshots,video_id,1,TEXT,NO,6,False,True,True,3182,True,True,False,PENDING
+control_snapshots,extraction_date,2,DATE,NO,6,False,True,False,3182,True,True,False,PENDING
+control_snapshots,extraction_ts_utc,3,TIMESTAMP WITH TIME ZONE,NO,6,False,False,False,3182,True,True,False,PENDING
+control_snapshots,observed_channel_id,4,TEXT,NO,6,False,False,True,3182,True,True,False,PENDING
+control_snapshots,observed_published_at_utc,5,TIMESTAMP WITH TIME ZONE,NO,6,False,False,False,3182,True,True,False,PENDING
+control_snapshots,view_count,6,BIGINT,NO,6,False,False,False,3182,True,True,False,PENDING
+control_snapshots,like_count,7,BIGINT,YES,6,True,False,False,3182,True,True,False,PENDING
+control_snapshots,comment_count,8,BIGINT,YES,6,True,False,False,3182,True,True,False,PENDING
+control_snapshots,age_days,9,DOUBLE PRECISION,NO,6,False,False,False,3182,True,True,False,PENDING
+control_snapshots,views_per_day,10,DOUBLE PRECISION,NO,6,False,False,False,3182,True,True,False,PENDING
+control_snapshots,engagement_rate,11,DOUBLE PRECISION,YES,6,True,False,False,3182,True,True,False,PENDING
+control_snapshots,like_ratio,12,DOUBLE PRECISION,YES,6,True,False,False,3182,True,True,False,PENDING
+control_snapshots,daily_view_gain,13,BIGINT,YES,6,True,False,False,3182,True,True,False,PENDING
+control_snapshots,observed_category_id,14,INTEGER,NO,6,False,False,True,3182,True,True,False,PENDING
+comments,comment_id,1,TEXT,NO,7,False,True,False,4772618,True,True,False,PENDING
+comments,video_id,2,TEXT,NO,7,False,False,True,4772618,True,True,False,PENDING
+comments,extraction_date,3,DATE,NO,7,False,True,False,4772618,True,True,False,PENDING
+comments,region,4,TEXT,YES,7,True,False,False,4772618,True,True,False,PENDING
+comments,source,5,TEXT,NO,7,False,True,False,4772618,True,True,False,PENDING
+comments,comment_rank,6,INTEGER,NO,7,False,False,False,4772618,True,True,False,PENDING
+comments,text,7,TEXT,NO,7,False,False,False,4772618,True,True,False,PENDING
+comments,like_count,8,BIGINT,NO,7,False,False,False,4772618,True,True,False,PENDING
+comments,reply_count,9,BIGINT,NO,7,False,False,False,4772618,True,True,False,PENDING
+comments,published_at_utc,10,TIMESTAMP WITH TIME ZONE,NO,7,False,False,False,4772618,True,True,False,PENDING
+comments,comment_language,11,TEXT,YES,7,True,False,False,4772618,True,True,False,PENDING
+comments,is_english,12,BOOLEAN,YES,7,True,False,False,4772618,True,True,False,PENDING
+comments,sentiment_compound,13,DOUBLE PRECISION,YES,7,True,False,False,4772618,True,True,False,PENDING
+comments,sentiment_label,14,TEXT,YES,7,True,False,False,4772618,True,True,False,PENDING
+comment_states,video_id,1,TEXT,NO,8,False,True,True,35538,True,True,False,PENDING
+comment_states,extraction_date,2,DATE,NO,8,False,True,False,35538,True,True,False,PENDING
+comment_states,last_pull_utc,3,TIMESTAMP WITH TIME ZONE,NO,8,False,False,False,35538,True,True,False,PENDING
+comment_states,last_comment_count,4,BIGINT,YES,8,True,False,False,35538,True,True,False,PENDING
+comment_states,status,5,TEXT,NO,8,False,False,False,35538,True,True,False,PENDING
+control_matches,listed_video_id,1,TEXT,NO,9,False,True,True,12636,True,True,False,PENDING
+control_matches,control_video_id,2,TEXT,NO,9,False,True,True,12636,True,True,False,PENDING
+control_matches,matched_date,3,DATE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,matched_at_utc,4,TIMESTAMP WITH TIME ZONE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,source_data_date,5,DATE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,source_channel_data_date,6,DATE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,listed_category_id,7,INTEGER,NO,9,False,False,True,12636,True,True,False,PENDING
+control_matches,listed_published_at_utc,8,TIMESTAMP WITH TIME ZONE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,listed_channel_id,9,TEXT,NO,9,False,False,True,12636,True,True,False,PENDING
+control_matches,listed_subscriber_count,10,BIGINT,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,control_published_at_utc,11,TIMESTAMP WITH TIME ZONE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,control_channel_id,12,TEXT,NO,9,False,False,True,12636,True,True,False,PENDING
+control_matches,control_subscriber_count,13,BIGINT,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,control_channel_data_ts,14,TIMESTAMP WITHOUT TIME ZONE,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,publication_gap_days,15,DOUBLE PRECISION,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,subscriber_ratio,16,DOUBLE PRECISION,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,window_days,17,INTEGER,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,search_region,18,TEXT,YES,9,True,False,False,12636,True,True,False,PENDING
+control_matches,search_order,19,TEXT,NO,9,False,False,False,12636,True,True,False,PENDING
+control_matches,candidate_pool_size,20,INTEGER,NO,9,False,False,False,12636,True,True,False,PENDING

@@ -1,0 +1,19 @@
+category_name,group,videos,positive,neutral,negative,xlmr_mean,enough_videos
+Gaming,trending,797,0.315,0.318,0.366,-0.052,True
+Gaming,control,112,0.216,0.33,0.454,-0.188,True
+Gaming,both,909,0.303,0.32,0.377,-0.068,True
+Music,trending,106,0.61,0.192,0.197,0.316,True
+Music,control,112,0.568,0.208,0.224,0.272,True
+Music,both,218,0.589,0.2,0.211,0.293,True
+Entertainment,trending,83,0.358,0.265,0.377,-0.03,True
+Entertainment,control,81,0.256,0.29,0.454,-0.156,True
+Entertainment,both,164,0.307,0.277,0.415,-0.092,True
+People & Blogs,trending,50,0.324,0.32,0.356,-0.018,True
+People & Blogs,control,98,0.248,0.324,0.428,-0.14,True
+People & Blogs,both,148,0.274,0.323,0.403,-0.099,True
+Film & Animation,trending,27,0.367,0.285,0.348,-0.0,False
+Film & Animation,control,30,0.247,0.33,0.423,-0.133,True
+Film & Animation,both,57,0.304,0.309,0.388,-0.07,True
+All categories,trending,1112,0.347,0.301,0.352,-0.013,True
+All categories,control,563,0.315,0.287,0.398,-0.065,True
+All categories,both,1675,0.337,0.296,0.367,-0.031,True

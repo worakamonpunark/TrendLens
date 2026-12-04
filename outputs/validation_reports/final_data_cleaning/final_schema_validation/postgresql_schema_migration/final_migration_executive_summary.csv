@@ -1,0 +1,32 @@
+Metric,Value
+Database,youtube_research
+Schema,youtube
+PostgreSQL Version,18.6
+Approved Schema Revisions,3
+Implemented Schema Revisions,3
+Committed Migration Operations,9
+Tables,9
+Columns,101
+Primary Keys,9
+Foreign Keys,16
+NOT NULL Constraints,77
+CHECK Constraints,45
+Total Logical Constraints,147
+Indexes,27
+Database Records,0
+Expected Final Loaded Records,4376893
+Expected Video Temporal Exceptions,1
+Expected Comment Temporal Exceptions,159
+Total Expected Temporal Exceptions,160
+Comment Temporal Policy,APPROVED
+Temporal Root Cause Confirmed,False
+Unresolved Policy Blockers,0
+Transaction Committed,True
+Consolidated Verification Checks,107
+Passed Verification Checks,107
+Failed Verification Checks,0
+Final Deployment SQL Scripts,4
+Original SQL Scripts Preserved,True
+Fresh Database Deployment Tested,False
+Research Data Loaded,False
+Next Stage,8.6.8 Revised Database Implementation Verification

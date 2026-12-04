@@ -1,0 +1,10 @@
+Table,Actual Rows,Rows when designed,Actual Columns,Expected Columns,Status
+categories,32,32,2,2,PASS
+channels,11071,9657,6,6,PASS
+videos,22829,18189,15,15,PASS
+channel_snapshots,11144,9722,7,7,PASS
+trending_snapshots,63187,48998,17,17,PASS
+control_snapshots,3182,3182,13,13,PASS
+comments,4763857,735530,14,14,PASS
+comment_states,35538,26790,5,5,PASS
+control_matches,12636,12636,20,20,PASS

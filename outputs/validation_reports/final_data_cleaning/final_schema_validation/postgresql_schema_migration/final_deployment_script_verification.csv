@@ -1,0 +1,16 @@
+Check ID,Verification Check,Verification Status
+DSV-01,Post-migration verification completed,PASS
+DSV-02,All 101 physical columns retrieved,PASS
+DSV-03,Nine CREATE TABLE statements generated,PASS
+DSV-04,Seventy-seven required columns represented,PASS
+DSV-05,Seventy explicit constraint statements generated,PASS
+DSV-06,Eighteen supporting indexes generated,PASS
+DSV-07,Revised comments composite primary key included,PASS
+DSV-08,Removed temporal CHECK absent,PASS
+DSV-09,Both historical category columns represented,PASS
+DSV-10,Both historical category foreign keys included,PASS
+DSV-11,All four final SQL scripts generated,PASS
+DSV-12,All generated SQL file contents match,PASS
+DSV-13,Final deployment guide generated and verified,PASS
+DSV-14,Original implementation scripts preserved,PASS
+DSV-15,Fresh deployment testing limitation documented,PASS

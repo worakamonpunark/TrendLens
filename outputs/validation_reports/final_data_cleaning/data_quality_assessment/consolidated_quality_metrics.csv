@@ -1,0 +1,148 @@
+Assessment Component,Component,Metric,Value
+Missing Value Assessment,Assessment Coverage,Primary Datasets Assessed,9
+Missing Value Assessment,Assessment Coverage,Source Records Assessed,4898337
+Missing Value Assessment,Assessment Coverage,Source Field Definitions Assessed,154
+Missing Value Assessment,Assessment Coverage,Total Cells Assessed,70014924
+Missing Value Assessment,Missingness Results,Fields Without Confirmed Missing Values,119
+Missing Value Assessment,Missingness Results,Partially Missing Fields,30
+Missing Value Assessment,Missingness Results,Completely Missing Fields,5
+Missing Value Assessment,Missingness Results,Confirmed Missing Cells,7096562
+Missing Value Assessment,Missingness Results,Overall Missing Cell Rate (%),10.1358
+Missing Value Assessment,Source Key Assessment,Source Key Fields Assessed,14
+Missing Value Assessment,Source Key Assessment,Source Key Fields Passed,14
+Missing Value Assessment,Source Key Assessment,Missing Source Key Cells,0
+Missing Value Assessment,Placeholder Investigation,Potential Placeholder Cells,66399
+Missing Value Assessment,Placeholder Investigation,Potential Placeholder Cells Reviewed,66399
+Missing Value Assessment,Placeholder Investigation,Valid Live Broadcast Category Cells,66368
+Missing Value Assessment,Placeholder Investigation,Literal Comment Text Cells Retained Conservatively,31
+Missing Value Assessment,Interpretation,Fields Requiring Interpretation,39
+Missing Value Assessment,Interpretation,Fields With Documented Interpretations,39
+Missing Value Assessment,Interpretation,Missingness Categories,7
+Missing Value Assessment,Interpretation,Proposed Treatment Categories,4
+Missing Value Assessment,Interpretation,Fields Requiring Follow-up,18
+Missing Value Assessment,Interpretation,Unmapped Fields,0
+Missing Value Assessment,Final Verification,Verification Checks,27
+Missing Value Assessment,Final Verification,Passed Checks,27
+Missing Value Assessment,Final Verification,Failed Checks,0
+Missing Value Assessment,Final Verification,Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP
+Duplicate Assessment,General,Datasets Assessed,9
+Duplicate Assessment,General,Total Source Records Assessed,4898337
+Duplicate Assessment,General,Structured Duplicate Key Groups,0
+Duplicate Assessment,General,Within-source Comment Duplicate Groups,222
+Duplicate Assessment,General,Within-source Excess Comment Records,222
+Duplicate Assessment,General,Exact Duplicate Excess Records,0
+Duplicate Assessment,General,Cross-source Overlapping Videos,8
+Duplicate Assessment,General,Cross-source Overlapping Channels,67
+Duplicate Assessment,General,Cross-source Overlapping Comments,8212
+Duplicate Assessment,General,Globally Unique Comment IDs,4229220
+Duplicate Assessment,General,Total Comment Observations,4772618
+Duplicate Assessment,General,Original Comment Key Excess Records,8761
+Duplicate Assessment,General,Proposed Comment Primary Key,"comment_id, source, extraction_date"
+Duplicate Assessment,General,Remaining Proposed Key Conflicts,0
+Duplicate Assessment,General,Required Duplicate Record Removal,0
+Duplicate Assessment,General,Schema Revision Required,YES
+Duplicate Assessment,General,Total Findings,9
+Duplicate Assessment,General,Verification Checks Passed,13
+Duplicate Assessment,General,Verification Checks Failed,0
+Duplicate Assessment,General,Final Assessment Status,COMPLETE WITH SCHEMA REVISION REQUIRED
+Data Type & Format Assessment,General,Datasets Assessed,9
+Data Type & Format Assessment,General,Total Source Field Definitions,154
+Data Type & Format Assessment,General,Source Fields Assessed,129
+Data Type & Format Assessment,General,Source Fields Excluded from Target Storage,25
+Data Type & Format Assessment,General,PostgreSQL Data Types,8
+Data Type & Format Assessment,General,Total Cells Assessed,64509065
+Data Type & Format Assessment,General,Missing Values,7087015
+Data Type & Format Assessment,General,Non-Missing Values,57422050
+Data Type & Format Assessment,General,Valid Values,57422050
+Data Type & Format Assessment,General,Invalid Values,0
+Data Type & Format Assessment,General,Fields with Invalid Values,0
+Data Type & Format Assessment,General,Non-Missing Value Compatibility (%),100.0
+Data Type & Format Assessment,General,Missingness Reconciliation Checks,129
+Data Type & Format Assessment,General,Total Findings,7
+Data Type & Format Assessment,General,Verification Checks Passed,14
+Data Type & Format Assessment,General,Verification Checks Failed,0
+Data Type & Format Assessment,General,Invalid Value Correction Required,NO
+Data Type & Format Assessment,General,Standard Type Conversion Required,YES
+Data Type & Format Assessment,General,Raw Source Data Modified,NO
+Data Type & Format Assessment,General,Final Assessment Status,COMPLETE WITH DOCUMENTED LIMITATIONS
+Domain Validity Assessment,General,Datasets Assessed,9
+Domain Validity Assessment,General,Target Domain Constraints,36
+Domain Validity Assessment,General,Source-level Domain Rules,46
+Domain Validity Assessment,General,Total Rule Evaluations,24711948
+Domain Validity Assessment,General,Missing Values,2047325
+Domain Validity Assessment,General,Valid Values,22664623
+Domain Validity Assessment,General,Domain Violations,0
+Domain Validity Assessment,General,Rules with Violations,0
+Domain Validity Assessment,General,Non-Missing Value Compliance (%),100.0
+Domain Validity Assessment,General,Additional Comment Temporal Violations,159
+Domain Validity Assessment,General,Domain Findings,6
+Domain Validity Assessment,General,Verification Checks Passed,14
+Domain Validity Assessment,General,Verification Checks Failed,0
+Domain Validity Assessment,General,Domain Value Correction Required,NO
+Domain Validity Assessment,General,Raw Source Data Modified,NO
+Domain Validity Assessment,General,Final Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP
+Referential Integrity Assessment,General,Target Foreign Key Constraints,14
+Referential Integrity Assessment,General,Source-level Foreign Key Rules,18
+Referential Integrity Assessment,General,Applicable Source Datasets,8
+Referential Integrity Assessment,General,Parent Tables,3
+Referential Integrity Assessment,General,Category Parent Keys,32
+Referential Integrity Assessment,General,Unified Channel Parent Keys,11071
+Referential Integrity Assessment,General,Unified Video Parent Keys,22829
+Referential Integrity Assessment,General,Structured Foreign Key References,375338
+Referential Integrity Assessment,General,Comment Foreign Key References,4772618
+Referential Integrity Assessment,General,Total Foreign Key References,5147956
+Referential Integrity Assessment,General,Missing References,0
+Referential Integrity Assessment,General,Matched References,5147956
+Referential Integrity Assessment,General,Orphan References,0
+Referential Integrity Assessment,General,Foreign Key Match Rate (%),100.0
+Referential Integrity Assessment,General,Foreign Key Rules with Issues,0
+Referential Integrity Assessment,General,Assessment Findings,6
+Referential Integrity Assessment,General,Verification Checks Passed,14
+Referential Integrity Assessment,General,Verification Checks Failed,0
+Referential Integrity Assessment,General,Foreign Key Correction Required,NO
+Referential Integrity Assessment,General,Raw Source Data Modified,NO
+Referential Integrity Assessment,General,Final Assessment Status,COMPLETE
+Temporal & Cross-field Consistency,General,Existing PostgreSQL Cross-field Constraints,10
+Temporal & Cross-field Consistency,General,Additional Diagnostic Rules,1
+Temporal & Cross-field Consistency,General,Target Assessment Rules,11
+Temporal & Cross-field Consistency,General,Source-level Rules,13
+Temporal & Cross-field Consistency,General,Structured Rules,7
+Temporal & Cross-field Consistency,General,Comment Rules,6
+Temporal & Cross-field Consistency,General,Total Rule Evaluations,14447403
+Temporal & Cross-field Consistency,General,Passed Evaluations,14447243
+Temporal & Cross-field Consistency,General,Violation Records,160
+Temporal & Cross-field Consistency,General,Compliance Rate (%),99.998893
+Temporal & Cross-field Consistency,General,Rules with Violations,2
+Temporal & Cross-field Consistency,General,Trending Video Temporal Violations,1
+Temporal & Cross-field Consistency,General,Comment Temporal Violations,159
+Temporal & Cross-field Consistency,General,Documented Temporal Issue Categories,2
+Temporal & Cross-field Consistency,General,Assessment Findings,7
+Temporal & Cross-field Consistency,General,Verification Checks Passed,14
+Temporal & Cross-field Consistency,General,Verification Checks Failed,0
+Temporal & Cross-field Consistency,General,Additional Comment File Scans,0
+Temporal & Cross-field Consistency,General,Proposed Record Deletions,0
+Temporal & Cross-field Consistency,General,Proposed Timestamp Modifications,0
+Temporal & Cross-field Consistency,General,Schema Constraint Review Required,YES
+Temporal & Cross-field Consistency,General,Raw Source Data Modified,NO
+Temporal & Cross-field Consistency,General,Final Assessment Status,COMPLETE WITH DOCUMENTED FOLLOW-UP
+Business Rule Assessment,General,Business Rules Assessed,8
+Business Rule Assessment,General,Structured Business Rules,6
+Business Rule Assessment,General,Reused Comment Business Rules,2
+Business Rule Assessment,General,Total Evaluations,4901887
+Business Rule Assessment,General,Passed Evaluations,4901887
+Business Rule Assessment,General,Violation Records,0
+Business Rule Assessment,General,Compliance Rate (%),100.0
+Business Rule Assessment,General,Rules with Violations,0
+Business Rule Assessment,General,Matched Listed Videos,2636
+Business Rule Assessment,General,Unique Matched Control Videos,994
+Business Rule Assessment,General,Total Control Matches,12636
+Business Rule Assessment,General,Average Controls per Listed Video,4.7936
+Business Rule Assessment,General,Maximum Controls per Listed Video,5
+Business Rule Assessment,General,Assessment Findings,7
+Business Rule Assessment,General,Documented Research Limitations,2
+Business Rule Assessment,General,Verification Checks Passed,11
+Business Rule Assessment,General,Verification Checks Failed,0
+Business Rule Assessment,General,Additional Comment File Scans,0
+Business Rule Assessment,General,Business Rule Correction Required,NO
+Business Rule Assessment,General,Raw Source Data Modified,NO
+Business Rule Assessment,General,Final Assessment Status,COMPLETE

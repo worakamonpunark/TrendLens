@@ -1,0 +1,10 @@
+Table,Exists in PostgreSQL,Status
+categories,True,PASS
+channels,True,PASS
+videos,True,PASS
+channel_snapshots,True,PASS
+trending_snapshots,True,PASS
+control_snapshots,True,PASS
+comments,True,PASS
+comment_states,True,PASS
+control_matches,True,PASS

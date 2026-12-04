@@ -1,0 +1,9 @@
+Stage,Original Filename,Final Filename,Source Path,Total Cells,Code Cells,Markdown Cells,File Size (Bytes),Status
+Data Exploration,01_Data_Exploration.ipynb,01_Data_Exploration.ipynb,C:\TrendLens\notebooks\01_Data_Exploration.ipynb,88,72,16,371310,PASS
+Relational Database Design,02_Relational_Database_Design.ipynb,02_Relational_Database_Design.ipynb,C:\TrendLens\notebooks\02_Relational_Database_Design.ipynb,17,1,16,92995,PASS
+Schema Validation,03_Schema_Validation.ipynb,03_Schema_Validation.ipynb,C:\TrendLens\notebooks\03_Schema_Validation.ipynb,189,149,40,876987,PASS
+PostgreSQL Implementation,04_PostgreSQL_Implementation.ipynb,04_PostgreSQL_Implementation.ipynb,C:\TrendLens\notebooks\04_PostgreSQL_Implementation.ipynb,299,246,53,2408200,PASS
+Final Data Cleaning,05_Final_Data_Cleaning.ipynb,05_Final_Data_Cleaning.ipynb,C:\TrendLens\notebooks\05_Final_Data_Cleaning.ipynb,484,381,103,2816082,PASS
+Data Loading,06_Data_Loading.ipynb,06_Data_Loading.ipynb,C:\TrendLens\notebooks\06_Data_Loading.ipynb,49,25,24,346756,PASS
+Database Validation,07_Database_Validation.ipynb,07_Database_Validation.ipynb,C:\TrendLens\notebooks\07_Database_Validation.ipynb,28,14,14,366111,PASS
+Database Backup and Handoff,08_Database_Backup_and_Handoff.ipynb,08_Database_Backup_and_Handoff.ipynb,C:\TrendLens\notebooks\08_Database_Backup_and_Handoff.ipynb,21,11,10,374314,PASS

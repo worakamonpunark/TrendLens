@@ -1,0 +1,5 @@
+Constraint Type,Total Constraints,Active Constraints
+CHECK,45,45
+FOREIGN KEY,16,16
+NOT NULL,77,77
+PRIMARY KEY,9,9

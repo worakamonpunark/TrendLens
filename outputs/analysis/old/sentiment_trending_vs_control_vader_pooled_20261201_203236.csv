@@ -1,0 +1,3 @@
+source,videos,mean_of_video_avg,median_of_video_avg,mean_share_positive,mean_share_negative
+control,563,0.177,0.142,0.483,0.230
+trending,1112,0.182,0.170,0.501,0.226

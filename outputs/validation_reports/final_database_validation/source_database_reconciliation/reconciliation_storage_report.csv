@@ -1,0 +1,9 @@
+Metric,Value
+Database Directory,C:\Program Files\PostgreSQL\18\data
+Available Storage (GiB),562.25
+Largest Source File (MiB),868.01
+Recommended Free Storage (GiB),10.0
+Temporary Tablespaces,Default
+Original work_mem,4MB
+temp_file_limit,-1
+Storage Readiness,PRELIMINARY PASS

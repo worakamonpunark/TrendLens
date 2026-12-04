@@ -1,0 +1,3 @@
+Diagnostic,Expected Exceptions,Actual Exceptions,Severity,Treatment,Status
+Trending Video Temporal Exceptions,1,1,WARNING,Preserve original timestamps,PASS
+Comment Temporal Exceptions,159,159,WARNING,Preserve original timestamps,PASS

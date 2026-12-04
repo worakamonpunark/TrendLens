@@ -1,0 +1,3 @@
+Exception ID,Target Table,Current Database Records,Current Exceptions,Expected Exceptions After Loading,Diagnostic Query Status,Post-load Reconciliation
+TEMP-VID-01,trending_snapshots,0,0,1,EXECUTABLE,PENDING
+TEMP-COM-01,comments,0,0,159,EXECUTABLE,PENDING

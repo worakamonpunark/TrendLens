@@ -1,0 +1,3 @@
+Exception ID,Target Table,Expected Exceptions,Exception Description,Validation Severity,Policy Status,Data Treatment,Root Cause Confirmed,Blocks Loading Preparation,Post-load Verification
+TEMP-VID-01,trending_snapshots,1,Publication timestamp exceeds batch extraction timestamp,DIAGNOSTIC,APPROVED,PRESERVED,False,False,Reconcile exact record identity and timestamp difference
+TEMP-COM-01,comments,159,Comment publication ET date exceeds extraction date,DIAGNOSTIC,APPROVED,PRESERVED,False,False,Reconcile exact composite keys and original timestamps

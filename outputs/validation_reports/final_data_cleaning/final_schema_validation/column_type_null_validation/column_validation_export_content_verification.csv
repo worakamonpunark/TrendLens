@@ -1,0 +1,16 @@
+Check ID,Verification Check,Verification Status
+ECV-01,All 52 reports independently verified,PASS
+ECV-02,All expected report filenames represented,PASS
+ECV-03,No duplicate report verification records,PASS
+ECV-04,All exported files exist,PASS
+ECV-05,All report headers match,PASS
+ECV-06,All report row counts match,PASS
+ECV-07,All report column counts match,PASS
+ECV-08,All serialized report contents match,PASS
+ECV-09,All report file sizes match,PASS
+ECV-10,All SHA-256 hashes match,PASS
+ECV-11,All three empty reports preserved,PASS
+ECV-12,Empty reports retain their headers,PASS
+ECV-13,Total exported report rows reconcile,PASS
+ECV-14,No report verification errors,PASS
+ECV-15,All report verification results passed,PASS

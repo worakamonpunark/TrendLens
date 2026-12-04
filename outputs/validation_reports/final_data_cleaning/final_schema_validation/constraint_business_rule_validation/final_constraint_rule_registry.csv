@@ -1,0 +1,48 @@
+Rule ID,Target Table,Rule Category,Rule Description,Severity
+DM-01,categories,DOMAIN,category_id > 0,ERROR
+DM-02,categories,DOMAIN,category_name is not blank,ERROR
+DM-03,videos,DOMAIN,duration_sec >= 0,ERROR
+DM-04,channel_snapshots,DOMAIN,source belongs to trending or control,ERROR
+DM-05,channel_snapshots,DOMAIN,subscriber_count >= 0,ERROR
+DM-06,channel_snapshots,DOMAIN,channel_view_count >= 0,ERROR
+DM-07,channel_snapshots,DOMAIN,channel_video_count >= 0,ERROR
+DM-08,trending_snapshots,DOMAIN,region is not blank,ERROR
+DM-09,trending_snapshots,DOMAIN,rank >= 1,ERROR
+DM-10,trending_snapshots,DOMAIN,view_count >= 0,ERROR
+DM-11,trending_snapshots,DOMAIN,like_count >= 0,ERROR
+DM-12,trending_snapshots,DOMAIN,comment_count >= 0,ERROR
+DM-13,trending_snapshots,DOMAIN,age_days is finite and >= 0,ERROR
+DM-14,trending_snapshots,DOMAIN,views_per_day is finite and >= 0,ERROR
+DM-15,trending_snapshots,DOMAIN,engagement_rate is finite and >= 0,ERROR
+DM-16,trending_snapshots,DOMAIN,like_ratio is finite and >= 0,ERROR
+DM-17,control_snapshots,DOMAIN,view_count >= 0,ERROR
+DM-18,control_snapshots,DOMAIN,like_count >= 0,ERROR
+DM-19,control_snapshots,DOMAIN,comment_count >= 0,ERROR
+DM-20,control_snapshots,DOMAIN,age_days is finite and >= 0,ERROR
+DM-21,control_snapshots,DOMAIN,views_per_day is finite and >= 0,ERROR
+DM-22,control_snapshots,DOMAIN,engagement_rate is finite and >= 0,ERROR
+DM-23,control_snapshots,DOMAIN,like_ratio is finite and >= 0,ERROR
+DM-24,comment_states,DOMAIN,last_comment_count >= 0,ERROR
+DM-25,comment_states,DOMAIN,status is not blank,ERROR
+DM-26,control_matches,DOMAIN,listed_subscriber_count > 0,ERROR
+DM-27,control_matches,DOMAIN,control_subscriber_count > 0,ERROR
+DM-28,control_matches,DOMAIN,publication_gap_days is finite and >= 0,ERROR
+DM-29,control_matches,DOMAIN,subscriber_ratio between 0.5 and 2,ERROR
+DM-30,control_matches,DOMAIN,window_days belongs to 3 or 7,ERROR
+DM-31,control_matches,DOMAIN,candidate_pool_size >= 1,ERROR
+CF-01,trending_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,DIAGNOSTIC
+CF-02,control_snapshots,CROSS-FIELD,observed_published_at_utc <= extraction_ts_utc,ERROR
+CF-03,control_matches,CROSS-FIELD,listed_video_id differs from control_video_id,ERROR
+CF-04,control_matches,CROSS-FIELD,listed_channel_id differs from control_channel_id,ERROR
+CF-05,control_matches,CROSS-FIELD,publication_gap_days <= window_days,ERROR
+CF-06,control_matches,CROSS-FIELD,listed_published_at_utc <= matched_at_utc,ERROR
+CF-07,control_matches,CROSS-FIELD,control_published_at_utc <= matched_at_utc,ERROR
+DM-32,comments,DOMAIN,source belongs to trending or control,ERROR
+DM-33,comments,DOMAIN,comment_rank >= 1,ERROR
+DM-34,comments,DOMAIN,like_count >= 0,ERROR
+DM-35,comments,DOMAIN,reply_count >= 0,ERROR
+DM-36,comments,DOMAIN,sentiment_compound between -1 and 1,ERROR
+CF-08,comments,CROSS-FIELD,Publication date in Eastern Time <= extraction_date,DIAGNOSTIC
+CF-09,comments,CROSS-FIELD,Sentiment score and label have consistent NULL status,ERROR
+CF-10,comments,CROSS-FIELD,Trending comments require a nonblank region,ERROR
+CF-11,comments,CROSS-FIELD,Control comments require NULL region,ERROR

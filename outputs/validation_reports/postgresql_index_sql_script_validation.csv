@@ -1,0 +1,8 @@
+Validation Item,Expected,Actual,Status
+CREATE INDEX Statements,16,16,PASS
+Unique Index Names,16,16,PASS
+Expected Index Names,16,16,PASS
+B-tree Index Statements,16,16,PASS
+CREATE UNIQUE INDEX Statements,0,0,PASS
+BEGIN Statements,1,1,PASS
+COMMIT Statements,1,1,PASS

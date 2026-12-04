@@ -1,0 +1,108 @@
+Cell,Migration Stage,Check ID,Verification Check,Verification Status
+269,Migration Environment & Pre-migration Inspection,MSV-01,PostgreSQL connection established,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-02,Correct project database connected,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-03,Target schema exists,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-04,Database encoding is UTF8,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-05,All nine expected tables exist,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-06,Existing schema contains 99 columns,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-07,Existing schema contains nine primary keys,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-08,Existing schema contains fourteen foreign keys,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-09,Existing schema contains 75 required columns,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-10,Existing schema contains 46 CHECK constraints,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-11,Existing schema contains 25 indexes,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-12,All existing constraints are validated,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-13,Existing physical schema matches previous design,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-14,All nine target tables are empty,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-15,Original comments primary key exists,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-16,Original comments temporal CHECK exists,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-17,New historical category columns are not yet deployed,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-18,Revised schema contains 101 columns,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-19,Revised schema contains nine primary keys,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-20,Revised schema contains sixteen foreign keys,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-21,All three schema revisions are registered,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-22,All revision prerequisites are verified,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-23,Migration report directory is available,PASS
+269,Migration Environment & Pre-migration Inspection,MSV-24,SQL script directory is available,PASS
+270,Schema Revision Policy Resolution,MPV-01,Pre-migration inspection completed,PASS
+270,Schema Revision Policy Resolution,MPV-02,All three revisions registered,PASS
+270,Schema Revision Policy Resolution,MPV-03,All three revisions approved,PASS
+270,Schema Revision Policy Resolution,MPV-04,SR-02 explicitly approved,PASS
+270,Schema Revision Policy Resolution,MPV-05,All 160 temporal exceptions preserved,PASS
+270,Schema Revision Policy Resolution,MPV-06,Unconfirmed root causes remain documented,PASS
+270,Schema Revision Policy Resolution,MPV-07,No unresolved temporal policy blocker,PASS
+270,Schema Revision Policy Resolution,MPV-08,All source limitations documented,PASS
+270,Schema Revision Policy Resolution,MPV-09,Expected revised schema contains 101 columns,PASS
+270,Schema Revision Policy Resolution,MPV-10,Expected revised constraint count reconciles,PASS
+271,Migration SQL Script Generation,MSG-01,Migration policy approved,PASS
+271,Migration SQL Script Generation,MSG-02,Nine migration operations generated,PASS
+271,Migration SQL Script Generation,MSG-03,Two primary key operations registered,PASS
+271,Migration SQL Script Generation,MSG-04,One temporal CHECK removal registered,PASS
+271,Migration SQL Script Generation,MSG-05,Six historical category operations registered,PASS
+271,Migration SQL Script Generation,MSG-06,Transaction boundaries present,PASS
+271,Migration SQL Script Generation,MSG-07,Empty-table safety guard present,PASS
+271,Migration SQL Script Generation,MSG-08,Exclusive table locks included,PASS
+271,Migration SQL Script Generation,MSG-09,Migration SQL file verified,PASS
+271,Migration SQL Script Generation,MSG-10,Diagnostic SQL file generated,PASS
+271,Migration SQL Script Generation,MSG-11,No table deletion statements,PASS
+271,Migration SQL Script Generation,MSG-12,No research data modification statements,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-01,All expected object counts match,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-02,All nine expected tables exist,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-03,All 101 column definitions match,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-04,All nine primary key definitions match,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-05,All sixteen foreign key definitions match,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-06,All foreign keys reference the project schema,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-07,All retained foreign key definitions unchanged,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-08,All 45 retained CHECK definitions unchanged,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-09,Strict comment temporal CHECK removed,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-10,All constraints validated,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-11,All indexes valid,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-12,All indexes ready,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-13,All indexes live,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-14,Nine primary key indexes exist,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-15,Existing non-revised indexes unchanged,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-16,Both new category indexes exist,PASS
+272,Transactional PostgreSQL Schema Migration,MSR-17,All nine tables remain empty,PASS
+273,Post-migration Structural Verification,PMV-01,Migration transaction committed,PASS
+273,Post-migration Structural Verification,PMV-02,Independent structural verification passed,PASS
+273,Post-migration Structural Verification,PMV-03,All revised object counts match,PASS
+273,Post-migration Structural Verification,PMV-04,Comments composite primary key implemented,PASS
+273,Post-migration Structural Verification,PMV-05,Approved temporal policy implemented,PASS
+273,Post-migration Structural Verification,PMV-06,Historical category schema implemented,PASS
+273,Post-migration Structural Verification,PMV-07,All three revisions implemented,PASS
+273,Post-migration Structural Verification,PMV-08,Both temporal diagnostic queries execute,PASS
+273,Post-migration Structural Verification,PMV-09,Empty database has zero video temporal exceptions,PASS
+273,Post-migration Structural Verification,PMV-10,Empty database has zero comment temporal exceptions,PASS
+273,Post-migration Structural Verification,PMV-11,Expected post-load exceptions remain documented,PASS
+273,Post-migration Structural Verification,PMV-12,No research data loaded,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-01,Post-migration verification completed,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-02,All 101 physical columns retrieved,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-03,Nine CREATE TABLE statements generated,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-04,Seventy-seven required columns represented,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-05,Seventy explicit constraint statements generated,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-06,Eighteen supporting indexes generated,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-07,Revised comments composite primary key included,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-08,Removed temporal CHECK absent,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-09,Both historical category columns represented,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-10,Both historical category foreign keys included,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-11,All four final SQL scripts generated,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-12,All generated SQL file contents match,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-13,Final deployment guide generated and verified,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-14,Original implementation scripts preserved,PASS
+274,Revised SQL Scripts & Deployment Documentation,DSV-15,Fresh deployment testing limitation documented,PASS
+273,Independent Post-migration Structural Verification,MSR-01,All expected object counts match,PASS
+273,Independent Post-migration Structural Verification,MSR-02,All nine expected tables exist,PASS
+273,Independent Post-migration Structural Verification,MSR-03,All 101 column definitions match,PASS
+273,Independent Post-migration Structural Verification,MSR-04,All nine primary key definitions match,PASS
+273,Independent Post-migration Structural Verification,MSR-05,All sixteen foreign key definitions match,PASS
+273,Independent Post-migration Structural Verification,MSR-06,All foreign keys reference the project schema,PASS
+273,Independent Post-migration Structural Verification,MSR-07,All retained foreign key definitions unchanged,PASS
+273,Independent Post-migration Structural Verification,MSR-08,All 45 retained CHECK definitions unchanged,PASS
+273,Independent Post-migration Structural Verification,MSR-09,Strict comment temporal CHECK removed,PASS
+273,Independent Post-migration Structural Verification,MSR-10,All constraints validated,PASS
+273,Independent Post-migration Structural Verification,MSR-11,All indexes valid,PASS
+273,Independent Post-migration Structural Verification,MSR-12,All indexes ready,PASS
+273,Independent Post-migration Structural Verification,MSR-13,All indexes live,PASS
+273,Independent Post-migration Structural Verification,MSR-14,Nine primary key indexes exist,PASS
+273,Independent Post-migration Structural Verification,MSR-15,Existing non-revised indexes unchanged,PASS
+273,Independent Post-migration Structural Verification,MSR-16,Both new category indexes exist,PASS
+273,Independent Post-migration Structural Verification,MSR-17,All nine tables remain empty,PASS

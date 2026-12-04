@@ -1,0 +1,4 @@
+sentiment_group,videos,xlmr_mean,median_views,median_engagement_rate,median_views_per_day
+least positive,371,-0.3023,257594.0,0.0238,319864.1657
+middle,370,-0.029,256019.0,0.0226,333006.0175
+most positive,371,0.2909,261285.0,0.0315,281021.48

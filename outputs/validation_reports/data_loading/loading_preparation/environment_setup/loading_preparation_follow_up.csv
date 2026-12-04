@@ -1,0 +1,7 @@
+Step,Task,Objective,Status
+8.7.2,Final Data File Verification,"Verify file size, SHA-256 and CSV headers.",PENDING
+8.7.3,Database Pre-loading Inspection,"Verify schema, constraints, indexes and empty tables.",PENDING
+8.7.4,PostgreSQL COPY Compatibility Testing,"Verify CSV parsing, NULL handling and type compatibility.",PENDING
+8.7.5,Loading Manifest & Dependency Verification,Verify dataset mappings and loading dependencies.,PENDING
+8.7.6,Transaction & Rollback Preparation,Verify transaction controls and rollback readiness.,PENDING
+8.7.7,Final Pre-loading Readiness Report,Consolidate all loading preparation results.,PENDING

@@ -1,0 +1,15 @@
+Validation Check,Status
+All 14 target foreign key constraints assessed,PASS
+All 18 source-level foreign key rules assessed,PASS
+All eight applicable source datasets assessed,PASS
+Expected and actual foreign key rules reconcile,PASS
+No duplicated foreign key assessments,PASS
+All expected foreign key references assessed,PASS
+All reference counts reconcile,PASS
+Parent key verification passed,PASS
+Foreign key registry verification passed,PASS
+Combined comment verification passed,PASS
+No missing foreign key references,PASS
+No orphan foreign key references,PASS
+All foreign key references matched,PASS
+All findings have recommended actions,PASS

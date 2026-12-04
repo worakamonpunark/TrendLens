@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+PTV-01,All expected PostgreSQL data types represented,PASS
+PTV-02,Expected data type count matches,PASS
+PTV-03,No duplicate PostgreSQL type results,PASS
+PTV-04,All type-level field counts match,PASS
+PTV-05,Total validated field count matches,PASS
+PTV-06,Required field count matches,PASS
+PTV-07,Nullable field count matches,PASS
+PTV-08,Field nullability counts reconcile,PASS
+PTV-09,Total data cell count matches,PASS
+PTV-10,Total SQL NULL count matches,PASS
+PTV-11,Total non-NULL count matches,PASS
+PTV-12,NULL and non-NULL counts reconcile by type,PASS
+PTV-13,Valid and invalid type counts reconcile,PASS
+PTV-14,All non-NULL values passed type validation,PASS
+PTV-15,No invalid PostgreSQL type values,PASS
+PTV-16,No required NULL violations,PASS
+PTV-17,Field distribution percentages reconcile,PASS
+PTV-18,Data cell distribution percentages reconcile,PASS
+PTV-19,All type-field reconciliation checks passed,PASS
+PTV-20,All PostgreSQL type-level validations passed,PASS

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}TrendLens{% endblock %} · TrendLens</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css', v='10') }}">
+  <script src="/plotly.min.js"></script>
+</head>
+<body data-api="{{ url_for((area.key if area and area.key in ('content', 'trends') else 'sentiment') ~ '.chart_api', name='') }}">
+  {# Layout and look follow the video-performance dashboard of Shizi: red, black and white, left sidebar, breadcrumb header #}
+  {% set cur = request.endpoint or '' %}
+  <aside class="side">
+    <a class="brand" href="{{ url_for('home') }}"><span class="play">▶</span>TrendLens</a>
+    <div class="nav-label">RESEARCH STUDIO</div>
+    <nav class="nav">
+      <a href="{{ url_for('home') }}" class="{{ 'active' if cur == 'home' else '' }}"><span class="ico">⌂</span><span>All areas</span></a>
+      {% for a in areas %}
+        <div class="grp {{ 'open' if area and area.key == a.key else '' }}">
+          <a class="grp-head {{ 'active' if area and area.key == a.key else '' }}" href="{{ url_for(a.pages[0][0]) }}">
+            <span class="ico">{{ a.icon }}</span><span>{{ a.label }}</span>{% if a.status != 'ready' %}<i class="wait" title="Waiting for {{ a.owner }}">soon</i>{% endif %}
+          </a>
+          {% if area and area.key == a.key %}
+          <div class="sub">
+            {% for ep, label in a.pages %}<a href="{{ url_for(ep) }}" class="{{ 'active' if cur == ep else '' }}">{{ label }}</a>{% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </nav>
+    <div class="side-foot">FROM DATA TO CREATIVE DECISIONS<br><strong>YouTube trending research</strong><p>November 2026 dataset</p></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <span>Analytics{% if area %} / {{ area.label }}{% for ep, label in area.pages %}{% if ep == cur %} / <b>{{ label }}</b>{% endif %}{% endfor %}{% if cur == 'sentiment.status' %} / <b>Data status</b>{% endif %}{% else %} / <b>All areas</b>{% endif %}</span>
+      {% if area and area.key == 'sentiment' %}<a class="pill" href="{{ url_for('sentiment.method') }}">About the data</a>{% endif %}
+    </header>
+    <main class="content">
+      <div class="eyebrow">{{ ('THE BRAND\'S RESEARCH DESK · ' ~ area.label|upper) if area else 'THE BRAND\'S RESEARCH DESK' }}</div>
+      {% block content %}{% endblock %}
+    </main>
+    {% if area and area.key == 'sentiment' %}
+    <footer class="foot">
+      <p><strong>How to read this page.</strong> Findings are associations, not causes. Sentiment comes from comment text: XLM-RoBERTa (XLM-R) for comparing groups, Gemini for real shares, VADER only as a baseline.
+      Cards marked <span class="ai">✦ Gemini API result</span> are the saved answers of Gemini API calls made in <code>insight.ipynb</code> on a sample of comments, and the creator and brand notes are ideas from the data, not tested advice.</p>
+      <p class="muted">Data: YouTube's most-popular lists for the US, Canada, the UK and Australia plus matched control videos. Every number is read from the tables the notebook saved in <code>outputs/analysis/</code>; run the notebook again and refresh this page to update it.</p>
+    </footer>
+    {% endif %}
+  </div>
+  <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

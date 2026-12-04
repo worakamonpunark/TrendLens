@@ -1,0 +1,7 @@
+comment_length,source,comments,xlmr_mean,xlmr_negative,vader_mean
+20-99,control,4304,-0.034,0.359,0.159
+20-99,trending,8494,0.021,0.314,0.149
+100-299,control,1155,-0.142,0.502,0.19
+100-299,trending,2273,-0.098,0.448,0.244
+300 or more,control,171,-0.32,0.667,0.296
+300 or more,trending,353,-0.312,0.643,0.311

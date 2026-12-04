@@ -1,0 +1,11 @@
+Environment Component,Value
+Database,youtube_research
+Database User,postgres
+PostgreSQL Version,18.6
+Server Encoding,UTF8
+Database Timezone,America/New_York
+Target Schema,youtube
+Schema Exists,True
+Connection Status,CONNECTED
+Inspection Mode,READ ONLY
+Inspection Timestamp UTC,2026-11-29T15:27:11.683000+00:00

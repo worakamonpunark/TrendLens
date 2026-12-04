@@ -1,0 +1,11 @@
+Table,Constraint Name,Check Expression,Validated,Action,Status
+comments,ck_comments_control_region_null,((source <> 'control'::text) OR (region IS NULL)),True,CREATED,PASS
+comments,ck_comments_publication_before_collection,(((published_at_utc AT TIME ZONE 'America/New_York'::text))::date <= (extraction_date + 1)),True,CREATED,PASS
+comments,ck_comments_sentiment_missingness_consistent,((sentiment_compound IS NULL) = (sentiment_label IS NULL)),True,CREATED,PASS
+comments,ck_comments_trending_region_required,((source <> 'trending'::text) OR ((region IS NOT NULL) AND (region ~ '[^[:space:]]'::text))),True,CREATED,PASS
+control_matches,ck_control_matches_control_publication_before_match,(control_published_at_utc <= matched_at_utc),True,CREATED,PASS
+control_matches,ck_control_matches_different_channels,(listed_channel_id <> control_channel_id),True,CREATED,PASS
+control_matches,ck_control_matches_different_videos,(listed_video_id <> control_video_id),True,CREATED,PASS
+control_matches,ck_control_matches_listed_publication_before_match,(listed_published_at_utc <= matched_at_utc),True,CREATED,PASS
+control_matches,ck_control_matches_publication_gap_within_window,(publication_gap_days <= (window_days)::double precision),True,CREATED,PASS
+control_snapshots,ck_control_snapshots_publication_before_extraction,(observed_published_at_utc <= extraction_ts_utc),True,CREATED,PASS

@@ -1,0 +1,13 @@
+Verification,Expected,Actual,Status
+Business Rules Evaluated,8,8,PASS
+Business Rules Passing,8,8,PASS
+Business Rule Evaluations,4366923,4901887,PASS
+Valid Business Rule Evaluations,4366923,4901887,PASS
+Business Rule Violations,0,0,PASS
+Control Match Records,12636,12636,PASS
+Matched Listed Videos,2636,2636,PASS
+Matched Control Videos,994,994,PASS
+Match Distribution Record Reconciliation,12636,12636,PASS
+Match Distribution Group Reconciliation,2636,2636,PASS
+Unified Video Population,22829,22829,PASS
+Comment Observation Population,4772618,4772618,PASS

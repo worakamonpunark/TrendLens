@@ -1,0 +1,8 @@
+Verification,Expected,Actual,Status
+Primary Key Definitions,9,9,PASS
+Matching and Active PK Definitions,9,9,PASS
+Validated Records,4932237,4932237,PASS
+NULL Primary Key Records,0,0,PASS
+Duplicate Primary Key Groups,0,0,PASS
+Excess Duplicate Records,0,0,PASS
+Tables Passing PK Validation,9,9,PASS

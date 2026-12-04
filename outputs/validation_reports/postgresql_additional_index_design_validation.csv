@@ -1,0 +1,17 @@
+Table,Index Name,Indexed Columns,Table Exists,Columns Exist,Name Available,Redundant with Existing,Redundant with Proposed,Status
+videos,idx_videos_category_id,['category_id'],True,True,True,False,False,PASS
+videos,idx_videos_channel_id,['channel_id'],True,True,True,False,False,PASS
+trending_snapshots,idx_trending_observed_channel,['observed_channel_id'],True,True,True,False,False,PASS
+control_snapshots,idx_control_observed_channel,['observed_channel_id'],True,True,True,False,False,PASS
+comments,idx_comments_video_date,"['video_id', 'extraction_date']",True,True,True,False,False,PASS
+control_matches,idx_matches_control_video,['control_video_id'],True,True,True,False,False,PASS
+control_matches,idx_matches_listed_channel,['listed_channel_id'],True,True,True,False,False,PASS
+control_matches,idx_matches_control_channel,['control_channel_id'],True,True,True,False,False,PASS
+control_matches,idx_matches_listed_category,['listed_category_id'],True,True,True,False,False,PASS
+trending_snapshots,idx_trending_date_region,"['extraction_date', 'region']",True,True,True,False,False,PASS
+trending_snapshots,idx_trending_region_date,"['region', 'extraction_date']",True,True,True,False,False,PASS
+control_snapshots,idx_control_date,['extraction_date'],True,True,True,False,False,PASS
+channel_snapshots,idx_channel_snapshots_date,['extraction_date'],True,True,True,False,False,PASS
+comments,idx_comments_date_source,"['extraction_date', 'source']",True,True,True,False,False,PASS
+comment_states,idx_comment_states_date,['extraction_date'],True,True,True,False,False,PASS
+control_matches,idx_matches_date,['matched_date'],True,True,True,False,False,PASS

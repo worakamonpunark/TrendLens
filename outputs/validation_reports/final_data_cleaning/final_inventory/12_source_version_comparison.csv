@@ -1,0 +1,10 @@
+Dataset,Previous Records,Final Records,Record Change,Record Change (%),Previous Columns,Final Columns,Column Count Status
+Categories,32,32,0,0.0,2,2,UNCHANGED
+Trending Channels,8833,10255,1422,16.1,11,11,UNCHANGED
+Trending Videos,48998,63187,14189,28.96,40,40,UNCHANGED
+Comment States,26790,35538,8748,32.65,5,5,UNCHANGED
+Control Channels,889,889,0,0.0,11,11,UNCHANGED
+Control Videos,3182,3182,0,0.0,37,37,UNCHANGED
+Control Matches,12636,12636,0,0.0,20,20,UNCHANGED
+Trending Comments,224102,4261190,4037088,1801.45,14,14,UNCHANGED
+Control Comments,511428,511428,0,0.0,14,14,UNCHANGED

@@ -1,0 +1,12 @@
+Table,Constraint,Total Records,Valid Records,Violation Count,Status,Severity
+trending_snapshots,Publication time before extraction time,63187,63186,1,WARNING,WARNING
+control_snapshots,Publication time before extraction time,3182,3182,0,PASS,ERROR
+comments,Publication date before or on extraction date,4763857,4763857,0,PASS,ERROR
+comments,Consistent sentiment score and label missingness,4763857,4763857,0,PASS,ERROR
+comments,Trending comments must have a region,4763857,4763857,0,PASS,ERROR
+comments,Control comments must have no region,4763857,4763857,0,PASS,ERROR
+control_matches,Listed video differs from control video,12636,12636,0,PASS,ERROR
+control_matches,Listed channel differs from control channel,12636,12636,0,PASS,ERROR
+control_matches,Publication gap within matching window,12636,12636,0,PASS,ERROR
+control_matches,Listed video published before matching,12636,12636,0,PASS,ERROR
+control_matches,Control video published before matching,12636,12636,0,PASS,ERROR

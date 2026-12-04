@@ -1,0 +1,32 @@
+# TrendLens - Python packages (Python 3.10+)
+# Install:  pip install -r requirements.txt
+
+# data work and notebooks
+pandas>=2.0
+numpy>=1.24
+matplotlib
+plotly            # charts in sections 8 and 10 of analysis/insight.ipynb, and in the dashboard
+flask             # dashboard/app.py (the web dashboard)
+psutil
+jupyterlab>=4.0
+ipykernel
+
+# PostgreSQL (notebooks 04-08, scripts/deploy_final_db.py)
+psycopg[binary]>=3.1
+
+# extraction (extraction/*.py) - not needed to run the notebooks
+google-api-python-client
+isodate
+vaderSentiment
+langdetect
+python-dotenv
+filelock
+tzdata            # time-zone data (needed on Windows)
+
+# optional: Gemini cells in analysis/insight.ipynb (section 7)
+openai                  # also used for the Gemini endpoint
+
+# optional: multilingual sentiment model cell in analysis/insight.ipynb (section 7); large download, skip if not needed
+# transformers
+# torch
+# sentencepiece

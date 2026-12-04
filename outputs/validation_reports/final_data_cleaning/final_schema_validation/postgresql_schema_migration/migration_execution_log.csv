@@ -1,0 +1,10 @@
+Execution Order,Revision ID,Operation,Execution Time (Seconds),Execution Status
+1,SR-01,Drop previous comments primary key,0.007187,COMMITTED
+2,SR-01,Create revised comments composite primary key,0.02707,COMMITTED
+3,SR-02,Remove strict comment temporal CHECK,0.000366,COMMITTED
+4,SR-03,Add observed_category_id to trending_snapshots,0.000795,COMMITTED
+5,SR-03,Create category foreign key for trending_snapshots,0.006516,COMMITTED
+6,SR-03,Create category index for trending_snapshots,0.001405,COMMITTED
+7,SR-03,Add observed_category_id to control_snapshots,0.000706,COMMITTED
+8,SR-03,Create category foreign key for control_snapshots,0.001212,COMMITTED
+9,SR-03,Create category index for control_snapshots,0.001162,COMMITTED

@@ -1,0 +1,15 @@
+Column,Repeated Videos Assessed,Videos with Value Conflicts,Videos with Missingness Differences,Videos with Both Types of Difference,Videos with Any Metadata Difference
+title,10072,192,0,0,192
+description,10072,370,4,0,374
+tags,10072,42,8,0,50
+video_url,10072,0,0,0,0
+channel_id,10072,17,0,0,17
+category_id,10072,2,0,0,2
+published_at_utc,10072,6,0,0,6
+language,10072,5,0,0,5
+duration_sec,10072,65,0,0,65
+definition,10072,4,0,0,4
+has_caption,10072,44,0,0,44
+live_broadcast,10072,1,0,0,1
+made_for_kids,10072,2,0,0,2
+paid_placement,10072,7,0,0,7

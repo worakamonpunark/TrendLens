@@ -1,0 +1,10 @@
+Load Order,Target Table,Expected Records
+1,categories,32
+2,channels,11071
+3,videos,22829
+4,channel_snapshots,11144
+5,trending_snapshots,63187
+6,control_snapshots,3182
+7,comments,4237654
+8,comment_states,35538
+9,control_matches,12636

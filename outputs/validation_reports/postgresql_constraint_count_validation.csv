@@ -1,0 +1,6 @@
+Constraint Category,Expected Count,Actual Count,Difference,Status
+PRIMARY KEY,9,9,0,PASS
+FOREIGN KEY,14,14,0,PASS
+Domain CHECK,36,36,0,PASS
+Cross-Field CHECK,10,10,0,PASS
+NOT NULL,75,75,0,PASS

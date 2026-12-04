@@ -1,0 +1,21 @@
+Metric,Value
+Datasets Assessed,9
+Total Source Field Definitions,154
+Source Fields Assessed,129
+Source Fields Excluded from Target Storage,25
+PostgreSQL Data Types,8
+Total Cells Assessed,64509065
+Missing Values,7087015
+Non-Missing Values,57422050
+Valid Values,57422050
+Invalid Values,0
+Fields with Invalid Values,0
+Non-Missing Value Compatibility (%),100.0
+Missingness Reconciliation Checks,129
+Total Findings,7
+Verification Checks Passed,14
+Verification Checks Failed,0
+Invalid Value Correction Required,NO
+Standard Type Conversion Required,YES
+Raw Source Data Modified,NO
+Final Assessment Status,COMPLETE WITH DOCUMENTED LIMITATIONS

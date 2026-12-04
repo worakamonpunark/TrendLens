@@ -1,0 +1,4 @@
+pair,comments,agreement,kappa
+VADER vs XLM-RoBERTa,750,0.553,0.33
+VADER vs Gemini,3000,0.538,0.303
+XLM-RoBERTa vs Gemini,750,0.683,0.525

@@ -1,0 +1,4 @@
+Revision ID,Modification,Implementation Status
+SR-01,Revised comments composite primary key,IMPLEMENTED
+SR-02,Temporal CHECK replaced by diagnostics,IMPLEMENTED
+SR-03,Historical category fields and foreign keys,IMPLEMENTED

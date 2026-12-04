@@ -1,0 +1,8 @@
+Validation Item,Expected Count,Actual Count,Status
+Primary Key Statements,9,9,PASS
+Foreign Key Statements,14,14,PASS
+CHECK Statements,46,46,PASS
+ALTER TABLE Statements,69,69,PASS
+ADD CONSTRAINT Statements,69,69,PASS
+BEGIN Statements,1,1,PASS
+COMMIT Statements,1,1,PASS

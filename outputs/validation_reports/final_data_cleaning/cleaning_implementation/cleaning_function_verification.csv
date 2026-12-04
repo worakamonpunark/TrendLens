@@ -1,0 +1,13 @@
+Validation Check,Status
+Empty string converted to NULL,PASS
+Whitespace-only value converted to NULL,PASS
+Existing NULL preserved,PASS
+Literal none preserved,PASS
+Literal null preserved,PASS
+Literal NA preserved,PASS
+Zero preserved,PASS
+False preserved,PASS
+Original text formatting preserved,PASS
+Ordinary text preserved,PASS
+Record count preserved,PASS
+Protected text values remain unchanged,PASS

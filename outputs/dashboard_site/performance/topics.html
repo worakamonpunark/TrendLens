@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video performance · TrendLens</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/dashboard.css">
+  <script src="../assets/plotly.min.js"></script>
+<script>window.TL_STATIC={};</script>
+<script src="../assets/static_shim.js"></script>
+</head>
+<body data-api="/sentiment/api/chart/">
+  
+  
+  <aside class="side">
+    <a class="brand" href="../index.html"><span class="play">▶</span>TrendLens</a>
+    <div class="nav-label">RESEARCH STUDIO</div>
+    <nav class="nav">
+      <a href="../index.html" class=""><span class="ico">⌂</span><span>All areas</span></a>
+      
+        <div class="grp ">
+          <a class="grp-head " href="../sentiment/index.html">
+            <span class="ico">◉</span><span>Sentiment</span>
+          </a>
+          
+        </div>
+      
+        <div class="grp ">
+          <a class="grp-head " href="../content/strategy.html">
+            <span class="ico">✦</span><span>Content</span>
+          </a>
+          
+        </div>
+      
+        <div class="grp open">
+          <a class="grp-head active" href="length.html">
+            <span class="ico">▶</span><span>Video performance</span>
+          </a>
+          
+          <div class="sub">
+            <a href="length.html" class="">Video length</a><a href="time.html" class="">Upload timing</a><a href="topics.html" class="active">Content topics</a>
+          </div>
+          
+        </div>
+      
+        <div class="grp ">
+          <a class="grp-head " href="../trends/timing.html">
+            <span class="ico">⇄</span><span>Trends and comparison</span>
+          </a>
+          
+        </div>
+      
+    </nav>
+    <div class="side-foot">FROM DATA TO CREATIVE DECISIONS<br><strong>YouTube trending research</strong><p>November 2026 dataset</p></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <span>Analytics / Video performance / <b>Content topics</b></span>
+      
+    </header>
+    <main class="content">
+      <div class="eyebrow">THE BRAND&#39;S RESEARCH DESK · VIDEO PERFORMANCE</div>
+      
+<p class="scope"><b>Scope</b> Trending videos of the US, Canada, the UK and Australia and their matched control videos, in the five largest categories, 12 to 27 Nov 2026. Gemini chose one format per video from its title, tags and description, so a format with few videos is only a hint.</p>
+<iframe id="perf-frame" style="min-height:900px" class="embed-frame" src="app.html?embed=1#topics" title="Video performance" scrolling="no"></iframe>
+<script>
+(function(){
+  var f=document.getElementById('perf-frame');
+  function fit(){try{var d=f.contentDocument;var m=d.querySelector('main');if(m){f.style.height=(m.scrollHeight+30)+'px';}}catch(e){}}
+  f.addEventListener('load',function(){fit();setInterval(fit,500);});
+})();
+</script>
+
+    </main>
+    
+  </div>
+  <script src="../assets/dashboard.js"></script>
+</body>
+</html>

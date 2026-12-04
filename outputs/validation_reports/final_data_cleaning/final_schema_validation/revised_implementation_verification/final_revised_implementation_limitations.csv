@@ -1,0 +1,8 @@
+Limitation ID,Item,Status,Follow-up
+RIL-01,Independent fresh database deployment,NOT TESTED,Deployment reproducibility
+RIL-02,Actual query execution performance,PENDING DATA LOADING,Step 9
+RIL-03,Historical temporal exception reconciliation,PENDING DATA LOADING,Steps 8.9 and 9
+RIL-04,Temporal exception root cause,UNCONFIRMED,Source documentation
+RIL-05,Control channel timestamp timezone,UNCONFIRMED,Source documentation
+RIL-06,Full historical constraint enforcement retest,NOT REPEATED,Prior Step 7 evidence and retained definitions
+RIL-07,Exact exported diagnostic SQL execution,NOT TESTED IN THIS STAGE,Post-load diagnostic reconciliation

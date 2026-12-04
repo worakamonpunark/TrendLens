@@ -1,0 +1,8 @@
+Deliverable Category,Directory,Status
+Database Backup,01_Database_Backup,CREATED / AVAILABLE
+Database Design,02_Database_Design,CREATED / AVAILABLE
+SQL Scripts,03_SQL_Scripts,CREATED / AVAILABLE
+Validated Datasets,04_Validated_Datasets,CREATED / AVAILABLE
+Validation Reports,05_Validation_Reports,CREATED / AVAILABLE
+Implementation Notebooks,06_Implementation_Notebooks,CREATED / AVAILABLE
+User Guide,07_User_Guide,CREATED / AVAILABLE

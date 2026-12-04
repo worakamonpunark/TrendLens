@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+MFV-01,All nine target tables represented,PASS
+MFV-02,All 101 target fields represented,PASS
+MFV-03,Total record count matches,PASS
+MFV-04,Total data cell count matches,PASS
+MFV-05,Total SQL NULL count matches,PASS
+MFV-06,NULL and non-NULL values reconcile,PASS
+MFV-07,Valid and invalid type values reconcile,PASS
+MFV-08,No invalid data type values,PASS
+MFV-09,No required NULL violations,PASS
+MFV-10,Missingness profile covers all fields,PASS
+MFV-11,Missingness classifications reconcile,PASS
+MFV-12,Fields containing NULL reconcile,PASS
+MFV-13,All fully NULL fields permit NULL,PASS
+MFV-14,No duplicate consolidated metric definitions,PASS
+MFV-15,No duplicate finding identifiers,PASS
+MFV-16,All finding classifications are recognized,PASS
+MFV-17,All findings contain follow-up information,PASS
+MFV-18,Finding classification counts reconcile,PASS
+MFV-19,All fully NULL field limitations documented,PASS
+MFV-20,All preceding consolidation stages passed,PASS

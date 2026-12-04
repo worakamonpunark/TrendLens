@@ -1,0 +1,7 @@
+Stage,Total_Checks,Passed_Checks,Failed_Checks,Status
+Table Overview,15,15,0,PASS
+Detailed Table Schema,18,18,0,PASS
+Data Dictionary,20,20,0,PASS
+Relationship Design,18,18,0,PASS
+Entity Relationship Diagram,16,16,0,PASS
+Loading Dependency Design,19,19,0,PASS

@@ -1,0 +1,28 @@
+Execution Order,Revision ID,Operation,SQL Statement,Execution Status
+1,SR-01,Drop previous comments primary key,"ALTER TABLE ""youtube"".comments DROP CONSTRAINT ""pk_comments""",COMMITTED
+2,SR-01,Create revised comments composite primary key,"ALTER TABLE ""youtube"".comments
+            ADD CONSTRAINT ""pk_comments""
+            PRIMARY KEY (
+                comment_id,
+                source,
+                extraction_date
+            )",COMMITTED
+3,SR-02,Remove strict comment temporal CHECK,"ALTER TABLE ""youtube"".comments DROP CONSTRAINT ""ck_comments_publication_before_collection""",COMMITTED
+4,SR-03,Add observed_category_id to trending_snapshots,"ALTER TABLE ""youtube"".""trending_snapshots""
+                ADD COLUMN observed_category_id
+                INTEGER NOT NULL",COMMITTED
+5,SR-03,Create category foreign key for trending_snapshots,"ALTER TABLE ""youtube"".""trending_snapshots""
+                ADD CONSTRAINT ""fk_trending_snapshots_observed_category_id""
+                FOREIGN KEY (observed_category_id)
+                REFERENCES ""youtube"".categories (category_id)",COMMITTED
+6,SR-03,Create category index for trending_snapshots,"CREATE INDEX ""idx_trending_snapshots_observed_category_id""
+                ON ""youtube"".""trending_snapshots"" (observed_category_id)",COMMITTED
+7,SR-03,Add observed_category_id to control_snapshots,"ALTER TABLE ""youtube"".""control_snapshots""
+                ADD COLUMN observed_category_id
+                INTEGER NOT NULL",COMMITTED
+8,SR-03,Create category foreign key for control_snapshots,"ALTER TABLE ""youtube"".""control_snapshots""
+                ADD CONSTRAINT ""fk_control_snapshots_observed_category_id""
+                FOREIGN KEY (observed_category_id)
+                REFERENCES ""youtube"".categories (category_id)",COMMITTED
+9,SR-03,Create category index for control_snapshots,"CREATE INDEX ""idx_control_snapshots_observed_category_id""
+                ON ""youtube"".""control_snapshots"" (observed_category_id)",COMMITTED

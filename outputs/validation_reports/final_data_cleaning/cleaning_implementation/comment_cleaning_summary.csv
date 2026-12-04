@@ -1,0 +1,3 @@
+Dataset Key,Source Files,Chunks Processed,Original Records,Cleaned Records,Records Removed,New NULL Values,Missing Required Values,Sentiment Missingness Mismatches,Language Missingness Mismatches,Region Violations,NULL Marker Collisions,Original Text Preserved,Output File,Output Size (MiB),Processing Time (Seconds),Cleaning Status
+trending_comments,16,49,4261190,4261190,0,5964418,0,0,0,0,0,True,trending_comments_cleaned.csv,813.77,169.2,PASS
+control_comments,1,6,511428,511428,0,1017118,0,0,0,0,0,True,control_comments_cleaned.csv,100.24,20.41,PASS

@@ -1,0 +1,26 @@
+video_id,Observations,Non_NULL_Values,Distinct_Non_NULL_Values,NULL Values,Value Conflict,Missingness Difference,Both Types of Difference,Column
+1E1gmFdGCwc,35,35,2,0,True,False,False,channel_id
+21X2GdALul8,4,4,2,0,True,False,False,channel_id
+5MAnHpPmF5Q,4,4,2,0,True,False,False,channel_id
+85Qyns8quQs,2,2,2,0,True,False,False,channel_id
+8JacDeTaR1E,22,22,2,0,True,False,False,channel_id
+DZISlnQGkPc,8,8,2,0,True,False,False,channel_id
+GQiadQM4LGE,9,9,2,0,True,False,False,channel_id
+HVcYYoILCR0,14,14,2,0,True,False,False,channel_id
+Yl6F10Bm44Q,5,5,2,0,True,False,False,channel_id
+bR1GcTuFvZU,4,4,2,0,True,False,False,channel_id
+dKuFF8kPPiU,2,2,2,0,True,False,False,channel_id
+lj9D_K1ZCKs,9,9,2,0,True,False,False,channel_id
+lqxqTCKYwiQ,11,11,2,0,True,False,False,channel_id
+s9U_BdOkLA8,6,6,2,0,True,False,False,channel_id
+tVl3z0JEWcM,2,2,2,0,True,False,False,channel_id
+wPeD3ntczGc,5,5,3,0,True,False,False,channel_id
+z6mGrYGV8mc,12,12,3,0,True,False,False,channel_id
+IRkrHgIal90,5,5,2,0,True,False,False,category_id
+qXPZi4kYm1w,7,7,2,0,True,False,False,category_id
+1G76KM2736A,2,2,2,0,True,False,False,published_at_utc
+5rC134HrpPc,2,2,2,0,True,False,False,published_at_utc
+CNRPP37jUqk,2,2,2,0,True,False,False,published_at_utc
+GMlgQ9NWDOU,5,5,2,0,True,False,False,published_at_utc
+L4WLS6jZBY0,2,2,2,0,True,False,False,published_at_utc
+NZ6yWtXxhAc,4,4,2,0,True,False,False,published_at_utc

@@ -1,0 +1,4 @@
+Entity,Trending Unique IDs,Control Unique IDs,Overlapping IDs,Trending Only IDs,Control Only IDs,Combined Unique IDs,Assessment Status,Trending Overlap Rate (%),Control Overlap Rate (%)
+Videos,21843,994,8,21835,986,22829,OVERLAP DETECTED,0.0366,0.8048
+Channels,10255,889,73,10182,816,11071,OVERLAP DETECTED,0.7118,8.2115
+Comments,4260641,511428,8212,4252429,503216,4763857,PRIMARY KEY CONFLICT,0.1927,1.6057

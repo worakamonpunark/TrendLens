@@ -1,0 +1,26 @@
+Check ID,Verification Check,Verification Status
+CKV-01,Key validation setup passed,PASS
+CKV-02,All structured primary keys passed,PASS
+CKV-03,All structured foreign keys passed,PASS
+CKV-04,Comments key validation passed,PASS
+CKV-05,Nine primary key constraints represented,PASS
+CKV-06,Sixteen foreign key constraints represented,PASS
+CKV-07,No duplicate primary key report definitions,PASS
+CKV-08,No duplicate foreign key report definitions,PASS
+CKV-09,All target tables represented,PASS
+CKV-10,All foreign key definitions match,PASS
+CKV-11,All expected records validated,PASS
+CKV-12,All primary keys distinct,PASS
+CKV-13,No primary key NULL violations,PASS
+CKV-14,No blank primary key values,PASS
+CKV-15,No duplicate primary keys,PASS
+CKV-16,All expected foreign key references validated,PASS
+CKV-17,All foreign key references matched,PASS
+CKV-18,No orphan foreign key references,PASS
+CKV-19,No required foreign key NULL violations,PASS
+CKV-20,All primary key coverage checks passed,PASS
+CKV-21,All foreign key coverage checks passed,PASS
+CKV-22,All comments chunks passed,PASS
+CKV-23,Comments global key counts reconcile,PASS
+CKV-24,All key validation error reports empty,PASS
+CKV-25,All primary key and foreign key constraints passed,PASS

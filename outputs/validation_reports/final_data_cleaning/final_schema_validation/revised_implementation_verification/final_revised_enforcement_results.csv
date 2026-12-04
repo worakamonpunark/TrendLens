@@ -1,0 +1,31 @@
+Test ID,Test Description,Target Table,Expected Result,Actual Result,Expected SQLSTATE,Actual SQLSTATE,Expected Constraint,Actual Constraint,Expected Column,Actual Column,Error Message,Verification Status,Test_Group
+PK-R01,Accept valid baseline comment,comments,ACCEPT,ACCEPT,,,,,,,,PASS,Primary Key
+PK-R02,Accept same comment ID across sources,comments,ACCEPT,ACCEPT,,,,,,,,PASS,Primary Key
+PK-R03,Accept same comment ID across dates,comments,ACCEPT,ACCEPT,,,,,,,,PASS,Primary Key
+PK-R04,Reject identical composite primary key,comments,REJECT,REJECT,23505,23505,pk_comments,pk_comments,,,"duplicate key value violates unique constraint ""pk_comments""
+DETAIL:  Key (comment_id, source, extraction_date)=(__revision_test_comment__, trending, 2026-11-12) already exists.",PASS,Primary Key
+PK-R05,Reject NULL primary key field: comment_id,comments,REJECT,REJECT,23502,23502,,,comment_id,comment_id,"null value in column ""comment_id"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (null, hX9S94XsySk, 2026-11-12, US, trending, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS,Primary Key
+PK-R06,Reject NULL primary key field: source,comments,REJECT,REJECT,23502,23502,,,source,source,"null value in column ""source"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (__revision_test_comment__, hX9S94XsySk, 2026-11-12, US, null, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS,Primary Key
+PK-R07,Reject NULL primary key field: extraction_date,comments,REJECT,REJECT,23502,23502,,,extraction_date,extraction_date,"null value in column ""extraction_date"" of relation ""comments"" violates not-null constraint
+DETAIL:  Failing row contains (__revision_test_comment__, hX9S94XsySk, null, US, trending, 1, Who's here before 1 million views???, 8713, 608, 2026-11-12 11:01:20-05, en, t, 0, neutral).",PASS,Primary Key
+CAT-1-01,Accept valid historical category,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Historical Category
+CAT-1-02,Reject nonexistent category reference,trending_snapshots,REJECT,REJECT,23503,23503,fk_trending_snapshots_observed_category_id,fk_trending_snapshots_observed_category_id,,,"insert or update on table ""trending_snapshots"" violates foreign key constraint ""fk_trending_snapshots_observed_category_id""
+DETAIL:  Key (observed_category_id)=(45) is not present in table ""categories"".",PASS,Historical Category
+CAT-1-03,Reject NULL historical category,trending_snapshots,REJECT,REJECT,23502,23502,,,observed_category_id,observed_category_id,"null value in column ""observed_category_id"" of relation ""trending_snapshots"" violates not-null constraint
+DETAIL:  Failing row contains (--df56vDfD8, 2026-11-19, ID, 2026-11-19 21:00:08-05, UCwCZKz_pPJ1bb506HZPuMdQ, 2026-11-19 05:49:38-05, 137, 35182, 655, 180, 0.6323, 55641.36, 0.023734, 0.018617, null, null, t, null).",PASS,Historical Category
+CAT-1-04,Accept historical category different from canonical video category,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Historical Category
+CAT-2-01,Accept valid historical category,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Historical Category
+CAT-2-02,Reject nonexistent category reference,control_snapshots,REJECT,REJECT,23503,23503,fk_control_snapshots_observed_category_id,fk_control_snapshots_observed_category_id,,,"insert or update on table ""control_snapshots"" violates foreign key constraint ""fk_control_snapshots_observed_category_id""
+DETAIL:  Key (observed_category_id)=(45) is not present in table ""categories"".",PASS,Historical Category
+CAT-2-03,Reject NULL historical category,control_snapshots,REJECT,REJECT,23502,23502,,,observed_category_id,observed_category_id,"null value in column ""observed_category_id"" of relation ""control_snapshots"" violates not-null constraint
+DETAIL:  Failing row contains (-022Lx7u4sw, 2026-11-19, 2026-11-19 22:37:52-05, UCXuqSBlHAE6Xw-yeJA0Tunw, 2026-11-13 14:07:18-05, 262676, 9399, 335, 6.3546, 41336.56, 0.037057, 0.035782, null, null).",PASS,Historical Category
+CAT-2-04,Accept historical category different from canonical video category,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Historical Category
+TEMP-R01,Accept normal comment publication date,comments,ACCEPT,ACCEPT,,,,,,,,PASS,Temporal Policy
+TEMP-R02,Accept approved cross-midnight comment,comments,ACCEPT,ACCEPT,,,,,,,,PASS,Temporal Policy
+TEMP-R03,Accept normal trending temporal record,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Temporal Policy
+TEMP-R04,Accept trending batch timestamp exception,trending_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Temporal Policy
+TEMP-R05,Accept valid control temporal record,control_snapshots,ACCEPT,ACCEPT,,,,,,,,PASS,Temporal Policy
+TEMP-R06,Reject invalid control publication timestamp,control_snapshots,REJECT,REJECT,23514,23514,ck_control_snapshots_publication_before_extraction,ck_control_snapshots_publication_before_extraction,,,"new row for relation ""control_snapshots"" violates check constraint ""ck_control_snapshots_publication_before_extraction""
+DETAIL:  Failing row contains (-022Lx7u4sw, 2026-11-19, 2026-11-23 21:00:04-05, UCXuqSBlHAE6Xw-yeJA0Tunw, 2026-11-23 21:00:26-05, 262676, 9399, 335, 6.3546, 41336.56, 0.037057, 0.035782, null, 28).",PASS,Temporal Policy

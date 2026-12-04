@@ -1,0 +1,7 @@
+Component,Original Design,Revised Design
+Table,comments,comments
+Observational Grain,One record per comment ID,"One comment observation per comment ID, research source and extraction date"
+Primary Key,comment_id,"comment_id, source, extraction_date"
+Analytical Unit,Unique comment,Comment observation
+Unique Comment Identification,comment_id,comment_id
+Foreign Key,video_id,video_id

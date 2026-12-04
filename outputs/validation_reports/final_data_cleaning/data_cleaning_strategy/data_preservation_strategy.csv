@@ -1,0 +1,7 @@
+Policy ID,Priority ID,Issue,Preservation Rule,Follow-up Requirement
+DP-01,CP-09,Trending Video Temporal Anomaly,Preserve the original publication and extraction timestamps.,Retain the temporal diagnostic for one affected observation.
+DP-02,CP-10,Comment Backfill,Preserve November 25 as the recorded extraction date.,Document November 23 as the intended backfill target.
+DP-03,CP-11,Collection Coverage,Preserve all observed date-region combinations.,Do not fabricate missing collection observations.
+DP-04,CP-12,Historical Matching Eligibility,Preserve recorded control matching relationships.,Document limitations of historical eligibility verification.
+DP-05,CP-13,Derived Metrics,"Preserve original daily_view_gain, rank_change and other source-derived metrics.",Review elapsed-time dependencies during downstream analysis.
+DP-06,CP-14,Sentiment Analysis Coverage,Preserve available sentiment and language results.,Retain unavailable results as NULL and report coverage.

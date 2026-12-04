@@ -1,0 +1,21 @@
+field,label,videos,xlmr_mean,xlmr_negative,vader_mean,enough_videos
+origin,arabic,1,0.684,0.0,0.619,False
+origin,india,30,0.334,0.14,0.32,True
+origin,japan,8,0.27,0.15,0.298,False
+origin,korea,8,0.387,0.175,0.266,False
+origin,latin,5,0.049,0.26,0.118,False
+origin,other,13,0.295,0.231,0.295,False
+origin,western,1047,-0.033,0.363,0.166,True
+kind,animation or kids,16,0.085,0.244,0.254,False
+kind,challenge or stunt,22,-0.02,0.295,0.184,False
+kind,comedy or skit,29,-0.025,0.355,0.166,False
+kind,gameplay or stream,655,-0.034,0.352,0.165,True
+kind,movie or series trailer,70,0.03,0.331,0.174,True
+kind,music video,113,0.311,0.199,0.27,True
+kind,news or commentary,184,-0.159,0.465,0.137,True
+kind,other,15,-0.034,0.387,0.161,False
+kind,sports,8,-0.029,0.362,0.164,False
+gta6,no,816,0.02,0.33,0.188,True
+gta6,yes,296,-0.106,0.412,0.134,True
+gta6 (Gaming only),no,569,-0.036,0.354,0.171,True
+gta6 (Gaming only),yes,228,-0.091,0.398,0.133,True

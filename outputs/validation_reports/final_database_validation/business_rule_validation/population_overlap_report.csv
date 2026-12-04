@@ -1,0 +1,11 @@
+Metric,Value
+Unique Trending Videos,21843
+Unique Control Videos,994
+Shared Videos,8
+Trending-only Videos,21835
+Control-only Videos,986
+Unified Unique Videos,22829
+Shared Matched Control Videos,8
+Match Records Involving Shared Videos,127
+Matches Before First Observed Trending,127
+Matches At or After First Observed Trending,0

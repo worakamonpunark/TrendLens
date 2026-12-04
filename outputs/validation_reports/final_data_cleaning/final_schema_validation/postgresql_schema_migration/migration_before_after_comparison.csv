@@ -1,0 +1,10 @@
+Database Component,Before Migration,Expected Count,After Migration,Change,Validation Status
+Tables,9,9,9,0,PASS
+Columns,99,101,101,2,PASS
+Primary Keys,9,9,9,0,PASS
+Foreign Keys,14,16,16,2,PASS
+NOT NULL Constraints,75,77,77,2,PASS
+CHECK Constraints,46,45,45,-1,PASS
+Total Constraints,144,147,147,3,PASS
+Indexes,25,27,27,2,PASS
+Database Records,0,0,0,0,PASS

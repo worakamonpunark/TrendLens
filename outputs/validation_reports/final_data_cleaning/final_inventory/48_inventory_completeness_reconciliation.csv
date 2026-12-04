@@ -1,0 +1,8 @@
+Metric,Completeness Result,Previous Inventory Result,Difference,Status
+Primary Dataset Count,9,9,0,PASS
+Primary Source File Count,24,24,0,PASS
+Primary Source Record Count,4898337,4898337,0,PASS
+Source Column Count,154,154,0,PASS
+Temporal Record Count,4898305,4898305,0,PASS
+Comment Record Count,4772618,4772618,0,PASS
+Total Source File Count,344,344,0,PASS

@@ -1,0 +1,21 @@
+Check ID,Verification Check,Verification Status
+FCV-01,Input report structures are compatible,PASS
+FCV-02,All nine target tables represented,PASS
+FCV-03,All 101 target fields represented,PASS
+FCV-04,No missing target fields,PASS
+FCV-05,No unexpected target fields,PASS
+FCV-06,No duplicate field validation results,PASS
+FCV-07,Required field count matches,PASS
+FCV-08,Nullable field count matches,PASS
+FCV-09,Required and nullable fields reconcile,PASS
+FCV-10,Total data cell count matches,PASS
+FCV-11,Total SQL NULL count matches,PASS
+FCV-12,Total non-NULL count matches,PASS
+FCV-13,NULL and non-NULL counts reconcile,PASS
+FCV-14,Valid and invalid type counts reconcile,PASS
+FCV-15,No invalid data type values,PASS
+FCV-16,No required NULL violations,PASS
+FCV-17,All data type validations passed,PASS
+FCV-18,All NULL validations passed,PASS
+FCV-19,All field-level validations passed,PASS
+FCV-20,Final report follows target schema order,PASS

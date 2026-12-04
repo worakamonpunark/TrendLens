@@ -1,0 +1,7 @@
+Integration Group,Source Records,Target Records,Expected Increase,Actual Increase,Unexplained Difference,Verification Status
+Categories,32,32,0,0,0,PASS
+Channel Integration,11144,22215,11071,11071,0,PASS
+Video Integration,66369,89198,22829,22829,0,PASS
+Comment Integration,4772618,4772618,0,0,0,PASS
+Comment States,35538,35538,0,0,0,PASS
+Control Matches,12636,12636,0,0,0,PASS

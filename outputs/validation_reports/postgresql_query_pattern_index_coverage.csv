@@ -1,0 +1,18 @@
+Query ID,Table,Query Columns,Query Purpose,Priority,Coverage Before,Coverage After,Supporting Indexes,Status
+QP01,videos,channel_id,Retrieve videos belonging to a channel,HIGH,False,True,idx_videos_channel_id,PASS
+QP02,videos,category_id,Compare video performance across categories,HIGH,False,True,idx_videos_category_id,PASS
+QP03,trending_snapshots,"video_id, extraction_date",Retrieve historical trending performance,HIGH,True,True,pk_trending_snapshots,PASS
+QP04,trending_snapshots,"extraction_date, region",Retrieve or replace a daily regional batch,HIGH,False,True,idx_trending_date_region,PASS
+QP05,trending_snapshots,"region, extraction_date",Analyze regional trending performance over time,HIGH,False,True,idx_trending_region_date,PASS
+QP06,control_snapshots,"video_id, extraction_date",Retrieve historical control video performance,HIGH,True,True,pk_control_snapshots,PASS
+QP07,control_snapshots,extraction_date,Retrieve daily control video observations,HIGH,False,True,idx_control_date,PASS
+QP08,channel_snapshots,"channel_id, extraction_date",Retrieve historical channel performance,HIGH,True,True,pk_channel_snapshots,PASS
+QP09,channel_snapshots,extraction_date,Retrieve daily channel observations,MEDIUM,False,True,idx_channel_snapshots_date,PASS
+QP10,comments,video_id,Retrieve comments associated with a video,HIGH,False,True,idx_comments_video_date,PASS
+QP11,comments,"video_id, extraction_date",Analyze video comments over collection dates,HIGH,False,True,idx_comments_video_date,PASS
+QP12,comments,"extraction_date, source",Retrieve daily trending or control comments,HIGH,False,True,idx_comments_date_source,PASS
+QP13,comment_states,"video_id, extraction_date",Retrieve comment collection history,HIGH,True,True,pk_comment_states,PASS
+QP14,comment_states,extraction_date,Retrieve daily comment collection states,MEDIUM,False,True,idx_comment_states_date,PASS
+QP15,control_matches,listed_video_id,Retrieve matched control videos,HIGH,True,True,pk_control_matches,PASS
+QP16,control_matches,control_video_id,Identify trending videos sharing a control video,HIGH,False,True,idx_matches_control_video,PASS
+QP17,control_matches,matched_date,Retrieve matching records by date,MEDIUM,False,True,idx_matches_date,PASS

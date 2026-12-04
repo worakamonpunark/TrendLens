@@ -1,0 +1,7 @@
+Load Order,Table,Column Position,Column,PostgreSQL Type,Nullable,Key Role,Primary Key,Primary Key Position,Foreign Key,Referenced Table,Referenced Column,Foreign Key Reference,Revision ID,Revision Status,Revision Notes
+2,channels,1,channel_id,TEXT,NO,PK,True,1,False,,,,,UNCHANGED,
+2,channels,2,channel_url,TEXT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+2,channels,3,channel_title,TEXT,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+2,channels,4,custom_url,TEXT,YES,NON-KEY,False,,False,,,,,UNCHANGED,
+2,channels,5,channel_created_at_utc,TIMESTAMP WITH TIME ZONE,NO,NON-KEY,False,,False,,,,,UNCHANGED,
+2,channels,6,country,TEXT,YES,NON-KEY,False,,False,,,,,UNCHANGED,

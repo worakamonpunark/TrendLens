@@ -1,0 +1,10 @@
+Parameter,Value
+Source Database,youtube_research
+Restoration Database,youtube_research_restore_test_20261129_161521_617050
+Encoding,UTF8
+Collation,Thai_Thailand.1252
+Character Classification,Thai_Thailand.1252
+Locale Provider,c
+Provider Locale,
+Time Zone,America/New_York
+Restoration Database Already Exists,False

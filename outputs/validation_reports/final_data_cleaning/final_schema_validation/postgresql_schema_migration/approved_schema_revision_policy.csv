@@ -1,0 +1,4 @@
+Revision ID,Affected Table,Previous Design,Approved Design,Decision,Affected Observations,Data Treatment,Approval Timestamp UTC
+SR-01,comments,PRIMARY KEY (comment_id),"PRIMARY KEY (comment_id, source, extraction_date)",APPROVED,4237654,Preserve all comment observations,2026-11-29T15:27:11.726905+00:00
+SR-02,comments,Strict publication date CHECK constraint,Replace strict CHECK with diagnostic validation,APPROVED,159,Preserve original extraction dates and publication timestamps,2026-11-29T15:27:11.726905+00:00
+SR-03,"trending_snapshots, control_snapshots",Historical category not stored in snapshots,"Add observed_category_id INTEGER NOT NULL, foreign keys and supporting indexes",APPROVED,56921,Preserve observed historical categories,2026-11-29T15:27:11.726905+00:00

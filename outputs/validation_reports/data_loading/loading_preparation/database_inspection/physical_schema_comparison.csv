@@ -1,0 +1,102 @@
+Table,Column,PostgreSQL Type_Expected,Nullable_Expected,Column Position_Expected,PostgreSQL Type_Actual,Nullable_Actual,Column Position_Actual,_merge,Status
+categories,category_id,integer,NO,1,integer,NO,1,both,PASS
+categories,category_name,text,NO,2,text,NO,2,both,PASS
+channel_snapshots,channel_id,text,NO,1,text,NO,1,both,PASS
+channel_snapshots,channel_video_count,bigint,NO,6,bigint,NO,6,both,PASS
+channel_snapshots,channel_view_count,bigint,NO,5,bigint,NO,5,both,PASS
+channel_snapshots,extraction_date,date,NO,2,date,NO,2,both,PASS
+channel_snapshots,source,text,NO,3,text,NO,3,both,PASS
+channel_snapshots,subscriber_count,bigint,YES,4,bigint,YES,4,both,PASS
+channel_snapshots,subscribers_hidden,boolean,NO,7,boolean,NO,7,both,PASS
+channels,channel_created_at_utc,timestamp with time zone,NO,5,timestamp with time zone,NO,5,both,PASS
+channels,channel_id,text,NO,1,text,NO,1,both,PASS
+channels,channel_title,text,NO,3,text,NO,3,both,PASS
+channels,channel_url,text,NO,2,text,NO,2,both,PASS
+channels,country,text,YES,6,text,YES,6,both,PASS
+channels,custom_url,text,YES,4,text,YES,4,both,PASS
+comment_states,extraction_date,date,NO,2,date,NO,2,both,PASS
+comment_states,last_comment_count,bigint,YES,4,bigint,YES,4,both,PASS
+comment_states,last_pull_utc,timestamp with time zone,NO,3,timestamp with time zone,NO,3,both,PASS
+comment_states,status,text,NO,5,text,NO,5,both,PASS
+comment_states,video_id,text,NO,1,text,NO,1,both,PASS
+comments,comment_id,text,NO,1,text,NO,1,both,PASS
+comments,comment_language,text,YES,11,text,YES,11,both,PASS
+comments,comment_rank,integer,NO,6,integer,NO,6,both,PASS
+comments,extraction_date,date,NO,3,date,NO,3,both,PASS
+comments,is_english,boolean,YES,12,boolean,YES,12,both,PASS
+comments,like_count,bigint,NO,8,bigint,NO,8,both,PASS
+comments,published_at_utc,timestamp with time zone,NO,10,timestamp with time zone,NO,10,both,PASS
+comments,region,text,YES,4,text,YES,4,both,PASS
+comments,reply_count,bigint,NO,9,bigint,NO,9,both,PASS
+comments,sentiment_compound,double precision,YES,13,double precision,YES,13,both,PASS
+comments,sentiment_label,text,YES,14,text,YES,14,both,PASS
+comments,source,text,NO,5,text,NO,5,both,PASS
+comments,text,text,NO,7,text,NO,7,both,PASS
+comments,video_id,text,NO,2,text,NO,2,both,PASS
+control_matches,candidate_pool_size,integer,NO,20,integer,NO,20,both,PASS
+control_matches,control_channel_data_ts,timestamp without time zone,NO,14,timestamp without time zone,NO,14,both,PASS
+control_matches,control_channel_id,text,NO,12,text,NO,12,both,PASS
+control_matches,control_published_at_utc,timestamp with time zone,NO,11,timestamp with time zone,NO,11,both,PASS
+control_matches,control_subscriber_count,bigint,NO,13,bigint,NO,13,both,PASS
+control_matches,control_video_id,text,NO,2,text,NO,2,both,PASS
+control_matches,listed_category_id,integer,NO,7,integer,NO,7,both,PASS
+control_matches,listed_channel_id,text,NO,9,text,NO,9,both,PASS
+control_matches,listed_published_at_utc,timestamp with time zone,NO,8,timestamp with time zone,NO,8,both,PASS
+control_matches,listed_subscriber_count,bigint,NO,10,bigint,NO,10,both,PASS
+control_matches,listed_video_id,text,NO,1,text,NO,1,both,PASS
+control_matches,matched_at_utc,timestamp with time zone,NO,4,timestamp with time zone,NO,4,both,PASS
+control_matches,matched_date,date,NO,3,date,NO,3,both,PASS
+control_matches,publication_gap_days,double precision,NO,15,double precision,NO,15,both,PASS
+control_matches,search_order,text,NO,19,text,NO,19,both,PASS
+control_matches,search_region,text,YES,18,text,YES,18,both,PASS
+control_matches,source_channel_data_date,date,NO,6,date,NO,6,both,PASS
+control_matches,source_data_date,date,NO,5,date,NO,5,both,PASS
+control_matches,subscriber_ratio,double precision,NO,16,double precision,NO,16,both,PASS
+control_matches,window_days,integer,NO,17,integer,NO,17,both,PASS
+control_snapshots,age_days,double precision,NO,9,double precision,NO,9,both,PASS
+control_snapshots,comment_count,bigint,YES,8,bigint,YES,8,both,PASS
+control_snapshots,daily_view_gain,bigint,YES,13,bigint,YES,13,both,PASS
+control_snapshots,engagement_rate,double precision,YES,11,double precision,YES,11,both,PASS
+control_snapshots,extraction_date,date,NO,2,date,NO,2,both,PASS
+control_snapshots,extraction_ts_utc,timestamp with time zone,NO,3,timestamp with time zone,NO,3,both,PASS
+control_snapshots,like_count,bigint,YES,7,bigint,YES,7,both,PASS
+control_snapshots,like_ratio,double precision,YES,12,double precision,YES,12,both,PASS
+control_snapshots,observed_category_id,integer,NO,14,integer,NO,14,both,PASS
+control_snapshots,observed_channel_id,text,NO,4,text,NO,4,both,PASS
+control_snapshots,observed_published_at_utc,timestamp with time zone,NO,5,timestamp with time zone,NO,5,both,PASS
+control_snapshots,video_id,text,NO,1,text,NO,1,both,PASS
+control_snapshots,view_count,bigint,NO,6,bigint,NO,6,both,PASS
+control_snapshots,views_per_day,double precision,NO,10,double precision,NO,10,both,PASS
+trending_snapshots,age_days,double precision,NO,11,double precision,NO,11,both,PASS
+trending_snapshots,comment_count,bigint,YES,10,bigint,YES,10,both,PASS
+trending_snapshots,daily_view_gain,bigint,YES,15,bigint,YES,15,both,PASS
+trending_snapshots,engagement_rate,double precision,YES,13,double precision,YES,13,both,PASS
+trending_snapshots,extraction_date,date,NO,2,date,NO,2,both,PASS
+trending_snapshots,extraction_ts_utc,timestamp with time zone,NO,4,timestamp with time zone,NO,4,both,PASS
+trending_snapshots,is_new_entrant,boolean,YES,17,boolean,YES,17,both,PASS
+trending_snapshots,like_count,bigint,YES,9,bigint,YES,9,both,PASS
+trending_snapshots,like_ratio,double precision,YES,14,double precision,YES,14,both,PASS
+trending_snapshots,observed_category_id,integer,NO,18,integer,NO,18,both,PASS
+trending_snapshots,observed_channel_id,text,NO,5,text,NO,5,both,PASS
+trending_snapshots,observed_published_at_utc,timestamp with time zone,NO,6,timestamp with time zone,NO,6,both,PASS
+trending_snapshots,rank,integer,NO,7,integer,NO,7,both,PASS
+trending_snapshots,rank_change,integer,YES,16,integer,YES,16,both,PASS
+trending_snapshots,region,text,NO,3,text,NO,3,both,PASS
+trending_snapshots,video_id,text,NO,1,text,NO,1,both,PASS
+trending_snapshots,view_count,bigint,NO,8,bigint,NO,8,both,PASS
+trending_snapshots,views_per_day,double precision,NO,12,double precision,NO,12,both,PASS
+videos,category_id,integer,NO,7,integer,NO,7,both,PASS
+videos,channel_id,text,NO,6,text,NO,6,both,PASS
+videos,definition,text,NO,11,text,NO,11,both,PASS
+videos,description,text,YES,3,text,YES,3,both,PASS
+videos,duration_sec,integer,NO,10,integer,NO,10,both,PASS
+videos,has_caption,boolean,NO,12,boolean,NO,12,both,PASS
+videos,language,text,NO,9,text,NO,9,both,PASS
+videos,live_broadcast,text,NO,13,text,NO,13,both,PASS
+videos,made_for_kids,boolean,NO,14,boolean,NO,14,both,PASS
+videos,paid_placement,boolean,NO,15,boolean,NO,15,both,PASS
+videos,published_at_utc,timestamp with time zone,NO,8,timestamp with time zone,NO,8,both,PASS
+videos,tags,text,YES,4,text,YES,4,both,PASS
+videos,title,text,NO,2,text,NO,2,both,PASS
+videos,video_id,text,NO,1,text,NO,1,both,PASS
+videos,video_url,text,NO,5,text,NO,5,both,PASS

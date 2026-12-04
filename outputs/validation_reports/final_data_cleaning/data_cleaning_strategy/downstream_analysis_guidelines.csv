@@ -1,0 +1,7 @@
+Guideline ID,Analytical Topic,Recommended Treatment
+AG-01,Comment Aggregation,Distinguish comment observations from unique comments.
+AG-02,Global Video Metrics,Avoid double-counting global video metrics across trending regions.
+AG-03,Control Snapshot Intervals,Account for actual elapsed time between observations.
+AG-04,Sentiment Coverage,Report sentiment availability before comparing sources.
+AG-05,Collection Coverage,Account for differences in date and regional coverage.
+AG-06,Historical Research Roles,Interpret trending and control roles using the corresponding observations and matching records.
