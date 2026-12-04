@@ -6,7 +6,6 @@ inf.env
 
 # raw data folder: too large for GitHub, shared through the Drive (see README)
 /data/*
-!/data/README.md
 control_collection/
 
 # python / jupyter

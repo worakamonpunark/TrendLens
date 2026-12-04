@@ -128,6 +128,7 @@ More detail and troubleshooting: **[docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md)**.
 The data is not on GitHub (file size limits and the comment text). Download the whole data folder from the Drive: [data](https://drive.google.com/drive/folders/15pk1wCkiDO79PWBLgFcfEd4RxtmNziCL?usp=drive_link), and put it in the project folder as `TrendLens/data/`.
 `TrendLens/data/` must contain `comments/`, `raw/` and `control/` plus the four `youtube_*.csv` files. If the control files are in a folder
 called `comparing videos`, rename it to `control`. Check: `data\youtube_videos.csv` and `data\control\control_videos.csv` exist.
+The folder layout and the columns of every file are described in **[docs/DATA_FORMAT.md](docs/DATA_FORMAT.md)**. Do not add other files (for example a README) to `data/`: notebook 05 lists every file in it.
 
 **Step 4. Open a terminal inside the TrendLens folder**
 Windows: open the folder in File Explorer, click the address bar, type `cmd`, press Enter. Mac: right-click the folder > New Terminal at Folder.
@@ -282,7 +283,7 @@ TrendLens/
 ├── requirements.txt                Python packages (pip install -r requirements.txt)
 ├── .gitignore, .gitattributes      what stays out of GitHub
 ├── .github/workflows/pages.yml     publishes the dashboard web page (Step 10 of section 2)
-├── data/                           raw data (Drive only; GitHub has just data/README.md with the Drive link)
+├── data/                           raw data (Drive only, not on GitHub; what to put here and the columns of every file: docs/DATA_FORMAT.md)
 │   ├── youtube_videos.csv, youtube_channels.csv, youtube_categories.csv, youtube_comment_state.csv
 │   ├── comments/                   youtube_comments_<date>.csv
 │   ├── raw/                        <date>_<country>_videos.json   (needed by notebook 05)
@@ -306,6 +307,7 @@ TrendLens/
 │   └── static/, templates/         shared style and page frame
 ├── docs/
 │   ├── handoff/                    design report, ERDs, data dictionary, deployment/restoration/user guides, validation reports
+│   ├── DATA_FORMAT.md              the data/ folder layout and the columns of every data file
 │   ├── SETUP_GUIDE.md, CHANGELOG.md, SENTIMENT_FINDINGS.md, SENTIMENT_FLASK_NOTES.md, CELLS_FOR_YITING.md
 │   └── DATABASE_REVIEW.md          history: review of the FIRST design (superseded by docs/handoff)
 ├── archive/                        reference only, not run by the pipeline: yiting_previous_work/, teammate_handoffs/
