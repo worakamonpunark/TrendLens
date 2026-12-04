@@ -10,6 +10,14 @@ associations, not causes.
 video with a VADER sentiment score, plus **control videos** (not trending, same category, similar date and channel size).
 The code uses every complete day in `data/`; the validated baseline is 2026-11-12 to 2026-11-25 (section 4).
 
+**Links.** Web dashboard: **https://worakamonpunark.github.io/TrendLens/** · Code on GitHub: **https://github.com/worakamonpunark/TrendLens**
+
+**Main findings so far.** All are associations, not causes, from a short window around the GTA 6 launch. Sentiment numbers: `docs/SENTIMENT_FINDINGS.md`; content numbers: the Content page of the dashboard.
+1. **Gaming fills the trending lists:** it is the most common category in all 24 countries, from 44.6% of the list in Mexico to 81.5% in South Korea.
+2. **Popularity is not performance:** Entertainment has the highest reach in 17 of 24 countries and Music in 7, while Music leads engagement in 11 countries and Entertainment in 8.
+3. Trending videos are **not more negative** than matched control videos, and are slightly more positive (4,540 matched pairs: Trending more positive in 66% of pairs).
+4. **Category matters more than trending status for sentiment:** Music is the most positive (about 21% negative comments), Gaming the most negative (about 38%).
+5. About a quarter of the trending videos in the window are about **GTA 6**; most of the "negative" popular videos are GTA 6 hype and slang, which Gemini reads as positive or mixed.
 
 **Quick start** (after the one-time install in section 2: Python packages, PostgreSQL 18, your own `inf.env`)
 
@@ -32,7 +40,7 @@ Only want to look at the dashboard? It needs just the saved tables in `outputs/a
 ┌──────────────────────────────────────────────┐  ┌──────────────────────────────────────────────┐
 │ Top 200 trending, 24 countries, comments     │  │ Control videos (not trending)                │
 │ youtube_extract.py, automated daily 9 PM ET  │  │ extraction/collect_controls.py               │
-│ Roni (Worakamon Punark)                      │  │ Shizi Wang                                   │
+│ Roni, Worakamon Punark                       │  │ Shizi Wang                                   │
 └──────────────────────────────────────────────┘  └──────────────────────────────────────────────┘
                         │                                                 │
                         └────────────────────────┬────────────────────────┘
@@ -46,7 +54,7 @@ Only want to look at the dashboard? It needs just the saved tables in `outputs/a
                                                  │
                                                  ▼
 ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-│ 3. CONSOLE · AUTOMATE · REVISE   (Roni)                                                        │
+│ 3. CONSOLE · AUTOMATE · REVISE   (Roni, Worakamon Punark)                                      │
 │ Project foundation: config.py (all paths, dates, settings), inf.env from inf.env.example,      │
 │ relative paths only, secrets and raw data kept out of GitHub (.gitignore)                      │
 │ One command per stage: run_all_notebooks.py or restore_db.py (database), insight.ipynb         │
@@ -59,14 +67,15 @@ Only want to look at the dashboard? It needs just the saved tables in `outputs/a
   4. INSIGHT  (analysis/insight.ipynb, sections 7-10)
 ┌─────────────────────┐  ┌─────────────────────┐  ┌─────────────────────┐  ┌─────────────────────┐
 │ Sentiment           │  │ Content             │  │ Video performance   │  │ Trends + comparison │
-│ Roni                │  │ Shizi + Aleksandra  │  │ Shizi               │  │ Aleksandra          │
-│ (section 7)         │  │ (section 8)         │  │ (section 9)         │  │ (section 10)        │
+│ Roni, Worakamon     │  │ Shizi + Aleksandra  │  │ Shizi               │  │ Aleksandra          │
+│ Punark (section 7)  │  │ (section 8)         │  │ (section 9)         │  │ (section 10)        │
 └─────────────────────┘  └─────────────────────┘  └─────────────────────┘  └─────────────────────┘
                                                  │
                                                  ▼
 ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
 │ 5. FLASK PAGES   (each person designs their own page from their insight area)                  │
-│ Sentiment: Roni · Content: Shizi + Aleksandra · Video performance: Shizi · Trends: Aleksandra  │
+│ Sentiment: Roni, Worakamon Punark · Content: Shizi + Aleksandra                                │
+│ Video performance: Shizi · Trends: Aleksandra                                                  │
 └────────────────────────────────────────────────────────────────────────────────────────────────┘
                                                  │
                                                  ▼
@@ -103,7 +112,7 @@ After either way, connecting needs no data or dump file: see Step 9.
 
 ## 2. Install and run, step by step (Windows or Mac)
 
-Do the steps in order. After each step there is a check. About 30 minutes for steps 1-7; the notebooks take longer.
+Do the steps in order. After each step there is a check. About 30 minutes for steps 1-7; the notebooks take longer. Step 10 (the web page) is only for the person who publishes.
 More detail and troubleshooting: **[docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md)**.
 
 **Step 1. Install the programs**
@@ -111,9 +120,9 @@ More detail and troubleshooting: **[docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md)**.
 - **PostgreSQL 18** from postgresql.org (Windows installer; Mac: Postgres.app). Remember the password you set for the `postgres` user and keep port `5432`.
 - 16 GB RAM and about 10 GB free disk are recommended.
 
-**Step 2. Get the project**
-Open the shared Drive with your Columbia **LionMail** account and download the project folder (right-click > Download, then unzip; keep the path short, for example `C:\TrendLens`):
-- Project folder (code, notebooks, result tables): [TrendLens](https://drive.google.com/drive/folders/1K6rJNVrAmP7RacUonx75LoxtKrEs-ene?usp=drive_link)
+**Step 2. Get the project** (choose one way)
+- **Way A, GitHub (code, notebooks, result tables, dashboard):** repository [worakamonpunark/TrendLens](https://github.com/worakamonpunark/TrendLens). With git: `git clone https://github.com/worakamonpunark/TrendLens.git C:\TrendLens`. Without git: open the page, click the green **Code** button > **Download ZIP**, then unzip (keep the path short, for example `C:\TrendLens`). The raw data is not on GitHub: add it in Step 3.
+- **Way B, Google Drive:** open the shared Drive with your Columbia **LionMail** account and download the project folder (right-click > Download, then unzip): [TrendLens](https://drive.google.com/drive/folders/1K6rJNVrAmP7RacUonx75LoxtKrEs-ene?usp=drive_link)
 
 **Step 3. Put the data in place**
 The data is not on GitHub (file size limits and the comment text). Download the whole data folder from the Drive: [data](https://drive.google.com/drive/folders/15pk1wCkiDO79PWBLgFcfEd4RxtmNziCL?usp=drive_link), and put it in the project folder as `TrendLens/data/`.
@@ -199,6 +208,14 @@ with `config.py` (no password in code).
 
 `config.py` is the only place where paths and connection settings are defined. Nothing is hard-coded to one person's computer.
 
+**Step 10. Put the dashboard on the web (for the person who publishes; optional for everyone else)**
+You need a GitHub account and the repository [worakamonpunark/TrendLens](https://github.com/worakamonpunark/TrendLens). The result is a web page that opens without Python: https://worakamonpunark.github.io/TrendLens/
+1. **One time only:** on GitHub open Settings > Pages > Source and choose **GitHub Actions**. The workflow `.github/workflows/pages.yml` ("Publish dashboard") is already in the repository.
+2. **Save the pages:** run `python dashboard/export_static.py` (or Task 4 of `dashboard/run_dashboard.ipynb`). It writes `outputs/dashboard_site/` (20 pages) and `outputs/TrendLens_dashboard.zip` from the tables in `outputs/analysis/`.
+3. **Send them to GitHub:** in GitHub Desktop write a Summary, press **Commit to main**, then **Push origin** (or `git add outputs/dashboard_site` then `git commit -m "Update dashboard"` then `git push`).
+4. **Check:** open the **Actions** tab; "Publish dashboard" turns green after 1 to 2 minutes (if it failed, press **Re-run all jobs**). Then open the web link above.
+Check: the page shows the four areas and the tables of the day you saved. After a new data run repeat steps 2 to 4. The download buttons of Video performance need the live dashboard (`python dashboard/app.py`).
+
 ### Common problems
 
 | Message or symptom | Cause and fix |
@@ -218,11 +235,11 @@ More cases: [docs/SETUP_GUIDE.md](docs/SETUP_GUIDE.md), section "If something fa
 ## 3. The pipeline
 
 ```
-extraction/youtube_extract.py  (Worakamon)     extraction/collect_controls.py  (Shizi)
-        |                                              |
-   data/ (CSV + raw JSON)                       data/control/ (CSV)
-        |______________________________________________|
-                               |
+extraction/youtube_extract.py  (Roni, Worakamon Punark)     extraction/collect_controls.py  (Shizi)
+        |                                                        |
+   data/ (CSV + raw JSON)                                 data/control/ (CSV)
+        |________________________________________________________|
+                                   |
  01 explore -> 02 design -> 03 validate (old 9-table design) -> 04 create PostgreSQL schema (old)
                                |
  05 final cleaning + transformation + migration to the FINAL schema   (needs 03, 04 and PostgreSQL 18)
@@ -255,26 +272,56 @@ control_snapshots 3,182, comments 4,237,654 (4,376,893 rows in total), comment_s
 
 ## 5. Repository layout
 
+This is the folder layout of the original project, `C:\TrendLens` (the same on the Drive and on GitHub, except the items marked "Drive only"). If your copy looks the same, every command in this README works from the project folder.
+
 ```
 TrendLens/
-├── README.md, config.py, inf.env.example, requirements.txt
-├── notebooks/        01 ... 08, optional/
-├── archive/yiting_previous_work/   earlier data cleaning and database creation work (reference only, not run by the pipeline)
-├── scripts/run_all_notebooks.py    Way 1: run notebooks 01-08 in order (one command)
-├── scripts/deploy_final_db.py      advanced: build from the 9 validated CSVs
-├── scripts/restore_db.py           Way 2: restore a finished .dump backup (the file goes in outputs\database_backup\)
-├── analysis/insight.ipynb          starter notebook: sets up the database by itself, explains the tables, overview and one part per analysis area
-├── dashboard/                      the merged Flask dashboard (step 5 and 6, section 12): palette.py, sentiment/, areas/, performance/, run_dashboard.ipynb
-├── sql/final_schema/               01_create_tables, 02_create_constraints, 03_create_indexes, 04_temporal_diagnostic_validation
-├── sql/user_guide/STARTER_ANALYTICAL_QUERIES.sql
-├── extraction/       youtube_extract.py, collect_controls.py, walkthrough notebook
-├── docs/handoff/     design report, ERDs, data dictionary, deployment/restoration/user guides, validation reports
-├── docs/DATABASE_REVIEW.md         history: review of the FIRST design (superseded by docs/handoff)
-├── data/             NOT in git (shared Drive): youtube_*.csv, comments/, raw/, control/
-└── outputs/          generated by the notebooks (safe to delete and regenerate)
+├── README.md                       this file
+├── config.py                       the only place for paths and settings (reads inf.env)
+├── inf.env.example                 template for your private settings; copy it to inf.env (inf.env is never on GitHub)
+├── requirements.txt                Python packages (pip install -r requirements.txt)
+├── .gitignore, .gitattributes      what stays out of GitHub
+├── .github/workflows/pages.yml     publishes the dashboard web page (Step 10 of section 2)
+├── data/                           raw data (Drive only; GitHub has just data/README.md with the Drive link)
+│   ├── youtube_videos.csv, youtube_channels.csv, youtube_categories.csv, youtube_comment_state.csv
+│   ├── comments/                   youtube_comments_<date>.csv
+│   ├── raw/                        <date>_<country>_videos.json   (needed by notebook 05)
+│   └── control/                    control_videos.csv, control_channels.csv, control_comments.csv, control_matches.csv
+├── extraction/                     youtube_extract.py (trending, daily 9 PM ET), collect_controls.py/.ipynb, youtube_extract_walkthrough.ipynb
+├── notebooks/                      01 Data Exploration ... 08 Database Backup and Handoff, optional/ (final cleaning pipeline)
+├── scripts/
+│   ├── run_all_notebooks.py        Way 1: run notebooks 01-08 in order (one command)
+│   ├── restore_db.py               Way 2: restore a finished .dump backup (the file goes in outputs\database_backup\)
+│   └── deploy_final_db.py          advanced: build from the 9 validated CSVs
+├── sql/
+│   ├── final_schema/               01_create_tables, 02_create_constraints, 03_create_indexes, 04_temporal_diagnostic_validation
+│   └── user_guide/                 STARTER_ANALYTICAL_QUERIES.sql
+├── analysis/
+│   ├── insight.ipynb               starter notebook: sets up the database by itself, explains the tables, one part per analysis area
+│   └── gemini_topics.py, gemini_topic_comparison.py, gemini_topic_recovery.py   Gemini topic labelling used by the Sentiment part
+├── dashboard/                      the merged Flask dashboard (steps 5 to 7, section 12)
+│   ├── app.py, common.py, navigation.py, palette.py, export_static.py, run_dashboard.ipynb
+│   ├── sentiment/, areas/          pages of Sentiment (Roni, Worakamon Punark), Content and Trends (charts.py, templates/)
+│   ├── performance/                Video performance page of Shizi (its own data/, static/, templates/)
+│   └── static/, templates/         shared style and page frame
+├── docs/
+│   ├── handoff/                    design report, ERDs, data dictionary, deployment/restoration/user guides, validation reports
+│   ├── SETUP_GUIDE.md, CHANGELOG.md, SENTIMENT_FINDINGS.md, SENTIMENT_FLASK_NOTES.md, CELLS_FOR_YITING.md
+│   └── DATABASE_REVIEW.md          history: review of the FIRST design (superseded by docs/handoff)
+├── archive/                        reference only, not run by the pipeline: yiting_previous_work/, teammate_handoffs/
+├── outputs/                        generated by the notebooks and scripts (safe to regenerate)
+│   ├── analysis/                   result tables and figures that the dashboard reads (on GitHub)
+│   ├── dashboard_site/             the dashboard saved as static HTML (on GitHub; published as the web page)
+│   ├── TrendLens_dashboard.zip     the same pages in one zip
+│   ├── database_backup/            the .dump backup files and .sha256 (Drive only; README.md with the link is on GitHub)
+│   ├── classification_state/       saved state of the comment classification
+│   ├── cleaned_data_final/, transformed_data_final/, validated_data/, validated_data_final/, data_quality_work/
+│   ├── validation_reports/, exploration_reports/, final_handoff/, sql_scripts/
+│   └── executed_notebooks/         copies of notebooks 01-08 after a run
+└── TrendLens_final_presentation_draft.pptx
 ```
 
-`data/` layout: `youtube_videos.csv`, `youtube_channels.csv`, `youtube_categories.csv`, `youtube_comment_state.csv`, `comments/youtube_comments_<date>.csv`,
+`data/` in detail: `youtube_videos.csv`, `youtube_channels.csv`, `youtube_categories.csv`, `youtube_comment_state.csv`, `comments/youtube_comments_<date>.csv`,
 `raw/<date>_<country>_videos.json` (**needed by notebook 05**), `control/control_videos.csv`, `control_channels.csv`, `control_comments.csv`, `control_matches.csv`.
 
 ## 6. Final database (authoritative)
@@ -355,7 +402,7 @@ Findings are reported as associations, not causes (section 9).
 
 | Area | Owner | Questions |
 |---|---|---|
-| **Sentiment analysis** | Worakamon | Which characteristics relate to more positive comment sentiment, and does this differ by category, length or country? What do audiences in different categories talk about most? Which popular videos have high views but negative sentiment? |
+| **Sentiment analysis** | Roni, Worakamon Punark | Which characteristics relate to more positive comment sentiment, and does this differ by category, length or country? What do audiences in different categories talk about most? Which popular videos have high views but negative sentiment? |
 | **Content analysis** | Shizi and Aleksandra | Which kinds of content are the most popular, and which products or brands mentioned in titles, tags or descriptions appear in high-engagement videos? Which category has the highest average views, and which has the highest engagement rate (likes plus comments, divided by views)? |
 | **Video performance** | Shizi | Which video length performs best (under 1 minute, 1-5, 5-20, 20+ minutes), and is the answer the same across categories? On which day of the week and hour of the day (local time) were the best-performing videos uploaded? Which tags and keywords appear most often in high-performing videos? |
 | **Trends and comparison** | Aleksandra | How long do videos stay on the popular list, and which categories, lengths or creators stay longest? Which videos or categories rise or fall in rank from day to day, and which are new entrants? Which keywords and topics newly appear or grow during the collection period? How do the US, Canada, the UK and Australia differ in popular categories, video length and engagement? Which videos and creators appear in more than one country, and which in only one? |
@@ -364,7 +411,7 @@ Findings are reported as associations, not causes (section 9).
 
 * Read data only from the shared PostgreSQL database (`youtube` schema); use `config.py` for the connection and never write a
   password in code.
-* **Start in `analysis/insight.ipynb`: section 6 is the analysis overview** (live numbers on what the data covers, a map of the four areas and the shared rules), then **sections 7 to 10 are one part per area** (7 Sentiment: Worakamon; 8 Content: Shizi and Aleksandra; 9 Video performance: Shizi; 10 Trends and comparison: Aleksandra). Each part has its questions, the tables to use, runnable starter queries and an empty cell for your own work. Work only in your own part; save results with `save_table(df, "topic", area="sentiment")`, which writes `outputs/analysis/<area>_<topic>.csv` (area = `overview`, `sentiment`, `content`, `performance` or `trends`, e.g. `sentiment_by_comment_length.csv`); saving the same name again replaces the file, and the previous version is first kept in `outputs/analysis/old/` with the date and time. The overview table is saved automatically as `overview_data_coverage.csv`. Move your part into your own notebook under `analysis/<area>/` when it grows.
+* **Start in `analysis/insight.ipynb`: section 6 is the analysis overview** (live numbers on what the data covers, a map of the four areas and the shared rules), then **sections 7 to 10 are one part per area** (7 Sentiment: Roni, Worakamon Punark; 8 Content: Shizi and Aleksandra; 9 Video performance: Shizi; 10 Trends and comparison: Aleksandra). Each part has its questions, the tables to use, runnable starter queries and an empty cell for your own work. Work only in your own part; save results with `save_table(df, "topic", area="sentiment")`, which writes `outputs/analysis/<area>_<topic>.csv` (area = `overview`, `sentiment`, `content`, `performance` or `trends`, e.g. `sentiment_by_comment_length.csv`); saving the same name again replaces the file, and the previous version is first kept in `outputs/analysis/old/` with the date and time. The overview table is saved automatically as `overview_data_coverage.csv`. Move your part into your own notebook under `analysis/<area>/` when it grows.
 * Keep each person's work in its own part so nothing overlaps when the pages are merged: queries and notebooks in `analysis/insight.ipynb` (sections 7 to 10), and the page in `dashboard/<area>/` (`dashboard/sentiment/`, `dashboard/areas/` for Content and Trends, `dashboard/performance/`).
 * Views, likes and comments are global per video: do not add them across countries (see section 9).
 * Trending vs. control comparisons are valid only for the matched videos **and for the same days in both groups** (trending has more days of data than control, so check the number of days of each group first and keep only the days present in both; then choose the method that fits the question: one number per video with mean and median, matched pairs, same video age, or a per-day trend; see section 5 of `analysis/insight.ipynb`); report sentiment coverage next to any sentiment result.
@@ -384,13 +431,13 @@ The project runs in seven layers. Each layer takes the output of the one before 
 
 | Layer | What it does | Where it lives | Owners |
 |---|---|---|---|
-| **1. Data extraction** | Collects the top 200 trending videos of 24 countries, their channels and comments (trending data), run automatically every day at 9 PM ET by Windows Task Scheduler, and the control videos (control data) from the YouTube API | `extraction/` | Worakamon Punark (trending data) · Shizi Wang (control videos) |
+| **1. Data extraction** | Collects the top 200 trending videos of 24 countries, their channels and comments (trending data), run automatically every day at 9 PM ET by Windows Task Scheduler, and the control videos (control data) from the YouTube API | `extraction/` | Roni, Worakamon Punark (trending data) · Shizi Wang (control videos) |
 | **2. Data cleaning and database design** | Cleans the collected data and designs the final PostgreSQL database: nine tables, keys, constraints and the loading rules | notebooks 01 to 08 (design, schema validation, cleaning, loading, backup); earlier work of Yiting for reference only: `archive/yiting_previous_work/` | Yiting Lu (final database design, final cleaning) · Aleksandra Evdokimova (cleaning pipeline) |
-| **3. Streamlined process** | Makes the whole chain run on any computer and prepares the project for GitHub: one settings file (`config.py`) for every path, date and count (no hard-coded paths), `inf.env` made from `inf.env.example` (each person's own database login and keys; never uploaded), `.gitignore` that keeps raw data, comments, backups and secrets out of the repository; one command to run all notebooks, two ways to get the database (build or restore); the starter notebook `insight.ipynb`, which checks the database and sets it up by itself and saves every result table to `outputs/analysis/`; the Flask dashboard, which reads those same tables through the same `config.py` path (`OUTPUT_DIR`); and a review of the code written by everyone | `config.py`, `inf.env.example`, `.gitignore`, `scripts/`, `analysis/insight.ipynb`, `dashboard/common.py`, this README, `docs/` | Worakamon Punark, with the code of every team member reviewed |
-| **4. Insight** | Connects to the database and answers the analysis questions of section 10 | `analysis/insight.ipynb`, `sql/user_guide/` | Worakamon Punark · Shizi Wang · Aleksandra Evdokimova (analysis) |
-| **5. Flask pages** | Each person designs their own Flask page for their insight area, reading the tables saved in `outputs/analysis/` (Shizi's page is his own app, the others are built from the saved tables) | `dashboard/sentiment/`, `dashboard/areas/` (Content and Trends), `dashboard/performance/` (Shizi) | Worakamon Punark (Sentiment) · Shizi Wang (Video performance, Content) · Aleksandra Evdokimova (Content, Trends) |
-| **6. Merge and storytelling guideline** | Puts the four pages in one Flask dashboard and makes them follow the storytelling-with-data guideline of APAN 5800 (section 12) | `dashboard/` (`app.py`, `palette.py`, `navigation.py`, `static/`, `run_dashboard.ipynb`), `docs/CHANGELOG.md` | Worakamon Punark, with the owners of each page |
-| **7. GitHub and web page** | Puts the code and the result tables on GitHub and shows the dashboard there as a web page: `dashboard/export_static.py` saves the dashboard as HTML and a GitHub Actions workflow publishes it with GitHub Pages (section 12) | `.github/workflows/pages.yml`, `dashboard/export_static.py` | Worakamon Punark |
+| **3. Streamlined process** | Makes the whole chain run on any computer and prepares the project for GitHub: one settings file (`config.py`) for every path, date and count (no hard-coded paths), `inf.env` made from `inf.env.example` (each person's own database login and keys; never uploaded), `.gitignore` that keeps raw data, comments, backups and secrets out of the repository; one command to run all notebooks, two ways to get the database (build or restore); the starter notebook `insight.ipynb`, which checks the database and sets it up by itself and saves every result table to `outputs/analysis/`; the Flask dashboard, which reads those same tables through the same `config.py` path (`OUTPUT_DIR`); and a review of the code written by everyone | `config.py`, `inf.env.example`, `.gitignore`, `scripts/`, `analysis/insight.ipynb`, `dashboard/common.py`, this README, `docs/` | Roni, Worakamon Punark, with the code of every team member reviewed |
+| **4. Insight** | Connects to the database and answers the analysis questions of section 10 | `analysis/insight.ipynb`, `sql/user_guide/` | Roni, Worakamon Punark · Shizi Wang · Aleksandra Evdokimova (analysis) |
+| **5. Flask pages** | Each person designs their own Flask page for their insight area, reading the tables saved in `outputs/analysis/` (Shizi's page is his own app, the others are built from the saved tables) | `dashboard/sentiment/`, `dashboard/areas/` (Content and Trends), `dashboard/performance/` (Shizi) | Roni, Worakamon Punark (Sentiment) · Shizi Wang (Video performance, Content) · Aleksandra Evdokimova (Content, Trends) |
+| **6. Merge and storytelling guideline** | Puts the four pages in one Flask dashboard and makes them follow the storytelling-with-data guideline of APAN 5800 (section 12) | `dashboard/` (`app.py`, `palette.py`, `navigation.py`, `static/`, `run_dashboard.ipynb`), `docs/CHANGELOG.md` | Roni, Worakamon Punark, with the owners of each page |
+| **7. GitHub and web page** | Puts the code and the result tables on GitHub and shows the dashboard there as a web page: `dashboard/export_static.py` saves the dashboard as HTML and a GitHub Actions workflow publishes it with GitHub Pages (section 12) | `.github/workflows/pages.yml`, `dashboard/export_static.py` | Roni, Worakamon Punark |
 
 **How `insight.ipynb` is set up for the rest of the team (layer 3 work for layer 4):**
 1. **One folder, no GitHub needed.** Share the `TrendLens` folder (without `inf.env` and `outputs/`) and put the newest `.dump` (and its `.sha256`) in `outputs/database_backup`. Keep the path short, for example `C:\TrendLens`.
@@ -413,7 +460,7 @@ The project runs in seven layers. Each layer takes the output of the one before 
 | 4. Example queries | starter queries, including trending vs control on the common days |
 | 5. Reminders | rules for correct analysis (global views per video, associations not causes, same days for control vs trending, and the methods to choose from) |
 | 6. Analysis overview | live numbers on what the data covers (saved as `overview_data_coverage.csv`), a map of the four areas, shared rules |
-| 7. Sentiment (Worakamon) | questions and six groups of cells, each with its own heading and a comment block in every cell: 7.1 settings and scope (4 countries, languages), 7.2 trending vs control overview (per day, common days), 7.3 method check (VADER vs a multilingual model vs Gemini on a sample, plus hand labels), 7.4 trending vs control (VADER, then again with XLM-RoBERTa on 10 random comments per video, with a 95% interval for the difference), 7.5 Top 1 YouTuber and the longest-lasting and most viewed videos with an AI summary of what people talk about, 7.6 your own analysis (top 5 categories and video length, trending vs control, comment length, popular videos with negative sentiment, themes per category) |
+| 7. Sentiment (Roni, Worakamon Punark) | questions and six groups of cells, each with its own heading and a comment block in every cell: 7.1 settings and scope (4 countries, languages), 7.2 trending vs control overview (per day, common days), 7.3 method check (VADER vs a multilingual model vs Gemini on a sample, plus hand labels), 7.4 trending vs control (VADER, then again with XLM-RoBERTa on 10 random comments per video, with a 95% interval for the difference), 7.5 Top 1 YouTuber and the longest-lasting and most viewed videos with an AI summary of what people talk about, 7.6 your own analysis (top 5 categories and video length, trending vs control, comment length, popular videos with negative sentiment, themes per category) |
 | 8. Content (Shizi and Aleksandra) | questions, starter queries, space to work |
 | 9. Video performance (Shizi) | questions, starter queries, space to work |
 | 10. Trends and comparison (Aleksandra) | questions, starter queries, space to work |
@@ -424,7 +471,7 @@ Flow: **1 Extraction** -> **2 Cleaning and database design** -> **3 Streamlined 
 
 ## 12. The Flask dashboard: steps 5, 6 and 7
 
-**Step 5. Each person designs their own Flask page.** After the insight step, every owner turns their analysis into a page of the dashboard: Sentiment (Worakamon), Content (Shizi and Aleksandra), Video performance (Shizi) and Trends and comparison (Aleksandra). Every page reads only the tables saved by `insight.ipynb` in `outputs/analysis/` (Video performance also has a copy of its six tables in `dashboard/performance/data/`), so the dashboard never writes to the database.
+**Step 5. Each person designs their own Flask page.** After the insight step, every owner turns their analysis into a page of the dashboard: Sentiment (Roni, Worakamon Punark), Content (Shizi and Aleksandra), Video performance (Shizi) and Trends and comparison (Aleksandra). Every page reads only the tables saved by `insight.ipynb` in `outputs/analysis/` (Video performance also has a copy of its six tables in `dashboard/performance/data/`), so the dashboard never writes to the database.
 
 **Step 6. Merge the pages and follow the storytelling guideline.** The four pages are merged into one dashboard (`dashboard/`, one menu, one palette) and changed to follow the storytelling-with-data guideline of the APAN 5800 class:
 
@@ -453,7 +500,7 @@ Flow: **1 Extraction** -> **2 Cleaning and database design** -> **3 Streamlined 
 | Start the dashboard (run the cells in order) and save the pages as static HTML (`export_static()`) | `dashboard/run_dashboard.ipynb`, `dashboard/export_static.py` |
 | History of every change | `docs/CHANGELOG.md` (steps 105 and 111 for the colours and the guideline) |
 
-**Step 7. GitHub and the dashboard as a web page.** The repository keeps the code and the saved result tables (`outputs/analysis/`, about 7 MB); raw data, comments, backups and secrets stay out (`.gitignore`). To show the dashboard as a web page: (1) run `python dashboard/export_static.py` (or Task 4 of `dashboard/run_dashboard.ipynb`), (2) commit and push the folder `outputs/dashboard_site/`, (3) the workflow `.github/workflows/pages.yml` publishes that folder with GitHub Pages, and the dashboard opens at `https://<github-user>.github.io/<repository>/` without Python. One-time setup on GitHub: Settings, Pages, Source = GitHub Actions. The page shows the tables of the day it was saved; the charts and filters work, and the download buttons of Video performance need the live dashboard.
+**Step 7. GitHub and the dashboard as a web page.** The repository keeps the code and the saved result tables (`outputs/analysis/`, about 7 MB); raw data, comments, backups and secrets stay out (`.gitignore`). To show the dashboard as a web page: (1) run `python dashboard/export_static.py` (or Task 4 of `dashboard/run_dashboard.ipynb`), (2) commit and push the folder `outputs/dashboard_site/`, (3) the workflow `.github/workflows/pages.yml` publishes that folder with GitHub Pages, and the dashboard opens at `https://worakamonpunark.github.io/TrendLens/` without Python. One-time setup on GitHub: Settings, Pages, Source = GitHub Actions. The page shows the tables of the day it was saved; the charts and filters work, and the download buttons of Video performance need the live dashboard.
 
 **How to run it (Windows or Mac, from the project folder, after Step 7 of section 2)**
 
@@ -466,9 +513,7 @@ Flow: **1 Extraction** -> **2 Cleaning and database design** -> **3 Streamlined 
 
 The dashboard needs only the saved tables, not PostgreSQL, so teammates who did not run the insight can run it as long as `outputs/analysis/` is in the folder. History of every change: `docs/CHANGELOG.md` (steps 72 to 111).
 
-**Where we are.** Steps 1 to 6 are done: Sentiment, Content and Trends follow the guideline and their claims were checked against the CSVs. The Video performance page is still Shizi's own design, shown unchanged inside the common menu; before the final version we agree with Shizi how far to align it (colours from `palette.py`, striped small groups, claim titles) and check its numbers against his six CSVs. Step 7 (GitHub and the web page) is prepared and starts working after the first push to GitHub.
-
-**To do after the first push to GitHub:** (a) put the link of the web dashboard and 3 to 5 main findings (from `docs/SENTIMENT_FINDINGS.md`, worded as associations, not causes) at the top of this README, under the question; (b) when the control count is confirmed (Overview shows 563 control videos, the control counts per country add up to 107), write the reason in section 9; (c) after the talk with Shizi, update the Video performance sentence above; (d) decide how others get the project (`git clone` from GitHub plus the `data/` folder from the Drive, or the Drive project folder only) and write it in Step 2 of section 2, with the real repository link.
+**Where we are.** Steps 1 to 6 are done: Sentiment, Content and Trends follow the guideline and their claims were checked against the CSVs. The Video performance page is still Shizi's own design, shown unchanged inside the common menu; before the final version we agree with Shizi how far to align it (colours from `palette.py`, striped small groups, claim titles) and check its numbers against his six CSVs. Step 7 is done: the code is on GitHub and the dashboard is live as a web page at https://worakamonpunark.github.io/TrendLens/ (it updates when `outputs/dashboard_site/` is pushed).
 
 **After a new data run.** Run `analysis/insight.ipynb` up to the saved tables, restart Flask and run the dashboard notebook again. Titles and claims are built from the tables, so they update by themselves; look at them once to make sure the sentence still matches the chart (for example a tie, or a group that became too small).
 
