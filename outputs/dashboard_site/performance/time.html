@@ -62,13 +62,23 @@
     <main class="content">
       <div class="eyebrow">THE BRAND&#39;S RESEARCH DESK · VIDEO PERFORMANCE</div>
       
+
+
+<h1>Upload timing</h1>
+<p class="lead">On which days and at which hours were the best-performing videos uploaded? Explore views and engagement across all countries or focus on the four core markets.</p>
 <p class="scope"><b>Scope</b> Upload day and hour in local time (New York, Toronto, London, Sydney); the all-countries view uses New York time. Trending videos, 12 to 27 Nov 2026; videos with a missing upload time are left out.</p>
-<iframe id="perf-frame" style="min-height:900px" class="embed-frame" src="app.html?embed=1#time" title="Video performance" scrolling="no"></iframe>
+<iframe id="perf-frame" style="min-height:900px" class="embed-frame performance-frame" src="app.html?embed=1#time" title="Video performance" scrolling="no"></iframe>
 <script>
 (function(){
   var f=document.getElementById('perf-frame');
   function fit(){try{var d=f.contentDocument;var m=d.querySelector('main');if(m){f.style.height=(m.scrollHeight+30)+'px';}}catch(e){}}
-  f.addEventListener('load',function(){fit();setInterval(fit,500);});
+  f.addEventListener('load',function(){
+    fit();
+    var d=f.contentDocument;
+    if(window.ResizeObserver && d.querySelector('main')) new ResizeObserver(fit).observe(d.querySelector('main'));
+    var button=document.getElementById('performance-method');
+    if(button) button.onclick=function(){d.getElementById('dialog').showModal();};
+  });
 })();
 </script>
 

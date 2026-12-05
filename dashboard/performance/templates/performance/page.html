@@ -2,13 +2,27 @@
 {% block title %}Video performance{% endblock %}
 {% from "sentiment/_macros.html" import scope %}
 {% block content %}
+{% set titles = {'length': 'Video length', 'time': 'Upload timing', 'topics': 'Content topics'} %}
+{% set descriptions = {
+  'length': 'Which video lengths have the highest views and engagement within each category? Compare trending performance, then explore which lengths are more common in trending videos than in matched controls.',
+  'time': 'On which days and at which hours were the best-performing videos uploaded? Explore views and engagement across all countries or focus on the four core markets.',
+  'topics': 'Which content topics have the highest views and engagement within each category? Explore AI-classified themes, then compare their shares in trending videos and matched controls.'
+} %}
+<h1>{{ titles[page] }}</h1>
+<p class="lead">{{ descriptions[page] }}</p>
 {{ scope(scope_text) }}
-<iframe id="perf-frame" class="embed-frame" src="{{ src }}" title="Video performance" scrolling="no"></iframe>
+<iframe id="perf-frame" class="embed-frame performance-frame" src="{{ src }}" title="Video performance" scrolling="no"></iframe>
 <script>
 (function(){
   var f=document.getElementById('perf-frame');
   function fit(){try{var d=f.contentDocument;var m=d.querySelector('main');if(m){f.style.height=(m.scrollHeight+30)+'px';}}catch(e){}}
-  f.addEventListener('load',function(){fit();setInterval(fit,500);});
+  f.addEventListener('load',function(){
+    fit();
+    var d=f.contentDocument;
+    if(window.ResizeObserver && d.querySelector('main')) new ResizeObserver(fit).observe(d.querySelector('main'));
+    var button=document.getElementById('performance-method');
+    if(button) button.onclick=function(){d.getElementById('dialog').showModal();};
+  });
 })();
 </script>
 {% endblock %}

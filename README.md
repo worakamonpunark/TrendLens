@@ -382,7 +382,7 @@ and `--output-dir` (default `data/control`). If `data/control/` already holds `c
 
 | Tool | Used for | Where | How to read it |
 |---|---|---|---|
-| VADER | Quick first sentiment score of every English-looking comment, made when the comments are collected | `extraction/youtube_extract.py` | Only available score for all comments; 57% right against hand labels |
+| VADER | Quick first sentiment score of every English-looking comment, made when the comments are collected | `extraction/youtube_extract.py` | Only available score for all comments; 56% right against 73 hand labels |
 | XLM-RoBERTa (`cardiffnlp/twitter-xlm-roberta-base-sentiment`, `SENTIMENT_MODEL` in `inf.env`) | The sentiment numbers we report, in many languages | `analysis/insight.ipynb`, section 7 | Leans negative: read it as a comparison between groups (trending vs control), not as the real share of negative comments |
 | Gemini API (models in `GEMINI_MODELS`) | Reference labels for 500 random comments (to check the two models), summaries of the most liked comments of top videos, the kind and origin of the content of every trending video, the Gaming deep dive, and Shizi's content-format topics | `analysis/insight.ipynb` sections 7 and 9, `analysis/gemini_topics*.py` | Saved after every batch; shown on the dashboard with the label "Gemini API result". An AI summary describes the comments it read, not all viewers |
 
